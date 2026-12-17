@@ -132,15 +132,30 @@ v2 made 14 errors on test_v1. 13 of them confused INITIALS (the initial matches,
 | **Hosted LLM (Qwen3.5-397B on Adaption)** | Generated the cross-script name lexicon: 526 raw rows, 217 kept after validation | `cleaning_audit.json` |
 | **Adaptive Data: Invent** | Same lexicon request (157 rows returned). Audited and rejected: code fences, and place names such as "Karnataka" given as people | `cleaning_audit_adaptive_data_invent.json` |
 | **Adaptive Data: rewrite pilot** | 200-row pilot on v1 data: 34 completions wrapped in code fences and 8 labels changed, so it was not used. Labels stay set by construction | `data/adapt_pilot_200.csv` |
-| **Visualize** | See "Adaption Visualize insights" below | Screenshots in `assets/` |
+| **Visualize** | Audited label balance, cross-script coverage, the initials boundary and lookalike traps. This found the missing near-identical surname contrast pairs behind our main false accept | "Adaption Visualize insights" below, with screenshots in `assets/` |
 
 ## Adaption Visualize insights
 
-<!-- AUTHOR: add your Visualize screenshots as assets/visualize_1.png, assets/visualize_2.png and uncomment the lines below. -->
-<!-- ![Visualize 1](assets/visualize_1.png) -->
-<!-- ![Visualize 2](assets/visualize_2.png) -->
+We loaded the v3 training data into **Adaption Visualize** (dataset `kyc-name-match-train-v3`; Visualize's view holds 5,000 of its 8,100 rows) and used it to audit class balance, the initials boundary and lookalike traps. The screenshots are Visualize's own output.
 
-_Screenshots and findings from Adaption's Visualize view of the training data are added here by the author._
+### 1. Label balance and cross-script coverage
+![Visualize: labels by script pairing](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/visualize_1.png)
+
+- Balanced classes: SAME **1,863**, DIFFERENT **1,658**, NEEDS_PROOF **1,479**.
+- **1,509 cross-script rows (30.2%)**. Cross-script pairs are most common on the risky labels: NEEDS_PROOF 33.1%, DIFFERENT 32.7%, SAME 25.7%.
+
+### 2. The INITIALS vs INITIAL_CONFLICT boundary
+![Visualize: initials analysis](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/visualize_2.jpg)
+
+- Near 50/50 contrast: NEEDS_PROOF / INITIALS **738 rows (50.5%)** vs DIFFERENT / INITIAL_CONFLICT **722 rows (49.5%)**. 913 rows abbreviate the first name and 547 the middle name.
+- The rule is the same across scripts. A matching initial (`K Devi Patil` vs `कार्तिक देवी पाटिल`) goes to NEEDS_PROOF, and a conflicting one (`Anil G Kapoor` vs `अनिल विनोद कपूर`) is INITIAL_CONFLICT.
+
+### 3. Near-identical false-accept traps, and the surname gap
+![Visualize: near-identical lookalike traps](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/visualize_3.jpg)
+
+- **335 of 5,000 rows (6.7%)** are DIFFERENT pairs only 1 or 2 characters apart (223 one-character, 112 two-character), such as `Ramesh Malhotra` vs `Rakesh Malhotra` and `Sita Malhotra` vs `Gita Malhotra`. That is 20.2% of all DIFFERENT rows.
+- Of those 335, **329** are GIVEN_NAME_MISMATCH, 4 MIDDLE_NAME_MISMATCH, 2 INITIAL_CONFLICT, and **none differ only in the surname**.
+- **What this explains.** Our policy labels a surname change NEEDS_PROOF, not DIFFERENT. We checked the full 8,100-row set with `near_identical_audit.py`: among pairs at most 2 characters apart, **744 are SAME / SPELLING_VARIANT and 0 are NEEDS_PROOF / SURNAME_MISMATCH**. So the model has seen many "small edit means same person" examples and no "small surname edit means needs proof" examples. That matches its main remaining false accept (Shah vs Sharma called a spelling variant), and it is the target for v4 data: near-identical surname contrast pairs.
 
 ## Training
 
