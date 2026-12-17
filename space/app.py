@@ -6,7 +6,7 @@ from peft import PeftModel
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 BASE = "Qwen/Qwen3.5-4B"
-ADAPTER = "AryanM121/kyc-name-match-judge-qwen3.5-4b"  # publish_hf.py fills this in
+ADAPTER = "AryanM121/kyc-name-match-judge-qwen3.5-4b-v4"  # v4 adapter (v3: drop the -v4 suffix)
 POLICY = """You verify names for Indian KYC. Compare the two names and reply with JSON only: {"decision": D, "reason": R}.
 SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
 NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).

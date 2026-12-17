@@ -6,6 +6,8 @@ Trained with **AutoScientist by Adaption**. **v4 is the current release.** The v
 
 **v4 links:** [Model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v4) · [Dataset on Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4) · [Model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v4) · [Dataset on Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v4) · [Executed v4 T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify)
 
+![v4 benchmark: macro-F1 and false-accept rate](assets/benchmark_v4.png)
+
 A self-hostable LoRA judge for Indian KYC name checks. It compares two names (Latin, Devanagari, Tamil, Telugu, Bengali or Gujarati script) and answers `{"decision": SAME | NEEDS_PROOF | DIFFERENT, "reason": ...}`. It runs inside a bank's own network, in 4.6 GB of GPU memory at 4-bit, so customer names never leave the premises.
 
 Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c5486052`, 3 iterations, best win rate 0.656 (v3: 0.627), LoRA r32 / alpha 64 / dropout 0.05, 3 epochs. The training data is [`indian-kyc-name-pairs-v4`](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4): 10,886 rows. v3 stays published at [AryanM121/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b).
@@ -13,7 +15,7 @@ Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c54
 ## Results (macro-F1 / false-accept %, Kaggle T4, every number from one executed notebook)
 
 | Test set | Classical fuzzy | Untrained 4B (few-shot) | v3 fp16 | **v4 fp16** | v4 4-bit NF4 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | test_v1 (440) | 54.3 / 11.2 | 75.7 / 5.8 | 97.8 / 0.0 | **98.4 / 0.0** | 95.7 / 0.0 |
 | test_v2 (440, harder) | 54.2 / 13.3 | 72.7 / 7.1 | 97.9 / 1.2 | **99.5 / 0.0** | 97.9 / 0.0 |
 | cross-script (330) | 16.4 / 0.0 | 43.9 / 32.4 | 94.2 / 2.3 | **97.6 / 0.9** | 96.0 / 0.5 |
@@ -78,7 +80,10 @@ Strict mode cuts OOD false-accepts from 27% to 10%. The cost is that about 1 in 
 
 ---
 
-# v3 release (previous version)
+<details>
+<summary><b>v3 release (previous version): full write-up, click to expand</b></summary>
+
+
 
 Trained with **AutoScientist by Adaption**.
 
@@ -242,23 +247,28 @@ We loaded the v3 training data into **Adaption Visualize** (dataset `kyc-name-ma
 - Of those 335, **329** are GIVEN_NAME_MISMATCH, 4 MIDDLE_NAME_MISMATCH, 2 INITIAL_CONFLICT, and **none differ only in the surname**.
 - **What this explains.** Our policy labels a surname change NEEDS_PROOF, not DIFFERENT. We checked the full 8,100-row set with `near_identical_audit.py`: among pairs at most 2 characters apart, **744 are SAME / SPELLING_VARIANT and 0 are NEEDS_PROOF / SURNAME_MISMATCH**. So the model has seen many "small edit means same person" examples and no "small surname edit means needs proof" examples. That matches its main remaining false accept (Shah vs Sharma called a spelling variant), and it is the target for v4 data: near-identical surname contrast pairs.
 
+
+</details>
+
 ## Training
 
-| | v1 | v2 | v3 |
+| | v1 | v2 | v3 | **v4** |
 |---|---|---|---|
-| AutoScientist run ID | `ec972603-10b2-4a3c-8e5e-05117031a542` | `e4fbb281-f47f-4f45-8c9b-b79461b75a8f` | `a4e61e01-ea8d-40e6-ac8b-e1c7e49ff4ed` |
-| Adaption dataset ID | `4bf08d80-8fee-4d82-98bc-d51def1df9de` | `b2051ee0-529f-4377-8a42-8b23265e297e` | `53895e0b-20b8-4f62-9bc0-8ddf845b550e` |
-| Base model | Qwen3.5-2B | Qwen3.5-4B | Qwen3.5-4B |
-| Training rows | 1,650 | 5,000 | 8,100 |
-| Iterations run | 1 | 3 | 3 |
-| Best win rate vs base | 0.753 | 0.630 | 0.627 |
-| LoRA r / alpha / dropout | 16 / 32 / 0 | 32 / 64 / 0 | 32 / 64 / 0.05 |
-| Target modules | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down |
-| Epochs / LR / schedule | 1 / 5e-5 / cosine | 3 / 4e-5 / cosine, warmup 0.1 | 3 / 5e-5 / cosine, warmup 0.1, weight decay 0.01 |
+| AutoScientist run ID | `ec972603-10b2-4a3c-8e5e-05117031a542` | `e4fbb281-f47f-4f45-8c9b-b79461b75a8f` | `a4e61e01-ea8d-40e6-ac8b-e1c7e49ff4ed` | `2833ceab-b9a5-4294-91e4-3fb8c5486052` |
+| Adaption dataset ID | `4bf08d80-8fee-4d82-98bc-d51def1df9de` | `b2051ee0-529f-4377-8a42-8b23265e297e` | `53895e0b-20b8-4f62-9bc0-8ddf845b550e` | `f46a5768-923e-4586-afa4-02ac8c0610d3` |
+| Base model | Qwen3.5-2B | Qwen3.5-4B | Qwen3.5-4B | Qwen3.5-4B |
+| Training rows | 1,650 | 5,000 | 8,100 | 10,886 |
+| Iterations run | 1 | 3 | 3 | 3 |
+| Best win rate vs base | 0.753 | 0.630 | 0.627 | 0.656 |
+| LoRA r / alpha / dropout | 16 / 32 / 0 | 32 / 64 / 0 | 32 / 64 / 0.05 | 32 / 64 / 0.05 |
+| Target modules | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down |
+| Epochs / LR / schedule | 1 / 5e-5 / cosine | 3 / 4e-5 / cosine, warmup 0.1 | 3 / 5e-5 / cosine, warmup 0.1, weight decay 0.01 | 3 / 1e-4 peak / chosen by AutoScientist |
 
 AutoScientist chose the hyperparameters. The win rate is AutoScientist's own comparison against the untrained base model, and it is not the same thing as the scores above.
 
 ## Data cleaning audit
+
+**v4 data:** `train_v4` has 10,886 rows (SAME 4,086 / NEEDS_PROOF 3,501 / DIFFERENT 3,299; 3,983 cross-script pairs in 6 scripts). Normalized full-name overlap with test_v1, test_v2, cross-script and OOD India is 0 / 0 / 0 / 0 (`data/v4/build_audit.json`). Every Tamil, Telugu, Bengali and Gujarati name is converted deterministically from Devanagari and checked against its Unicode block. The v3 audit below still applies to the 8,100 rows v4 inherits.
 
 Measured leakage and balance (from `analysis_v3.py`; names normalised for case, dots and spacing):
 
@@ -293,7 +303,9 @@ Labels are never taken from a generator. Each pair is built to match a label cho
 
 ## Errors that remain
 
-Across the three test sets (1,210 pairs) v3 makes 33 decision errors:
+**v4:** 6 errors on test_v1 and 2 on test_v2 (CPU run, `release_v4/preds_v4_t1.jsonl`, `preds_v4_t2.jsonl`), and **none of them is a false accept**. Most are the middle-initial boundary ("Fatima L Shah" vs "Fatima Lal Shah" called INITIAL_CONFLICT instead of INITIALS). The other 2 are safe misses: Tewari/Tiwari is sent to review instead of accepted. On OOD India, v4 makes 30 errors in 150. 27 of them are false accepts, mostly one-letter given-name lookalikes (Tejas/Tejal, Pranav/Pranay) and OCR-noised versions of them. All are listed in `release_v4/ood_v4.json`, and the optional high-security mode above targets them.
+
+**v3 (previous version):** across the three test sets (1,210 pairs) v3 makes 33 decision errors:
 
 - **INITIALS vs INITIAL_CONFLICT** is still the largest group, but v3 halved it on test_v1 (6 errors, down from 13). Most remaining cases have a middle-name initial, such as "Fatima L Shah" vs "Fatima Lal Shah", which should be NEEDS_PROOF but is called DIFFERENT. The other direction occurs on cross-script pairs, such as "M Avinash Virk" vs "बसवराज अविनाश वीरक".
 - **False accepts** (8 of 1,210 pairs):
@@ -306,7 +318,8 @@ Every prediction is in `preds/` for inspection.
 
 ## Limitations
 
-- The data is synthetic. Real documents add OCR errors, scripts other than Devanagari (Tamil, Telugu, Bengali, Gurmukhi), South Indian initial-first conventions and spellings outside our lists.
+- The data is synthetic. v4 adds OCR noise, relation prefixes, South Indian initials and Tamil, Telugu, Bengali and Gujarati script, but real documents will still contain spellings and scripts (for example Gurmukhi, Odia, Malayalam, Kannada) outside our lists.
+- One-letter given-name lookalikes remain the main OOD failure (27% false-accepts on OOD India). Keep a human check on SAME for near-identical names, or use high-security mode.
 - The labels follow one written policy (in `make_data.py`), and an institution's own rules may draw lines differently, for example on surname changes after marriage.
 - The Devanagari forms in the cross-script lexicon were machine-generated and filtered automatically, not checked by a native speaker.
 
@@ -314,14 +327,14 @@ Every prediction is in `preds/` for inspection.
 
 Load the base model with **`AutoModelForImageTextToText`**. Qwen3.5-4B's checkpoint is `Qwen3_5ForConditionalGeneration`, and the adapter's weights sit under `model.language_model.*`. If you load with `AutoModelForCausalLM`, PEFT only warns about "missing adapter keys" and runs the untrained base model. We checked this: all 128 LoRA layers are dropped.
 
-Verified on 17 Dec 2026 by running this exact code on CPU against the published adapter; the comments are its real outputs.
+Verified on 17 Dec 2026 by running this exact code on CPU against the published v4 adapter (128 LoRA layers attached); the comments are its real outputs.
 
 ```python
 import torch
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 from peft import PeftModel
 
-BASE, ADAPTER = "Qwen/Qwen3.5-4B", "AryanM121/kyc-name-match-judge-qwen3.5-4b"
+BASE, ADAPTER = "Qwen/Qwen3.5-4B", "AryanM121/kyc-name-match-judge-qwen3.5-4b-v4"
 tok = AutoTokenizer.from_pretrained(BASE)
 base = AutoModelForImageTextToText.from_pretrained(BASE, dtype=torch.bfloat16)   # not AutoModelForCausalLM
 model = PeftModel.from_pretrained(base, ADAPTER).eval()
@@ -341,9 +354,11 @@ def judge(a, b):
 
 print(judge("Laxmi Tewari", "Lakshmi Tiwari"))      # {"decision": "SAME", "reason": "SPELLING_VARIANT"}
 print(judge("Seema Lal Reddy", "REEMA LAL REDDY"))  # {"decision": "DIFFERENT", "reason": "GIVEN_NAME_MISMATCH"}
+print(judge("Tushar Shah", "Tushar Sharma"))         # {"decision": "NEEDS_PROOF", "reason": "SURNAME_MISMATCH"}
+print(judge("Lakshmi Tiwari", "லக்ஷ்மீ திவாரீ"))   # {"decision": "SAME", "reason": "SCRIPT_VARIANT"}
 ```
 
-To check the scores yourself, open the [Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).
+To check the scores yourself, open the [v4 Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify) (or the [v3 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4)) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).
 
 ## Repository
 
