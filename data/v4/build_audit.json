@@ -1,0 +1,79 @@
+{
+ "train_rows": 10886,
+ "new_rows": 2786,
+ "new_by_reason": {
+  "SURNAME_MISMATCH": 648,
+  "SPELLING_VARIANT": 345,
+  "HONORIFIC": 300,
+  "INITIALS": 500,
+  "INITIAL_CONFLICT": 200,
+  "SCRIPT_VARIANT": 396,
+  "GIVEN_NAME_MISMATCH": 397
+ },
+ "new_scripts": {
+  "Latin": 1479,
+  "Gujarati": 276,
+  "Devanagari": 246,
+  "Bengali": 283,
+  "Telugu": 257,
+  "Tamil": 245
+ },
+ "surname_pairs_used": [
+  "Patel/Patil",
+  "Mehta/Mehra",
+  "Gupta/Gupte",
+  "Jain/Jani",
+  "Nair/Naik",
+  "Rao/Roy",
+  "Sen/Seth",
+  "Rathod/Rathore",
+  "Pandit/Pandey",
+  "Chauhan/Chavan",
+  "Thakur/Thakkar",
+  "Jadhav/Jadeja",
+  "Chopra/Chopde",
+  "Mehta/Mehra",
+  "Kale/Kole",
+  "Sethi/Shetty",
+  "Dutta/Datar",
+  "Malik/Mali"
+ ],
+ "surname_pairs_dropped_for_leakage": [
+  "Rana/Rane",
+  "Naidu/Naik",
+  "Bhatia/Bhati",
+  "Joshi/Jogi",
+  "Kamath/Kamble",
+  "Desai/Dalvi"
+ ],
+ "ood_rows": 150,
+ "ood_by_bucket": {
+  "multi_script": 30,
+  "south_indian_initials": 30,
+  "relation_titles": 30,
+  "ocr_noise": 30,
+  "adversarial_lookalike": 30
+ },
+ "ood_by_decision": {
+  "SAME": 50,
+  "NEEDS_PROOF": 50,
+  "DIFFERENT": 50
+ },
+ "ood_names": {
+  "given": 33,
+  "surnames": 12,
+  "middle": 2,
+  "surname_pairs": [
+   "Mane/Mani",
+   "Vora/Bora",
+   "Sood/Sodhi"
+  ]
+ },
+ "leaks": {
+  "train_v4_vs_test_v1": 0,
+  "train_v4_vs_test_v2": 0,
+  "train_v4_vs_cross_script": 0,
+  "train_v4_vs_ood": 0,
+  "pairs_train_v4_in_ood": 0
+ }
+}

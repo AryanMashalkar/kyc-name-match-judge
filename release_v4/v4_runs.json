@@ -1,0 +1,19 @@
+{
+  "dataset_name": "kyc-name-match-train-v4",
+  "dataset_id": "f46a5768-923e-4586-afa4-02ac8c0610d3",
+  "train_rows": 10886,
+  "runs": {
+    "4b": {
+      "run_id": "2833ceab-b9a5-4294-91e4-3fb8c5486052",
+      "model": "Qwen/Qwen3.5-4B",
+      "max_iterations": 3,
+      "status_at_launch": "running",
+      "status_confirmed": "running"
+    },
+    "9b": {
+      "model": "Qwen/Qwen3.5-9B",
+      "error": "Error code: 429 - {'statusCode': 429, 'error': 'Too Many Requests', 'message': 'Rate limit exceeded for autoscientist requests. Retry after 1716 seconds.'}"
+    }
+  },
+  "launched_utc": "2026-12-17T13:31:44Z"
+}
