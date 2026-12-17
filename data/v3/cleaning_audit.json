@@ -1,0 +1,32 @@
+{
+ "rows": 526,
+ "code_fence_stripped": 0,
+ "bad_json": 0,
+ "bad_fields": 26,
+ "not_devanagari": 3,
+ "latin_not_ascii": 2,
+ "transliteration_mismatch": 12,
+ "duplicate": 28,
+ "overlaps_existing_pool": 238,
+ "kept": 217,
+ "variants_dropped": 495,
+ "leaks": {
+  "test.jsonl": [],
+  "test_v2.jsonl": [],
+  "test_xscript.jsonl": []
+ },
+ "train_rows": 8100,
+ "new_rows": {
+  "INITIALS": 730,
+  "INITIAL_CONFLICT": 729,
+  "GIVEN_NAME_MISMATCH": 482,
+  "SPELLING_VARIANT": 380,
+  "HONORIFIC": 130,
+  "REORDERED": 130,
+  "SCRIPT_VARIANT": 130,
+  "MISSING_PART": 130,
+  "SURNAME_MISMATCH": 130,
+  "MIDDLE_NAME_MISMATCH": 129
+ },
+ "xscript_test_rows": 330
+}

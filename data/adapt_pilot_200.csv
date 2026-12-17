@@ -1,0 +1,1469 @@
+prompt,completion,enhanced_prompt,enhanced_completion
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kavita Mehta
+Name B: Dr Kavita Mehta","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: mr shobha pillai
+Name B: Shobha Pillai","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rakesh Patil
+Name B: राकेश","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Karthik
+Name B: Karthik Verma","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Nilesh Gopal Chaudhary
+Name B: Nilesh Chandra Chaudhary","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rakesh Chandra Gupta
+Name B: Ramesh Chandra Gupta","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Venkatesha Deshmukh
+Name B: Venkatesh Deshmukh","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: हरप्रीत मोहन राव
+Name B: Harpreet Mohan Rao","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: रमेश कुलकर्णी
+Name B: Rakesh Kulkarni","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Abdul Nair
+Name B: ABDUL KHAN","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harprit Kulkarni
+Name B: Harpreet Kulkarni","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: हितेश यादव
+Name B: Hitesh Yadav","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Dinesh Devi Agarwal
+Name B: Ritesh Devi Agarwal","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Farhan A Jadhav
+Name B: Farhan Raj Jadhav","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ravi Pawar
+Name B: Sri Ravi Pawar","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Subramaniam Nath Ghosh
+Name B: Subramaniam Chandra Ghosh","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Naresh Yadav
+Name B: Naresh Thakur","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SNEHA MENON
+Name B: Sneha Menon","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Pillai Ganesh Mohan
+Name B: GANESH MOHAN PILLAI","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: V Mehta
+Name B: VENKATESH MEHTA","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: mohit banerjee
+Name B: Rohit Banerjee","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rakesh Chandra Chaudhary
+Name B: R Chandra Chaudhary","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Neha Gopal Verma
+Name B: Neha Gopal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: KRISHNA DEVI JADHAV
+Name B: Krishna Devi Jadhav","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sri Rajesh Pandey
+Name B: Rajesh Pandey","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sunil N Agarwal
+Name B: Sunil Nath Agarwal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: V Raj Pillai
+Name B: Abdul Raj Pillai","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sunil Nath Patel
+Name B: Anil Nath Patel","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Pandey Mohit Nath
+Name B: Mohit Nath Pandey","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anitha Pawar
+Name B: Anita Pawar","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SNEHA SHETTY
+Name B: Sneha Setty","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Shaikh Ravi Gopal
+Name B: RAVI GOPAL SHAIKH","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""REORDERED""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rohit Gopal Shetty
+Name B: Shetty Rohit Gopal","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ramesh Gopal Mehta
+Name B: रमेश राज मेहता","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: दिनेश देशमुख
+Name B: DINESH DESHMUKH","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: IMRAN PRASAD GUPTA
+Name B: I Prasad Gupta","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: HITESH DEVI KHAN
+Name B: हितेश देवी ख़ान","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Neha Mohan Yadav
+Name B: NEHA MOHAN YADAV","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: फ़रहान प्रसाद राव
+Name B: V Prasad Rao","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: h nath iyer
+Name B: Hitesh Nath Iyer","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Suresh Nath Iyer
+Name B: Naresh Nath Iyer","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: shri श्रीनिवास नारायण ख़ान
+Name B: Srinivas Narayan Khan","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kiran Gopal Mukherjee
+Name B: Kiran Gopal Gowda","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: हरप्रीत मोहन मिश्रा
+Name B: H Mohan Mishra","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: PRIYA CHANDRA PILLAI
+Name B: Priya Nath Pillai","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: NARESH NARAYAN SHAIKH
+Name B: Naresh Narayan Shaikh","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""EXACT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Shrinivas Ghosh
+Name B: Srinivas Ghosh","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Debashish Raj Banerjee
+Name B: Debashish Raj Khan","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rakesh
+Name B: Rakesh Patel","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: नेहा मुखर्जी
+Name B: Neha Mukherjee","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Swati Verma
+Name B: Swathi Varma","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: priya r kaur
+Name B: PRIYA GOPAL KAUR","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ritesh Kulkarni
+Name B: Dinesh Kulkarni","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Manoj P Jadhav
+Name B: मनोज प्रसाद जाधव","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Subramaniam Gowda
+Name B: SUBRAMANIAM VERMA","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: विजय मोहन पाटिल
+Name B: Ramesh Mohan Patil","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anita Narayan Mukherjee
+Name B: Anita S Mukherjee","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: सुरेश दास
+Name B: Suresh Das","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: M Gopal Khan
+Name B: Harpreet Gopal Khan","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Suresh Shaikh
+Name B: SURESH SHAIKH","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Dr Ashok Gopal Yadav
+Name B: Ashok Gopal Yadav","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ANANYA YADAV
+Name B: अनन्या यादव","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: FARHAN GOWDA
+Name B: फ़रहान गौड़ा","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anita Nath Verma
+Name B: अनीता नाथ वर्मा","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ravi agarwal
+Name B: Ravi Pandey","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Deepak Devi Menon
+Name B: Deepak Raj Menon","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Imran Gopal Kaur
+Name B: इमरान गोपाल कुलकर्णी","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: shri debashish rao
+Name B: Debashish Rao","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Iyer Kiran Nath
+Name B: Kiran Nath Iyer","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Krishna Jadhav
+Name B: कृष्णा","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rekha Sheikh
+Name B: REKHA SHAIKH","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: KIRAN CHAUDHARY
+Name B: Kiran Gowda","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Hitesh Mohan Pawar
+Name B: Hitesh Gopal Pawar","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: MOHIT PRASAD PILLAI
+Name B: Pillai Mohit Prasad","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sandeep Raj Menon
+Name B: संदीप राज मेनन","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ritesh Agarwal
+Name B: R Agarwal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Suresh Nath Kulkarni
+Name B: Suresh Narayan Kulkarni","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Neha Kulkarni
+Name B: Sri Neha Kulkarni","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kiran Kulkarni
+Name B: Kiran Jadhav","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ROHIT PATEL
+Name B: Mohit Patel","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ganesh Prasad Verma
+Name B: ganesh p verma","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mukesh
+Name B: Mukesh Patil","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: T Nath Pawar
+Name B: Karthik Nath Pawar","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Nilesh M Patil
+Name B: Nilesh Mohan Patil","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Srinivas Gowda
+Name B: S Gowda","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sneha Prasad Kulkarni
+Name B: Sneha Gopal Kulkarni","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Divya Chandra Thakur
+Name B: Thakur Divya Chandra","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ashok Chandra Rao
+Name B: Ashok Gopal Rao","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: POOJA SHETTY
+Name B: Puja Setty","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Subramaniam Chandra Ghosh
+Name B: Subramaniam P Ghosh","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Murali Ghosh
+Name B: मुरली घोष","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: NARESH YADAV
+Name B: Naresh","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Divya Agarwal
+Name B: दिव्या अग्रवाल","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Priya M Ghosh
+Name B: Priya Narayan Ghosh","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Priya Nath
+Name B: Priya Nath Gupta","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kavita Agarwal
+Name B: Kavita Gopal Agarwal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mohammed Gopal Gupta
+Name B: Mohammed Chandra Gupta","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mohit Prasad Khan
+Name B: Mohit Raj Khan","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Abdul Jadhav
+Name B: Smt Abdul Jadhav","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Imran Shetty
+Name B: Shri. इमरान शेट्टी","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ROHIT PRASAD JADHAV
+Name B: Rohit Chandra Jadhav","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Krishna Mehta
+Name B: Krishnaa Mehta","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ravi Raj Chaudhary
+Name B: रवि राज चौधरी","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sandeep
+Name B: Sandeep Ghosh","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Farhan Iyer
+Name B: फ़रहान अय्यर","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Asok Deshmukh
+Name B: Ashok Deshmukh","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Suresh Shetty
+Name B: सुरेश","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mrs. Pooja Nath Chaudhary
+Name B: POOJA NATH CHAUDHARY","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ramesh Kulkarni
+Name B: Rakesh Kulkarni","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rohit Chandra Verma
+Name B: Rohit Gopal Verma","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harpreet Shetty
+Name B: Harprit Setty","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: कविता प्रसाद राव
+Name B: Kavita Nath Rao","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mahesh Raj Rao
+Name B: MAHESH CHANDRA RAO","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anil Yadav
+Name B: अनिल यादव","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ritesh Khan
+Name B: रितेश ख़ान","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SUNIL RAJ PAWAR
+Name B: Sunil Raj Pawar","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ganesh Pandey
+Name B: GANESH PANDEY","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ramesh Chandra Pawar
+Name B: Ramesh C Pawar","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harpreet Khan
+Name B: Harpreet","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ashok Pandey
+Name B: अशोक कौर","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: NILESH CHANDRA THAKUR
+Name B: Dr Nilesh Chandra Thakur","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: सुनील प्रसाद गुप्ता
+Name B: T Prasad Gupta","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: sunil banerjee
+Name B: Anil Banerjee","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harprit Gopal Thakur
+Name B: Harpreet Gopal Thakur","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Dipak Varma
+Name B: DEEPAK VERMA","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SWATI GHOSH
+Name B: Swati Ghosh","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rajesh Prasad Patil
+Name B: RAJESH PRASAD AGARWAL","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ABDUL SHAIKH
+Name B: Deepak Shaikh","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Debashish More
+Name B: Debashish Shetty","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SUNIL NARAYAN CHAUDHARY
+Name B: Sunil Narayan Chaudhary","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harpreet Chandra Thakur
+Name B: Harpreet Raj Thakur","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Hitesh Gopal Menon
+Name B: Hitesh Gopal Shetty","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SURESH RAJ NAIR
+Name B: K Raj Nair","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: M Mishra
+Name B: MAHESH MISHRA","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Priya Pillai
+Name B: प्रिया पिल्लई","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: pooja pawar
+Name B: Pooja Agarwal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: IMRAN RAO
+Name B: Mrs Imran Rao","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Imran Narayan Pandey
+Name B: Imran Gopal Pandey","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: मनोज गोपाल गुप्ता
+Name B: Harpreet Gopal Gupta","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Shobha Devi Shetty
+Name B: Shobha Devi Pawar","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Neha Raj Mukherjee
+Name B: Neha Chandra Mukherjee","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sandeep A Kulkarni
+Name B: संदीप राज कुलकर्णी","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mukesh Gopal Jadhav
+Name B: मुकेश गोपाल जाधव","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: g nath pillai
+Name B: IMRAN NATH PILLAI","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rekha Raj Verma
+Name B: Rekha Chandra Verma","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mohammed Mukherjee
+Name B: MOHAMMED PAWAR","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ganesh Narayan Mishra
+Name B: मिश्रा गणेश नारायण","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Vijay Agarwal
+Name B: Vijai Aggarwal","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ghosh Rohit Narayan
+Name B: Rohit Narayan Ghosh","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Dinesh Deshmukh
+Name B: Dinesh Verma","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ANITA SHAIKH
+Name B: Anita Mehta","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Krishnaa Jadhav
+Name B: Krishna Jadhav","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Minakshi Patel
+Name B: Meenakshi Patel","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: राकेश चंद्र मेनन
+Name B: Rakesh Prasad Menon","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: DEEPAK PRASAD KHAN
+Name B: Deepak Prasad Khan","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: NILESH SHETTY
+Name B: nilesh","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: rakesh prasad gowda
+Name B: Rakesh Nath Gowda","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anil Raj Kulkarni
+Name B: Kulkarni Anil Raj","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mohammed Mishra
+Name B: KARTHIK MISHRA","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SURESH NARAYAN PILLAI
+Name B: sri. suresh narayan pillai","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Vijay Kaur
+Name B: Vijay Yadav","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: MAHESH GOPAL AGARWAL
+Name B: Mahesh Gopal Agarwal","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Nilesh Mohan Kaur
+Name B: Nilesh M Kaur","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Harpreet Mohan Kaur
+Name B: Harpreet Prasad Kaur","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Suresh Chandra Kaur
+Name B: SURESH NARAYAN KAUR","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Asok Ghosh
+Name B: Ashok Ghosh","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Farhan Prasad Gupta
+Name B: Farhan Devi Gupta","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Sunil Yadav
+Name B: Anil Yadav","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: A Thakur
+Name B: Ashok Thakur","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kiran Mohan Shaikh
+Name B: Kiran Mohan Verma","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Imran Narayan Iyer
+Name B: I Narayan Iyer","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: mohammed kulkarni
+Name B: Mohammed Chaudhary","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Kiran Raj Thakur
+Name B: किरण राज ठाकुर","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Anita N Mishra
+Name B: Anita Narayan Mishra","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Swati Khan
+Name B: स्वाति ख़ान","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: ANIL RAJ GHOSH
+Name B: Anil Raj Ghosh","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Murali Pillai
+Name B: Muraly Pillay","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SURESH IYER
+Name B: Suresh Iyer","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""EXACT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Murali Yadav
+Name B: M Yadav","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Meenakshi Chandra Mukherjee
+Name B: Meenakshi Prasad Mukherjee","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Meenakshi Mohan Pillai
+Name B: Pillai Meenakshi Mohan","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""REORDERED""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Rakesh Raj Chaudhary
+Name B: RAKESH RAJ CHAUDHARY","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"```json
+{""decision"": ""SAME"", ""reason"": ""EXACT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: श्रीनिवास नाथ दास
+Name B: Srinivas Nath Das","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Naresh Prasad Pandey
+Name B: पांडे नरेश प्रसाद","{""decision"": ""SAME"", ""reason"": ""REORDERED""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Bhavesh Raj Menon
+Name B: Bhavesh Devi Menon","{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""MIDDLE_NAME_MISMATCH""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Abdool Mehta
+Name B: Abdul Mehta","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Karthik Devi Pillai
+Name B: Kum. Karthik Devi Pillai","{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}",,"{""decision"": ""SAME"", ""reason"": ""HONORIFIC""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: DEBASHISH VERMA
+Name B: Debashish Pandey","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: T Chandra Patil
+Name B: Dinesh Chandra Patil","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: P Prasad Rao
+Name B: ASHOK PRASAD RAO","{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}",,"```json
+{""decision"": ""DIFFERENT"", ""reason"": ""INITIAL_CONFLICT""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: मुरली बनर्जी
+Name B: Murali Banerjee","{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: harpreet patil
+Name B: Harpreet Rao","{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""SURNAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Deepak Mehta
+Name B: Deepak","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: SUNIL MOHAN MENON
+Name B: Sunil Mohan","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Ritesh Agarwal
+Name B: Dinesh Agarwal","{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}",,"{""decision"": ""DIFFERENT"", ""reason"": ""GIVEN_NAME_MISMATCH""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: V Agarwal
+Name B: Venkatesh Agarwal","{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""INITIALS""}
+```"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Farhan Chandra Varma
+Name B: Farhan Chandra Verma","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: गणेश मोहन यादव
+Name B: Ganesh Mohan Yadav","{""decision"": ""SAME"", ""reason"": ""EXACT""}",,"{""decision"": ""SAME"", ""reason"": ""SCRIPT_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Debashish Ghosh
+Name B: Debasish Ghosh","{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}",,"{""decision"": ""SAME"", ""reason"": ""SPELLING_VARIANT""}"
+"You verify names for Indian KYC. Compare the two names and reply with JSON only: {""decision"": D, ""reason"": R}.
+SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
+NEEDS_PROOF: INITIALS (a part is only an initial that matches), MISSING_PART (a part is absent), SURNAME_MISMATCH (given name matches, surname differs).
+DIFFERENT: GIVEN_NAME_MISMATCH, MIDDLE_NAME_MISMATCH, INITIAL_CONFLICT (an initial does not match the full part).
+
+Name A: Mohit Jadhav
+Name B: mohit","{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}",,"```json
+{""decision"": ""NEEDS_PROOF"", ""reason"": ""MISSING_PART""}
+```"

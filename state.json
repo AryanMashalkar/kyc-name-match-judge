@@ -1,0 +1,54 @@
+{
+  "train_dataset_id": "4bf08d80-8fee-4d82-98bc-d51def1df9de",
+  "run_raw_id": "ec972603-10b2-4a3c-8e5e-05117031a542",
+  "adapt_pilot": {
+    "run_id": "dataset-25111b94-01ef-4566-9a3d-f670c059523b-1797445406500",
+    "dataset_id": "25111b94-01ef-4566-9a3d-f670c059523b",
+    "estimated_minutes": 13.0,
+    "estimated_credits_consumed": 2.0,
+    "estimate": false,
+    "blueprint": "KYC safety: never answer SAME when unsure. Keep the completion exactly as the given JSON; do not change decision or reason.",
+    "multimodal_pricing_applied": false,
+    "credit_multiplier": null,
+    "estimatedMinutes": 13,
+    "estimatedCreditsConsumed": 2,
+    "multimodalPricingApplied": false
+  },
+  "train_v2_dataset_id": "b2051ee0-529f-4377-8a42-8b23265e297e",
+  "run_v2_4b": "e4fbb281-f47f-4f45-8c9b-b79461b75a8f",
+  "invent_lexicon": {
+    "estimate": false,
+    "id": "bcf226d8-2597-4ec7-9dfb-a3953831f5d7",
+    "name": "kyc-name-lexicon",
+    "training_type": "instruction_dataset",
+    "domains": [
+      "language",
+      "culture"
+    ],
+    "subdomains": [
+      "language.writing_systems",
+      "language.localization",
+      "culture.cultural_identity",
+      "culture.language_culture"
+    ],
+    "rows": 400,
+    "dataset_description": "Indian personal names as written on KYC documents (PAN card in English, Aadhaar/voter ID in Hindi or Marathi Devanagari). Each row: prompt = 'Name part type: given|middle|surname, region: <state>'; completion = JSON {\"latin\": \"<common English spelling>\", \"variants\": [other English spellings], \"devanagari\": \"<Devanagari spelling>\"}. Cover Maharashtra, UP, Bihar, MP, Rajasthan, Gujarat, Punjab, Bengal, South India; Hindu, Muslim, Sikh, Christian, Jain names. Every row a different name.",
+    "constraints": {
+      "language": "English",
+      "prompt": [
+        "Format: Name part type: given|middle|surname, region: <state>"
+      ],
+      "completion": [
+        "Format: JSON",
+        "Required structure: {\"latin\": \"<common English spelling>\", \"variants\": [other English spellings], \"devanagari\": \"<Devanagari spelling>\"}"
+      ]
+    },
+    "constraints_status": "applied",
+    "status": "running",
+    "created_at": "2026-12-17T07:19:48.783000Z",
+    "estimated_credits": 40.0,
+    "available_credits": 1247.999975
+  },
+  "train_v3_dataset_id": "53895e0b-20b8-4f62-9bc0-8ddf845b550e",
+  "run_v3_4b": "a4e61e01-ea8d-40e6-ac8b-e1c7e49ff4ed"
+}

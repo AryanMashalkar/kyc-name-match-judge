@@ -1,0 +1,440 @@
+{"id": "test-0356", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Sourav Joshi' and Name B 'सौरव जोशी' represent the same name with a transliteration"}
+{"id": "test-0042", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0227", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0372", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0218", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0376", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Naidu, Chetan, Baburao) in different order.\"}\n"}
+{"id": "test-0315", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0284", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0364", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0104", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Given name 'Arun' matches exactly, surname 'Shah' matches exactly, but 'Lal' is a common spelling variant"}
+{"id": "test-0244", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0322", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0019", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0342", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A has a space and period before 'seema', while Name B has a space before 'Seema'. The core name parts"}
+{"id": "test-0140", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0229", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0187", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0420", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Chetan, Lal, Reddy) with different order.\"}\n"}
+{"id": "test-0105", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0296", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0184", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0280", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0377", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0271", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0345", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0115", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0143", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Both names have the same given name (Seema), surname (Shankar), and location (Naidu), but the spelling of"}
+{"id": "test-0096", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Tarun' is a transliteration of the Hindi name 'Varun'. The surname 'Ansari' matches exactly in"}
+{"id": "test-0179", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0013", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0120", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0370", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0161", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0005", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0321", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Tarun, Kumar, Sharma) with new order.\"}\n"}
+{"id": "test-0036", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0390", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0197", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0130", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0029", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'अमित' (Amit) does not match 'Amit' (Amit Reddy) when considering the"}
+{"id": "test-0043", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0147", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0323", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0292", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials (REEMA) do not match the full given name (REEMA SHARMA)\"}\n"}
+{"id": "test-0020", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0347", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0154", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0389", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0407", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0278", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"First name 'Jyothi' is a valid spelling variant of 'Jyoti'.\"}\n"}
+{"id": "test-0252", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0173", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0359", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'ARUN SINGH' and Name B 'अरुण तिवारी' represent the same name in different"}
+{"id": "test-0085", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0122", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A has a transliterated 'सीमा' (Seema) which is a common spelling variant of 'Seema' in Name"}
+{"id": "test-0208", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'G Lal Reddy' and Name B 'सीमा लाल रेड्डी' share the same surname 'L"}
+{"id": "test-0409", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Prakash, Lal, Naidu) with new order.\"}\n"}
+{"id": "test-0190", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0003", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0172", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0242", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0166", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0238", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0332", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Prakash' and surname 'Baburao' match exactly; only the order of the full name is different.\""}
+{"id": "test-0054", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0240", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0334", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0241", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0078", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0375", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0365", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0163", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0396", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0219", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Seema' matches Name B 'सीमा' (same spelling variant), 'G' matches 'बाबूरा"}
+{"id": "test-0374", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0256", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0100", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Tarun' matches exactly, surname 'Kamble' matches exactly, and honorific 'Mrs.' differs only in case"}
+{"id": "test-0319", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0216", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0249", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0057", "output": "{\"decision\": \"SAME\", \"reason\": \"REORDERED\"}\n"}
+{"id": "test-0023", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Title 'Dr' differs between Name A and Name B, but the core name components (Jyoti Shankar Naidu) are"}
+{"id": "test-0267", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Given name 'Arun' and surname 'Shankar' match exactly. The surname 'Reddy' is a common spelling variant"}
+{"id": "test-0263", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0071", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 's tiwari' is a transliteration of 'S Tiwari' (Sanskrit: Saurav"}
+{"id": "test-0415", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0289", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0223", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0304", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0285", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0233", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0052", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0017", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials (L) do not match the full given name (Lakshmi)\"}\n"}
+{"id": "test-0076", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0248", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0302", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0099", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0139", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0164", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0011", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0354", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Given name 'Chetan' and surname 'Baburao' are present in both names, but their order is swapped between the two"}
+{"id": "test-0282", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0211", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Given name 'Reema' and surname 'Shankar' match exactly; surname 'Ansari' is reordered to the front.\"}"}
+{"id": "test-0068", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (given name, surname, middle name) in different order.\"}\n"}
+{"id": "test-0434", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'P Naidu' is a transliteration of Name B 'प्रकाश नायडू'. The surname 'N"}
+{"id": "test-0395", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0358", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0221", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0180", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Sourav Tiwari' and Name B 'सौरव तिवारी' represent the same name with different"}
+{"id": "test-0194", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0269", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Given name 'Tarun' matches exactly, surname 'Joshi' matches exactly, but surname 'Lal' is a common spelling"}
+{"id": "test-0063", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0260", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A (Sunita Shankar Reddy) and Name B (सुनीता शंकर चटर्जी)"}
+{"id": "test-0191", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0320", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0217", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0024", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0091", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0262", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0038", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0070", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0232", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Name B includes the honorific 'Dr' which is not present in Name A, but the core name components (Sunita,"}
+{"id": "test-0084", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0303", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials match (Prakash), but Name B is incomplete and lacks the surname Chatterjee.\"}\n"}
+{"id": "test-0397", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Reema' matches exactly, surname 'Tiwari' matches exactly, and honorific 'Mrs.' differs only in"}
+{"id": "test-0429", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0230", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Seema' does not match 't'\"}\n"}
+{"id": "test-0403", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0295", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0127", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0129", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name B uses Devanagari script (रीमा कांबले) while Name A uses Latin script (SEEMA KAMBLE"}
+{"id": "test-0237", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0326", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0167", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0290", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name B is a transliteration of Name A using Devanagari script, representing the same name.\"}\n"}
+{"id": "test-0074", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0300", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A and Name B have the same given name (Amit) and surname (Shankar Reddy), but the last name"}
+{"id": "test-0175", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0417", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0368", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0264", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0291", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0073", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0200", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Arun, Baburao, Joshi) with new order.\"}\n"}
+{"id": "test-0159", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0266", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Lakshmi, Baburao, Shah) with new order.\"}\n"}
+{"id": "test-0046", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Sunita, Baburao, Ansari) with new order.\"}\n"}
+{"id": "test-0092", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0225", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'S Kumar' does not match 'SEEMA'\"}\n"}
+{"id": "test-0351", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0340", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A (K Baburao Naidu) and Name B (तुषार बाबूराव नायडू"}
+{"id": "test-0246", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0236", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0402", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0087", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0336", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0360", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0287", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Tushar' matches exactly, surname 'Reddy' matches exactly, and title 'Dr' differs only in honor"}
+{"id": "test-0255", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0231", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0025", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0274", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0298", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials mismatch: 'TUSHAR' in Name A does not match 'Tushar' in Name B (case difference"}
+{"id": "test-0349", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0203", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0034", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0422", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Sunita' matches Name B 'सुनीता' as a spelling variant (same name in another script)."}
+{"id": "test-0006", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials (S) match, but full name mismatch (Sumit Shah vs Sumit) indicates missing part.\"}\n"}
+{"id": "test-0362", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0060", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials mismatch: 'S' in Name A does not match 'Seema' in Name B\"}\n"}
+{"id": "test-0401", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials mismatch: 'P' in Name B does not match 'Prakash' in Name A\"}\n"}
+{"id": "test-0113", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"First name 'Jyoti' is a common spelling variant of 'Jyothi'\"}\n"}
+{"id": "test-0205", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'SUNITA' matches, but 'KUMAR' differs from 'Chatterjee'\"}\n"}
+{"id": "test-0363", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0413", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials mismatch: 'Tushar' is an initial, but 'तुषार' is a full name in Dev"}
+{"id": "test-0431", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Gurpreet, Shankar, Joshi) with new order.\"}\n"}
+{"id": "test-0226", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0435", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0183", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0247", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0045", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0327", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0339", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0058", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0158", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0265", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0288", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Reema, Kumar, Kamble) with different order.\"}\n"}
+{"id": "test-0066", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0155", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0108", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0297", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0117", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0243", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0055", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0228", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0392", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0310", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses Devanagari script (नायडू अरुण बाबूराव) while Name B uses"}
+{"id": "test-0341", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0111", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0387", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0311", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0162", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0081", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0235", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0254", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Sangeeta' matches exactly, surname 'Singh' matches exactly, and 'Shri.' is a common honor"}
+{"id": "test-0361", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Saurav Kumar Reddy' and Name B 'Sourav Lal Reddy' share the same surname 'Red"}
+{"id": "test-0388", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0014", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name B is a lowercase spelling variant of Name A.\"}\n"}
+{"id": "test-0150", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0234", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0436", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0344", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"First name 'Prakash' is an accepted spelling variant of 'Prakas'\"}\n"}
+{"id": "test-0286", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0072", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0186", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses English transliteration (Chetan V Chatterjee) while Name B uses Devanagari script (चेतन"}
+{"id": "test-0277", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Nikhil, Lal, Kamble) with new order.\"}\n"}
+{"id": "test-0215", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0333", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Both names have the same given name 'Sumit' and surname 'Tewari', but the surname spelling differs ('TIWARI"}
+{"id": "test-0062", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0138", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0283", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0384", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0350", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0012", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A has a space before 'aryan' and 'ansari', while Name B has a space between 'aryan' and"}
+{"id": "test-0399", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A and Name B are identical except for the capitalization of the first name (Laxmi vs. Lakshmi).\"}"}
+{"id": "test-0279", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A (ARUN SHANKAR JOSHI) and Name B (अरुण शंकर जोशी) represent the"}
+{"id": "test-0259", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0044", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0037", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Arun' matches Name B 'अरुण' (Hindi transliteration of Arun) and 'Ans"}
+{"id": "test-0114", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0385", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0381", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0109", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0378", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0031", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0153", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0185", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0128", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0305", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0049", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0134", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Arun, Baburao, Kamble) with different order.\"}\n"}
+{"id": "test-0437", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Tarun' does not match 'FATIMA'\"}\n"}
+{"id": "test-0418", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0425", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0048", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0398", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0406", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0118", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0035", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Sourav, Shankar, Joshi) with new order.\"}\n"}
+{"id": "test-0192", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0107", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0299", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Varun, Baburao, Ansari) with different order.\"}\n"}
+{"id": "test-0097", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0400", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0165", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0174", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0137", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0393", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0193", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials (Jyoti) do not match the full given name (Jyoti Reddy)\"}\n"}
+{"id": "test-0018", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0405", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0002", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Nikhil' matches, surname 'Tiwari' matches, and title 'Lal' differs only in case"}
+{"id": "test-0367", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses Devanagari script (गुरप्रीत) while Name B uses Latin script (Gurpreet)."}
+{"id": "test-0098", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0343", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0082", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0355", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0251", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0001", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0198", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0325", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0261", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0040", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0102", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Both names have the same given name 'Tushar' and surname 'Reddy', but the spelling of the surname differs ('Red"}
+{"id": "test-0079", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Prakash, Kumar, Ansari) in different order.\"}\n"}
+{"id": "test-0064", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses Devanagari script (सीमा लाल तिवारी) while Name B uses Latin script (Seema Shank"}
+{"id": "test-0093", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0177", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Gurpreet' matches exactly, surname 'Naidu' matches exactly, and title 'Dr.' is a common"}
+{"id": "test-0253", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0404", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0009", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0022", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0028", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0142", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0007", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0110", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0170", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0416", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0275", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0061", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0371", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0421", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0222", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0151", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0308", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0294", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0051", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0268", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses English transliteration (Sunita), Name B uses Devanagari script (Sunita) with same characters"}
+{"id": "test-0178", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Lakshmi, Kumar, Joshi) with new order.\"}\n"}
+{"id": "test-0410", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0433", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0090", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Given name 'Sourav' and surname 'Lal' are present in both names, but their order is swapped between the two inputs"}
+{"id": "test-0408", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0313", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0353", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Fatima' matches exactly, surname 'Chatterjee' matches exactly, and title 'Dr.' is a common honor"}
+{"id": "test-0316", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0132", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0077", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0145", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Given name 'Seema' and surname 'Lal' are present in both names, but their order is swapped between the two.\"}"}
+{"id": "test-0309", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials in Name B (Kum.) do not match the full given name in Name A (Seema).\"}\n"}
+{"id": "test-0373", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Varun' matches Name B 'वरुण' as a spelling variant (Devanagari transliteration of the"}
+{"id": "test-0438", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0088", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0188", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0148", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0135", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Both names share the same given name 'Reema' and surname 'Reddy', with only a minor spelling variation in the last name"}
+{"id": "test-0000", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0272", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0427", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0210", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0171", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0094", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0432", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0039", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Reema' is an accepted English spelling variant of Name B 'रीमा' (Riema), which is the"}
+{"id": "test-0207", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0424", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Sourav Joshi' does not match 'Sourav'\"}\n"}
+{"id": "test-0027", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0330", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0369", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0428", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0196", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0149", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0083", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Aryan' is a transliteration of the Indian name 'आर्यन' (Aryan), which is a"}
+{"id": "test-0026", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0169", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0112", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0348", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0059", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0293", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0133", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Sri. Chetan' does not match 'Chetan'\"}\n"}
+{"id": "test-0419", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0220", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0281", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch\"}\n"}
+{"id": "test-0224", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0010", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0380", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0106", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0386", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0213", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0201", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0314", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0121", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0414", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0168", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0119", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0352", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0331", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Mrs. Arun' vs 'Arun'\"}\n"}
+{"id": "test-0258", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0030", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0125", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A uses English transliteration (Arun Lal), while Name B uses Devanagari script (अरुण लाल"}
+{"id": "test-0250", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0307", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0008", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0276", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Tarun' matches exactly, surname 'Naidu' matches exactly, and title 'Dr.' differs only in case.\""}
+{"id": "test-0317", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0301", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0318", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials mismatch: 'M' in Name A does not match 'L' in Name B\"}\n"}
+{"id": "test-0270", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0430", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Name B has a title 'Dr.' added to the beginning, while the core name 'TUSHAR ANSARI' matches exactly"}
+{"id": "test-0382", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Aryan' does not match 'Faatiya'\"}\n"}
+{"id": "test-0182", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Given name mismatch: 'Varun' does not match 'Varun Naidu'\"}\n"}
+{"id": "test-0103", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0273", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0189", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (Naidu, Tarun, Lal) with different order.\"}\n"}
+{"id": "test-0080", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"First name 'Sunita' is an accepted spelling variant of 'Suneeta'\"}\n"}
+{"id": "test-0412", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0146", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0209", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0067", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A has a Devanagari transliteration 'Kum सुमित तिवारी' where 'Kum' is a common"}
+{"id": "test-0141", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0152", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0156", "output": "{\"decision\": \"SAME\", \"reason\": \"REORDERED\"}\n"}
+{"id": "test-0204", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"Initials (Seema) do not match the full given name (Seema Singh)\"}\n"}
+{"id": "test-0144", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0089", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Given name 'Tarun' matches exactly, surname 'Baburao Ansari' matches exactly, and title 'Mr' differs"}
+{"id": "test-0004", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0245", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0206", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0157", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Given name 'Sumit' matches exactly. Surname 'Chatterjee' is a spelling variant of 'Chatterji' ("}
+{"id": "test-0357", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0338", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0086", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0426", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A (TARUN SINGH) and Name B (वरुण सिंह) represent the same name with different scripts ("}
+{"id": "test-0015", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0423", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0335", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Given name 'Fatima' matches exactly, surname 'Shah' matches exactly, but surname 'Lal' is a common spelling"}
+{"id": "test-0366", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0116", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test-0257", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "test-0065", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0312", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0439", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0383", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0214", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0391", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0124", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A and Name B have the same given name 'Arun' and surname 'Chatterjee', but Name B uses an alternative"}
+{"id": "test-0033", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0095", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0328", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0176", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "test-0199", "output": "{\"decision\": \"HONORIFIC\", \"reason\": \"Name A has honorific 'Smt.' which is a title, while Name B is the standard spelling of the same person.\"}"}
+{"id": "test-0346", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A is transliterated into Devanagari script (Lakshmi Chatterjee), while Name B is provided in Latin"}
+{"id": "test-0069", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0126", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'A Naidu' is a transliteration of Name B 'आर्यन नायडू'. The first part"}
+{"id": "test-0016", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0047", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Both names have the same given name 'Amit' and surname 'Kumar', but the last name spelling differs ('Tewari"}
+{"id": "test-0306", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0123", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Same parts (given name, surname, middle name) in different order.\"}\n"}
+{"id": "test-0101", "output": "{\"decision\": \"REORDERED\", \"reason\": \"Given name 'Shah' and surname 'Tushar Shankar' are swapped in Name B compared to Name A.\"}\n"}
+{"id": "test-0041", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0160", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"Name A is a single word (Devanagari script), while Name B is a two-word name (English script with a surname)."}
+{"id": "test-0131", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0239", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Sumit' is an accepted alternate spelling of Name B 'अमित' (Amrit), and 'Singh'"}
+{"id": "test-0379", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0324", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0181", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0021", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'T Kumar Joshi' and Name B 'सुमित कुमार जोशी' share the same surname 'Joshi'"}
+{"id": "test-0202", "output": "{\"decision\": \"SAME\", \"reason\": \"SPELLING_VARIANT\"}\n"}
+{"id": "test-0075", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0195", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0212", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0056", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0053", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0136", "output": "{\"decision\": \"SPELLING_VARIANT\", \"reason\": \"Name A 'Nikhil' matches Name B 'निखिल' as a spelling variant (Devanagari transliteration of"}
+{"id": "test-0329", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0337", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0050", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0032", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0394", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test-0411", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}

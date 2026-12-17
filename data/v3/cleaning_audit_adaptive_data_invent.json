@@ -1,0 +1,13 @@
+{
+ "rows": 157,
+ "code_fence_stripped": 27,
+ "bad_json": 0,
+ "bad_fields": 0,
+ "not_devanagari": 6,
+ "latin_not_ascii": 1,
+ "transliteration_mismatch": 12,
+ "duplicate": 4,
+ "overlaps_existing_pool": 66,
+ "kept": 68,
+ "variants_dropped": 148
+}

@@ -1,0 +1,42 @@
+# KYC name-mismatch judge
+
+This is a small, self-hostable model that decides whether two Indian names, taken from two KYC documents, belong to the same person. It answers SAME, NEEDS_PROOF or DIFFERENT, with a reason. It handles Latin and Devanagari, honorifics, initials, reordering, spelling variants and one-letter lookalikes.
+
+The model is a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**, built for the Adaptive Intelligence Challenge.
+
+- Model: `HF_USER/kyc-name-match-judge-qwen3.5-4b` on Hugging Face and Kaggle
+- Dataset: `HF_USER/indian-kyc-name-pairs` on Hugging Face and Kaggle
+- Demo: Hugging Face Space `HF_USER/kyc-name-match-judge`
+- Full results, training details and the data-cleaning audit are in the model card: [`release_v3/README.md`](release_v3/README.md)
+
+## Repository
+
+| Path | What it does |
+|---|---|
+| `make_data.py`, `make_data_v2.py`, `make_data_v3.py` | Build the synthetic name pairs (labels are set by construction, and test names are held out) |
+| `evaluate.py` | Scoring (macro-F1, false-accept, reason accuracy, valid JSON) and the classical fuzzy baselines |
+| `infer_cpu.py` | Runs a base model or base + adapter on a test file (CPU, bf16) |
+| `master_table.py` | Builds the ablation table from `preds/` |
+| `upload.py`, `launch.py`, `status.py`, `adaption_client.py` | Upload data and run AutoScientist through the Adaption SDK |
+| `publish_hf.py`, `publish_kaggle.py` | Publish model and dataset (dry run unless `--yes`) |
+| `space/` | Gradio demo for a Hugging Face Space |
+| `data/` | Train and test sets (`data/v3/` for v3) |
+| `preds/` | Model outputs behind every number in the cards |
+| `release/` | v2 cards (fallback), `release_v3/` v3 cards and results |
+
+## Reproduce
+
+```bash
+pip install adaption transformers peft torch indic_transliteration
+python make_data.py && python make_data_v2.py
+python make_data_v3.py data/v3/lexicon_raw_chat.csv
+export ADAPTION_API_KEY=...            # your own key; key.txt is git-ignored
+python infer_cpu.py --model Qwen/Qwen3.5-4B --adapter <adapter dir> --out preds/x.jsonl
+python evaluate.py preds/x.jsonl
+```
+
+Load the adapter with `AutoModelForImageTextToText`, not `AutoModelForCausalLM`. With the latter, PEFT silently drops every LoRA layer (see the model card).
+
+## License
+
+Code and model: Apache 2.0. Dataset: CC BY 4.0.

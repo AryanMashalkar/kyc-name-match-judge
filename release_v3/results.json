@@ -1,0 +1,117 @@
+{
+ "Classical fuzzy (Levenshtein + token sort)": {
+  "test_v1 (440)": {
+   "macro_f1": 54.3,
+   "hard_f1": 27.3,
+   "false_accept": 11.2,
+   "valid_json": null,
+   "reason_acc": null
+  },
+  "test_v2 (440)": {
+   "macro_f1": 54.2,
+   "hard_f1": 27.9,
+   "false_accept": 13.3,
+   "valid_json": null,
+   "reason_acc": null
+  },
+  "cross-script (330)": {
+   "macro_f1": 16.4,
+   "hard_f1": 16.4,
+   "false_accept": 0.0,
+   "valid_json": null,
+   "reason_acc": null
+  }
+ },
+ "Untrained Qwen3.5-4B, few-shot": {
+  "test_v1 (440)": {
+   "macro_f1": 75.7,
+   "hard_f1": 68.0,
+   "false_accept": 5.8,
+   "valid_json": 100.0,
+   "reason_acc": 75.9
+  },
+  "test_v2 (440)": {
+   "macro_f1": 72.7,
+   "hard_f1": 65.4,
+   "false_accept": 7.1,
+   "valid_json": 100.0,
+   "reason_acc": 76.8
+  },
+  "cross-script (330)": {
+   "macro_f1": 43.9,
+   "hard_f1": 43.9,
+   "false_accept": 32.4,
+   "valid_json": 100.0,
+   "reason_acc": 27.6
+  }
+ },
+ "Tuned Qwen3.5-2B v1": {
+  "test_v1 (440)": {
+   "macro_f1": 70.5,
+   "hard_f1": 67.6,
+   "false_accept": 6.7,
+   "valid_json": 100.0,
+   "reason_acc": 65.5
+  },
+  "test_v2 (440)": {
+   "macro_f1": 68.5,
+   "hard_f1": 67.8,
+   "false_accept": 8.3,
+   "valid_json": 100.0,
+   "reason_acc": 63.6
+  },
+  "cross-script (330)": {
+   "macro_f1": 51.7,
+   "hard_f1": 51.7,
+   "false_accept": 43.4,
+   "valid_json": 100.0,
+   "reason_acc": 39.4
+  }
+ },
+ "Tuned Qwen3.5-4B v2": {
+  "test_v1 (440)": {
+   "macro_f1": 96.2,
+   "hard_f1": 92.3,
+   "false_accept": 0.4,
+   "valid_json": 100.0,
+   "reason_acc": 96.6
+  },
+  "test_v2 (440)": {
+   "macro_f1": 95.7,
+   "hard_f1": 92.4,
+   "false_accept": 1.2,
+   "valid_json": 100.0,
+   "reason_acc": 96.1
+  },
+  "cross-script (330)": {
+   "macro_f1": 91.7,
+   "hard_f1": 91.7,
+   "false_accept": 2.3,
+   "valid_json": 100.0,
+   "reason_acc": 88.5
+  }
+ },
+ "Tuned Qwen3.5-4B v3": {
+  "test_v1 (440)": {
+   "macro_f1": 98.1,
+   "hard_f1": 96.4,
+   "false_accept": 0.0,
+   "valid_json": 100.0,
+   "reason_acc": 98.2
+  },
+  "test_v2 (440)": {
+   "macro_f1": 97.9,
+   "hard_f1": 97.2,
+   "false_accept": 1.2,
+   "valid_json": 100.0,
+   "reason_acc": 98.2
+  },
+  "cross-script (330)": {
+   "macro_f1": 94.5,
+   "hard_f1": 94.5,
+   "false_accept": 2.3,
+   "valid_json": 100.0,
+   "reason_acc": 91.5
+  }
+ }
+}

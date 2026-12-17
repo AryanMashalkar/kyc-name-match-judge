@@ -1,0 +1,25 @@
+# Secrets: never commit
+key.txt
+*.key
+.env
+.env.*
+kaggle.json
+**/.kaggle/
+*token*.txt
+hf_token*
+*.pem
+
+# Large or generated files (weights go to Hugging Face and Kaggle, not GitHub)
+models/
+*.safetensors
+*.bin
+*.tgz
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal notes
+MORNING.md
+HANDOFF.md
+bundle/

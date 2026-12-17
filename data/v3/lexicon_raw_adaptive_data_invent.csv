@@ -1,0 +1,616 @@
+enhanced_prompt,enhanced_completion
+"Name part type: middle, region: Sikkim","{""latin"": ""Sikkim"", ""variants"": [""Sikkim""], ""devanagari"": ""सिक्किम""}"
+"Name part type: given, region: Assam","{""latin"": ""Ranjit"", ""variants"": [""Ranjet"", ""Ranjeet""], ""devanagari"": ""रञ्जित""}"
+"Name part type: surname, region: Punjab; examine the linguistic sovereignty asserted by keeping this Sikh surname in its original phonetic spirit despite the constraints of English and Devanagari systems.","```json
+{
+  ""latin"": ""Sidhu"",
+  ""variants"": [
+    ""Siddhu""
+  ],
+  ""devanagari"": ""सिद्धू""
+}
+```"
+"Name part type: given, region: Maharashtra; observe how this Hindu name's Sanskrit origin is preserved or altered through the dual lenses of English bureaucracy and Marathi Devanagari script.","{""latin"": ""Sandip"", ""variants"": [""Sandeep"", ""Sandeepa""], ""devanagari"": ""संदीप""}"
+"Name part type: surname, region: Nagaland","{""latin"": ""Ao"", ""variants"": [""Aoo""], ""devanagari"": ""आओ""}"
+"Name part type: surname, region: Telangana","{
+  ""latin"": ""Reddy"",
+  ""variants"": [
+    ""Reddi"",
+    ""Raddy"",
+    ""Reddygaru""
+  ],
+  ""devanagari"": ""रेड्डी""
+}"
+"Name part type: surname, region: Tripura","{""latin"": ""Debbarma"", ""variants"": [""Deb Burman"", ""Debburma"", ""Debvarma""], ""devanagari"": ""देबबर्मा""}"
+"Name part type: surname, region: Kerala; trace the ancient trade links suggested by this Syrian Christian surname as it is transliterated into English and approximated in Devanagari.","```json
+{
+  ""latin"": ""Tharakkan"",
+  ""variants"": [
+    ""Tharakan"",
+    ""Tarakan""
+  ],
+  ""devanagari"": ""तरक्कन""
+}
+```"
+"Name part type: surname, region: Maharashtra; completion = JSON {""latin"": ""Patil"", ""variants"": [""Patel"", ""Patill""], ""devanagari"": ""पाटील""}","{""latin"": ""Patil"", ""variants"": [""Patel"", ""Patill""], ""devanagari"": ""पाटील""}"
+"Name part type: middle, region: Jharkhand","{""latin"": ""middle"", ""variants"": [""mid"", ""central""], ""devanagari"": ""मध्य""}"
+"Name part type: given, region: Maharashtra; consider the layered etymology of this Marathi name as it appears in colonial records versus modern civic identity.","```json
+{
+  ""latin"": ""Vitthal"",
+  ""variants"": [
+    ""Vittal""
+  ],
+  ""devanagari"": ""विठ्ठल""
+}
+```"
+"Name part type: given, region: Tamil Nadu","{
+  ""latin"": ""Karthik"",
+  ""variants"": [
+    ""Karthick"",
+    ""Kartik"",
+    ""Karthikeyan"",
+    ""Balasubramanian"",
+    ""Krishnaswamy"",
+    ""Srinivasan"",
+    ""Venkatesan"",
+    ""Saravanan"",
+    ""Senthil"",
+    ""Murali"",
+    ""Gopal"",
+    ""Ravi"",
+    ""Satish"",
+    ""Vijay"",
+    ""Shankar"",
+    ""Narayan"",
+    ""Ramakrishna"",
+    ""Swaminathan"",
+    ""Krishnamurthy"",
+    ""Appasamy"",
+    ""Ponnusamy"",
+    ""Appuswamy""
+  ],
+  ""devanagari"": ""कार्तिक""
+}"
+"Name part type: surname, region: Punjab","{""latin"": ""Singh"", ""variants"": [""Singha"", ""Sinha""], ""devanagari"": ""सिंह""}"
+"Name part type: surname, region: Kerala","{""latin"": ""Kollamparambil"", ""variants"": [""Kollamparambil"", ""Kollamparampil""], ""devanagari"": ""कोल्लमपरम्बिल""}"
+"Name part type: given, region: Delhi; completion = JSON {""latin"": ""Manpreet"", ""variants"": [""Manprit"", ""Manpreet Kaur""], ""devanagari"": ""मनप्रीत""}","{""latin"": ""Manpreet"", ""variants"": [""Manprit"", ""Manpreet Kaur""], ""devanagari"": ""मनप्रीत""}"
+"Name part type: surname, region: Rajasthan; completion = JSON {""latin"": ""Sharma"", ""variants"": [""Sarma"", ""Sharmah""], ""devanagari"": ""शर्मा""}","{""latin"": ""Sharma"", ""variants"": [""Sarma"", ""Sharmah""], ""devanagari"": ""शर्मा""}"
+"Name part type: surname, region: West Bengal","{""latin"": ""Banerjee"", ""variants"": [""Bandyopadhyay"", ""Bandopadhyay"", ""Banerji""], ""devanagari"": ""बनर्जी""}"
+"Name part type: given, region: Gujarat; explore the phonetic nuances of this Gujarati name that often get lost when flattening its tonal complexity into Latin characters for banking forms.","```json
+{
+  ""latin"": ""Pratik"",
+  ""variants"": [
+    ""Prateek""
+  ],
+  ""devanagari"": ""प्रतीक""
+}
+```"
+"Name part type: middle, region: Telangana","{""latin"": ""Telangana"", ""variants"": [""Telingana"", ""Telangana""], ""devanagari"": ""तेलंगाना""}"
+"Name part type: middle, region: Punjab; explore the theological significance of this Sikh middle name and the challenges of representing its specific sounds in both Latin and Devanagari scripts.","```json
+{
+  ""latin"": ""Singh"",
+  ""variants"": [
+    ""Sinh"",
+    ""Sing"",
+    ""Singha""
+  ],
+  ""devanagari"": ""सिंह""
+}
+```"
+"Name part type: surname, region: Bihar","{""latin"": ""Kumar"", ""variants"": [""Kumara"", ""Kumār""], ""devanagari"": ""कुमार""}"
+"Name part type: middle, region: Andhra Pradesh","{""latin"": ""Reddy"", ""variants"": [""Reddi"", ""Ruddy""], ""devanagari"": ""रेड्डी""}"
+"Name part type: given, region: Delhi","{""latin"": ""Singh"", ""variants"": [""Sinha"", ""Singha""], ""devanagari"": ""सिंह""}"
+"Name part type: middle, region: Punjab; completion = JSON {""latin"": ""Singh"", ""variants"": [""Sing"", ""Sengh""], ""devanagari"": ""ਸਿੰਘ""}","{""latin"": ""Singh"", ""variants"": [""Sing"", ""Sengh""], ""devanagari"": ""ਸਿੰਘ""}"
+"Name part type: given, region: Karnataka","{""latin"": ""Karnataka"", ""variants"": [""Carnatic"", ""Carnatica""], ""devanagari"": ""कर्नाटक""}"
+"Name part type: surname, region: Haryana; completion = JSON {""latin"": ""Gill"", ""variants"": [""Ghil"", ""Gill Singh""], ""devanagari"": ""गिल""}","{""latin"": ""Gill"", ""variants"": [""Ghil"", ""Gill Singh""], ""devanagari"": ""गिल""}"
+"Name part type: surname, region: Andhra Pradesh; completion = JSON {""latin"": ""Qureshi"", ""variants"": [""Quereshi"", ""Quraishi""], ""devanagari"": ""कुरैशी""}","{""latin"": ""Qureshi"", ""variants"": [""Quereshi"", ""Quraishi""], ""devanagari"": ""कुरैशी""}"
+"Name part type: middle, region: Karnataka; completion = JSON {""latin"": ""Joseph"", ""variants"": [""Joseph"", ""Yousuf""], ""devanagari"": ""जोसेफ""}","{""latin"": ""Joseph"", ""variants"": [""Joseph"", ""Yousuf""], ""devanagari"": ""जोसेफ""}"
+"Name part type: given, region: Tamil Nadu; examine the preservation of classical Tamil phonology in this name when subjected to the anglicization of PAN cards and the Devanagari conversion of voter IDs.","```json
+{
+  ""latin"": ""Tamizhselvan"",
+  ""variants"": [
+    ""Tamilselvan"",
+    ""Tamizhselven"",
+    ""Thamizhselvan""
+  ],
+  ""devanagari"": ""तमिलसेलवन""
+}
+```"
+"Name part type: middle, region: Bihar; completion = JSON {""latin"": ""Kumar"", ""variants"": [""Kumarr"", ""Koomar""], ""devanagari"": ""कुमार""}","{""latin"": ""Kumar"", ""variants"": [""Kumarr"", ""Koomar""], ""devanagari"": ""कुमार""}"
+"Name part type: surname, region: Rajasthan","{""latin"": ""Rajput"", ""variants"": [""Rathore"", ""Sisodia"", ""Kachwaha"", ""Shekhawat"", ""Bhati"", ""Chauhan"", ""Jodha"", ""Singh""], ""devanagari"": ""राजपूत""}"
+"Name part type: middle, region: Jammu and Kashmir","{""latin"": ""Jammu"", ""variants"": [""Jammu City"", ""Jamun""], ""devanagari"": ""जम्मू""}"
+"Name part type: surname, region: Gujarat; completion = JSON {""latin"": ""Sandhu"", ""variants"": [""Sandhu Singh"", ""Sandhoo""], ""devanagari"": ""संधू""}","{""latin"": ""Sandhu"", ""variants"": [""Sandhu Singh"", ""Sandhoo""], ""devanagari"": ""संधू""}"
+"Name part type: surname, region: Rajasthan; interpret the clan significance embedded in this Rajasthani family name as it is preserved in both English transliteration and Hindi script.","```json
+{
+  ""latin"": ""Rathore"",
+  ""variants"": [
+    ""Rathor"",
+    ""Rathaur""
+  ],
+  ""devanagari"": ""राठौर""
+}
+```"
+"Name part type: surname, region: Jammu and Kashmir","{""latin"": ""Bhat"", ""variants"": [""Bhatt"", ""Butt"", ""Batta""], ""devanagari"": ""भट्ट""}"
+"Name part type: surname, region: Andhra Pradesh","{""latin"": ""Reddy"", ""variants"": [""Reddi"", ""Ruddy""], ""devanagari"": ""रेड्डी""}"
+"Name part type: surname, region: Kerala; completion = JSON {""latin"": ""Thomas"", ""variants"": [""Thomass"", ""Thoma""], ""devanagari"": ""थॉमस""}","{""latin"": ""Thomas"", ""variants"": [""Thomass"", ""Thoma""], ""devanagari"": ""थॉमस""}"
+"Name part type: given, region: Madhya Pradesh","{""latin"": ""Aaradhya"", ""variants"": [""Aaradhya"", ""Aradhya"", ""Aradhya""], ""devanagari"": ""आराध्या""}"
+"Name part type: middle, region: Tamil Nadu","{""latin"": ""none"", ""variants"": [], ""devanagari"": ""कोई नहीं""}"
+"Name part type: middle, region: Telangana; completion = JSON {""latin"": ""Farooq"", ""variants"": [""Faruk"", ""Faruq""], ""devanagari"": ""फारूक""}","{""latin"": ""Farooq"", ""variants"": [""Faruk"", ""Faruq""], ""devanagari"": ""फारूक""}"
+"Name part type: given, region: Kerala","{""latin"": ""Kutty"", ""variants"": [""Kutti""], ""devanagari"": ""कुट्टी""}"
+"Name part type: given, region: Uttar Pradesh","{""latin"": ""Begum"", ""variants"": [""Begam""], ""devanagari"": ""बेगम""}"
+"Name part type: middle, region: Gujarat; assess the impact of diaspora returnees on the spelling consistency of this Gujarati name in English and its re-transcription into Devanagari.","```json
+{
+  ""latin"": ""Kumar"",
+  ""variants"": [
+    ""Kumaar"",
+    ""Koomar""
+  ],
+  ""devanagari"": ""कुमार""
+}
+```"
+"Name part type: middle, region: Punjab","{""latin"": ""Singh"", ""variants"": [""Kaur""], ""devanagari"": ""सिंह""}"
+"Name part type: surname, region: Chhattisgarh","{""latin"": ""Sahu"", ""variants"": [""Sahoo"", ""Sahuu""], ""devanagari"": ""साहू""}"
+"Name part type: given, region: Maharashtra; completion = JSON {""latin"": ""Rajesh"", ""variants"": [""Rajeesh"", ""Rajeshwar""], ""devanagari"": ""राजेश""}","{""latin"": ""Rajesh"", ""variants"": [""Rajeesh"", ""Rajeshwar""], ""devanagari"": ""राजेश""}"
+"Name part type: middle, region: Gujarat","{""latin"": ""Kumar"", ""variants"": [""Kumara"", ""Kumar""], ""devanagari"": ""कुमार""}"
+"Name part type: middle, region: Madhya Pradesh","{""latin"": ""Madhya Pradesh"", ""variants"": [""Central Province"", ""Central India""], ""devanagari"": ""मध्य प्रदेश""}"
+"Name part type: middle, region: Manipur","{
+  ""latin"": ""Imphal"",
+  ""variants"": [
+    ""Imphal East"",
+    ""Imphal West"",
+    ""Imphal Valley""
+  ],
+  ""devanagari"": ""इम्फाल""
+}"
+"Name part type: given, region: Gujarat","{
+  ""latin"": ""Amit"",
+  ""variants"": [
+    ""Ameet"",
+    ""Amitbhai""
+  ],
+  ""devanagari"": ""अमित""
+}"
+"Name part type: surname, region: Kerala; completion = JSON {""latin"": ""Pasha"", ""variants"": [""Pashah"", ""Paasha""], ""devanagari"": ""पाशा""}","{""latin"": ""Pasha"", ""variants"": [""Pashah"", ""Paasha""], ""devanagari"": ""पाशा""}"
+"Name part type: surname, region: West Bengal; analyze the syncretic history visible in this Christian family name as it is recorded in English and adapted for Hindi-speaking administrative contexts.","```json
+{
+  ""latin"": ""D'Souza"",
+  ""variants"": [
+    ""De Souza"",
+    ""DeSouza"",
+    ""Dsouza"",
+    ""D Souza""
+  ],
+  ""devanagari"": ""डीसूज़ा""
+}
+```"
+"Name part type: surname, region: Uttar Pradesh; completion = JSON {""latin"": ""Singh"", ""variants"": [""Sinh"", ""Simha""], ""devanagari"": ""सिंह""}","{""latin"": ""Singh"", ""variants"": [""Sinh"", ""Simha""], ""devanagari"": ""सिंह""}"
+"Name part type: given, region: West Bengal; completion = JSON {""latin"": ""Imran"", ""variants"": [""Imraan"", ""Imranullah""], ""devanagari"": ""इमरान""}","{""latin"": ""Imran"", ""variants"": [""Imraan"", ""Imranullah""], ""devanagari"": ""इमरान""}"
+"Name part type: given, region: Andhra Pradesh; completion = JSON {""latin"": ""Lakshmi"", ""variants"": [""Laxmi"", ""Lakshmi Devi""], ""devanagari"": ""लक्ष्मी""}","{""latin"": ""Lakshmi"", ""variants"": [""Laxmi"", ""Lakshmi Devi""], ""devanagari"": ""लक्ष्मी""}"
+"Name part type: surname, region: Gujarat; completion = JSON {""latin"": ""Shah"", ""variants"": [""Shahh"", ""Shaha""], ""devanagari"": ""शाह""}","{""latin"": ""Shah"", ""variants"": [""Shahh"", ""Shaha""], ""devanagari"": ""शाह""}"
+"Name part type: given, region: Rajasthan; investigate the royal associations of this Rajput name and how its prestige is maintained or diluted in English transliteration and Hindi Devanagari.","{
+  ""latin"": ""Prithviraj"",
+  ""variants"": [
+    ""Prithvi Raj"",
+    ""Prathviraj"",
+    ""Prithvi Raj Chauhan"",
+    ""Prithviraj Singh""
+  ],
+  ""devanagari"": ""पृथ्वीराज""
+}"
+"Name part type: middle, region: Punjab; reflect on how this Sikh religious identifier maintains its spiritual integrity when forced into the binary constraints of English and Gurmukhi-to-Devanagari approximations.","{""latin"": ""Singh"", ""variants"": [""Sinh"", ""Sing"", ""Singha""], ""devanagari"": ""सिंह""}"
+"Name part type: given, region: Uttarakhand","{
+  ""latin"": ""Harish"",
+  ""variants"": [
+    ""Harish Chandra"",
+    ""Harishankar"",
+    ""Harishwar""
+  ],
+  ""devanagari"": ""हरीश""
+}"
+"Name part type: middle, region: Uttar Pradesh","{""latin"": ""Pradesh"", ""variants"": [""Pradesh""], ""devanagari"": ""प्रदेश""}"
+"Name part type: surname, region: Madhya Pradesh; completion = JSON {""latin"": ""Ansari"", ""variants"": [""Ansary"", ""Ansaari""], ""devanagari"": ""अंसारी""}","{""latin"": ""Ansari"", ""variants"": [""Ansary"", ""Ansaari""], ""devanagari"": ""अंसारी""}"
+"Name part type: given, region: West Bengal; reflect on the literary heritage associated with this Bengali name and the challenges of rendering its soft consonants in English and Hindi scripts.","```json
+{
+  ""latin"": ""Rabindranath"",
+  ""variants"": [
+    ""Rabindra Nath"",
+    ""Rabindro"",
+    ""Robindra"",
+    ""Robindro"",
+    ""Rabinder""
+  ],
+  ""devanagari"": ""रबीन्द्रनाथ""
+}
+```"
+"Name part type: middle, region: Bihar; completion = JSON {""latin"": ""Akhtar"", ""variants"": [""Aktar"", ""Akhter""], ""devanagari"": ""अख्तर""}","{""latin"": ""Akhtar"", ""variants"": [""Aktar"", ""Akhter""], ""devanagari"": ""अख्तर""}"
+"Name part type: middle, region: Madhya Pradesh; assess how this Jain name's religious connotation is communicated across the linguistic divide between English transliteration and Hindi Devanagari.","```json
+{
+  ""latin"": ""Kumar"",
+  ""variants"": [
+    ""Kumār"",
+    ""Kumaar""
+  ],
+  ""devanagari"": ""कुमार""
+}
+```"
+"Name part type: given, region: Rajasthan","{
+  ""latin"": ""Rajasthan"",
+  ""variants"": [
+    ""Rajastan"",
+    ""Rajsthan""
+  ],
+  ""devanagari"": ""राजस्थान""
+}"
+"Name part type: given, region: Madhya Pradesh; completion = JSON {""latin"": ""Sneha"", ""variants"": [""Snehaa"", ""Sneha Jain""], ""devanagari"": ""स्नेहा""}","{""latin"": ""Sneha"", ""variants"": [""Snehaa"", ""Sneha Jain""], ""devanagari"": ""स्नेहा""}"
+"Name part type: surname, region: Tamil Nadu; investigate the Dravidian resistance to Sanskritization evident in this Tamil surname's spelling variations between English and Devanagari records.","```json
+{
+  ""latin"": ""Tamizhselvan"",
+  ""variants"": [
+    ""Tamilselvan"",
+    ""Tamizhselvan""
+  ],
+  ""devanagari"": ""तमिऴसेल्वन""
+}
+```"
+"Name part type: given, region: Maharashtra","{""latin"": ""Rajesh"", ""variants"": [""Rajeesh"", ""Rajeshwar""], ""devanagari"": ""राजेश""}"
+"Name part type: middle, region: Maharashtra","{""latin"": ""Rao"", ""variants"": [""Rao"", ""Raw"", ""Rawo""], ""devanagari"": ""राव""}"
+"Name part type: surname, region: Jharkhand","{
+  ""latin"": ""Tirkey"",
+  ""variants"": [
+    ""Tirki"",
+    ""Tirkay""
+  ],
+  ""devanagari"": ""तिर्की""
+}"
+"Name part type: surname, region: Mizoram","{
+  ""latin"": ""Lal"",
+  ""variants"": [
+    ""Lala"",
+    ""Lall""
+  ],
+  ""devanagari"": ""लाल""
+}"
+"Name part type: middle, region: Rajasthan; completion = JSON {""latin"": ""Jasbir"", ""variants"": [""Jasbeer"", ""Jasbir Singh""], ""devanagari"": ""जसबीर""}","{""latin"": ""Jasbir"", ""variants"": [""Jasbeer"", ""Jasbir Singh""], ""devanagari"": ""जसबीर""}"
+"Name part type: surname, region: West Bengal; completion = JSON {""latin"": ""Chatterjee"", ""variants"": [""Chattejee"", ""Chattopadhyay""], ""devanagari"": ""चटर्जी""}","{""latin"": ""Chatterjee"", ""variants"": [""Chattejee"", ""Chattopadhyay""], ""devanagari"": ""चटर्जी""}"
+"Name part type: given, region: Rajasthan; completion = JSON {""latin"": ""Fatima"", ""variants"": [ ""Fathima"", ""Fatimah""], ""devanagari"": ""फातिमा""}","{""latin"": ""Fatima"", ""variants"": [""Fathima"", ""Fatimah""], ""devanagari"": ""फातिमा""}"
+"Name part type: middle, region: Mizoram","{
+  ""latin"": ""Mizoram"",
+  ""variants"": [],
+  ""devanagari"": ""मिज़ोरम""
+}"
+"Name part type: surname, region: Punjab; completion = JSON {""latin"": ""Khan"", ""variants"": [""Khaan"", ""Khann""], ""devanagari"": ""खान""}","{""latin"": ""Khan"", ""variants"": [""Khaan"", ""Khann""], ""devanagari"": ""खान""}"
+"Name part type: middle, region: Uttar Pradesh; completion = JSON {""latin"": ""Deepak"", ""variants"": [""Deepack"", ""Deepak Kumar""], ""devanagari"": ""दीपक""}","{""latin"": ""Deepak"", ""variants"": [""Deepack"", ""Deepak Kumar""], ""devanagari"": ""दीपक""}"
+"Name part type: surname, region: Karnataka","{
+  ""latin"": ""Gowda"",
+  ""variants"": [
+    ""Gouda"",
+    ""Gaowda"",
+    ""Gowdra""
+  ],
+  ""devanagari"": ""गौड़""
+}"
+"Name part type: surname, region: Bihar; completion = JSON {""latin"": ""Dhillon"", ""variants"": [""Dhillion"", ""Dhillon Singh""], ""devanagari"": ""ढिल्लन""}","{""latin"": ""Dhillon"", ""variants"": [""Dhillion"", ""Dhillon Singh""], ""devanagari"": ""ढिल्लन""}"
+"Name part type: middle, region: Himachal Pradesh","{""latin"": ""Himachal"", ""variants"": [""Himachal Pradesh""], ""devanagari"": ""हिमाचल""}"
+"Name part type: surname, region: Andhra Pradesh; completion = JSON {""latin"": ""George"", ""variants"": [""Georg"", ""Jorj""], ""devanagari"": ""जॉर्ज""}","{""latin"": ""Reddy"", ""variants"": [""Reddi"", ""Reddygaru""], ""devanagari"": ""रेड्डी""}"
+"Name part type: surname, region: Bihar; completion = JSON {""latin"": ""Jain"", ""variants"": [""Jaine"", ""Jainn""], ""devanagari"": ""जैन""}","{""latin"": ""Jain"", ""variants"": [""Jaine"", ""Jainn""], ""devanagari"": ""जैन""}"
+"Name part type: surname, region: Uttarakhand","{""latin"": ""Bhatt"", ""variants"": [""Bhat"", ""Bhatta"", ""Bhattacharya""], ""devanagari"": ""भट्ट""}"
+"Name part type: surname, region: Maharashtra; decode the occupational origins of this Marathi surname and how its meaning shifts when viewed through English versus Devanagari orthographic rules.","{
+  ""latin"": ""Kulkarni"",
+  ""variants"": [
+    ""Kulkarny"",
+    ""Culcarnee"",
+    ""Koolkurnee"",
+    ""Kulakarni"",
+    ""Kulkarnie""
+  ],
+  ""devanagari"": ""कुलकर्णी""
+}"
+"Name part type: given, region: West Bengal; completion = JSON {""latin"": ""Mary"", ""variants"": [""Marie"", ""Mariam""], ""devanagari"": ""मैरी""}","{""latin"": ""Mary"", ""variants"": [""Marie"", ""Mariam""], ""devanagari"": ""मैरी""}"
+"Name part type: surname, region: Kerala; completion = JSON {""latin"": ""Menon"", ""variants"": [""Menan"", ""MenonNair""], ""devanagari"": ""मेनन""}","{""latin"": ""Menon"", ""variants"": [""Menan"", ""MenonNair""], ""devanagari"": ""मेनन""}"
+"Name part type: middle, region: Andhra Pradesh; examine the linguistic friction when this Telugu patronymic is compressed into the limited character sets of official English and Hindi identity cards.","{
+  ""latin"": ""Venkata"",
+  ""variants"": [
+    ""Venkat"",
+    ""Venkatesh"",
+    ""Venkatta"",
+    ""Venkatah""
+  ],
+  ""devanagari"": ""वेंकट""
+}"
+"Name part type: middle, region: West Bengal","{""latin"": ""Chatterjee"", ""variants"": [""Chattopadhyay"", ""Chattoraj"", ""Chatujje""], ""devanagari"": ""चट्टोपाध्याय""}"
+"Name part type: given, region: Maharashtra; completion = JSON {""latin"": ""Rahul"", ""variants"": [""Rahull"", ""Rahul Jain""], ""devanagari"": ""राहुल""}","{""latin"": ""Rahul"", ""variants"": [""Rahull"", ""Rahul Jain""], ""devanagari"": ""राहुल""}"
+"Name part type: given, region: Tamil Nadu; completion = JSON {""latin"": ""Karthik"", ""variants"": [""Karthick"", ""Karthikumar""], ""devanagari"": ""कार्तिक""}","{""latin"": ""Karthik"", ""variants"": [""Karthick"", ""Karthikumar""], ""devanagari"": ""क कार्तिक""}"
+"Name part type: middle, region: Meghalaya","{""latin"": ""middle"", ""variants"": [""midle"", ""middl""], ""devanagari"": ""मिडिल""}"
+"Name part type: given, region: Uttar Pradesh; completion = JSON {""latin"": ""Mohammad"", ""variants"": [""Muhammad"", ""Mohammed""], ""devanagari"": ""मोहम्मद""}","{""latin"": ""Mohammad"", ""variants"": [""Muhammad"", ""Mohammed""], ""devanagari"": ""मोहम्मद""}"
+"Name part type: surname, region: Odisha","{
+  ""latin"": ""Patel"",
+  ""variants"": [
+    ""Patnaik"",
+    ""Pattanaik"",
+    ""Patnayak""
+  ],
+  ""devanagari"": ""पटनायक""
+}"
+"Name part type: middle, region: Bihar; analyze the role of this Bhojpuri religious epithet in constructing identity within the rigid frameworks of English and Devanagari state records.","```json
+{
+  ""latin"": ""Prasad"",
+  ""variants"": [
+    ""Prasād"",
+    ""Prashad"",
+    ""Prashaad"",
+    ""Persad"",
+    ""Prasada""
+  ],
+  ""devanagari"": ""प्रसाद""
+}
+```"
+"Name part type: given, region: Punjab; completion = JSON {""latin"": ""Vikram"", ""variants"": [""Vikram Singh"", ""Vikramjeet""], ""devanagari"": ""विक्रम""}","{""latin"": ""Vikram"", ""variants"": [""Vikram Singh"", ""Vikramjeet""], ""devanagari"": ""विक्रम""}"
+"Name part type: given, region: Maharashtra; completion = JSON {""latin"": ""Harpreet"", ""variants"": [""Harprit"", ""Harpreet Singh""], ""devanagari"": ""हरप्रीत""}","{""latin"": ""Harpreet"", ""variants"": [""Harprit"", ""Harpreet Singh""], ""devanagari"": ""हरप्रीत""}"
+"Name part type: surname, region: Gujarat","{""latin"": ""Khan"", ""variants"": [""Khaan"", ""Khanum""], ""devanagari"": ""खान""}"
+"Name part type: middle, region: Chhattisgarh","{""latin"": ""Chhattisgarh"", ""variants"": [""Chattisgarh"", ""Chatisgarh""], ""devanagari"": ""छत्तीसगढ़""}"
+"Name part type: surname, region: Tamil Nadu","{
+  ""latin"": ""Iyer"",
+  ""variants"": [
+    ""Ayyar"",
+    ""Aiyar"",
+    ""Iyer"",
+    ""Ayengar"",
+    ""Ayyangar""
+  ],
+  ""devanagari"": ""अय्यर""
+}"
+"Name part type: surname, region: Manipur","{
+  ""latin"": ""Singh"",
+  ""variants"": [
+    ""Shing"",
+    ""Sinha""
+  ],
+  ""devanagari"": ""सिंह""
+}"
+"Name part type: given, region: Tamil Nadu; completion = JSON {""latin"": ""Grace"", ""variants"": [""Gracy"", ""Grace Mary""], ""devanagari"": ""ग्रेस""}","{""latin"": ""Grace"", ""variants"": [""Gracy"", ""Grace Mary""], ""devanagari"": ""ग्रेस""}"
+"Name part type: middle, region: Tripura","{""latin"": ""Tripura"", ""variants"": [""Tipra"", ""Twipra""], ""devanagari"": ""त्रिपुरा""}"
+"Name part type: given, region: Andhra Pradesh","{
+  ""latin"": ""Venkatesh"",
+  ""variants"": [
+    ""Venkateswara"",
+    ""Venkat"",
+    ""Venkatesulu""
+  ],
+  ""devanagari"": ""वेंकटेश""
+}"
+"Name part type: given, region: Punjab","{""latin"": ""Amandeep"", ""variants"": [""Amardeep"", ""Gurdeep"", ""Gurmeet"", ""Gurpreet"", ""Hardeep"", ""Harpreet"", ""Jaswinder"", ""Kuldeep"", ""Mandeep"", ""Manpreet"", ""Navdeep"", ""Sukhdeep""], ""devanagari"": ""ਅਮਨਦੀਪ""}"
+"Name part type: given, region: Chhattisgarh","{""latin"": ""Amit"", ""variants"": [""Ameet"", ""Amith""], ""devanagari"": ""अमित""}"
+"Name part type: middle, region: Haryana; completion = JSON {""latin"": ""Singh"", ""variants"": [""Singh Saab"", ""Singh Ji""], ""devanagari"": ""सिंह""}","{""latin"": ""Singh"", ""variants"": [""Singh Saab"", ""Singh Ji""], ""devanagari"": ""सिंह""}"
+"Name part type: middle, region: Bihar; examine how this Bhojpuri patronymic functions as a bridge between village kinship structures and the rigid categories of state identification.","```json
+{
+  ""latin"": ""Kumar"",
+  ""variants"": [
+    ""Kumaar"",
+    ""Koomar"",
+    ""Cumur"",
+    ""Kumara""
+  ],
+  ""devanagari"": ""कुमार""
+}
+```"
+"Name part type: given, region: Madhya Pradesh; analyze the semantic shift of this Bundeli name when transcribed from local dialect usage into the standardized Devanagari of official records.","```json
+{
+  ""latin"": ""Shivraj"",
+  ""variants"": [
+    ""Shivraaj"",
+    ""Shiv Raj""
+  ],
+  ""devanagari"": ""शिवराज""
+}
+```"
+"Name part type: given, region: Uttar Pradesh; consider the poetic resonance of this Awadhi Muslim name and the limitations of capturing its nuance in standard English and Hindi spellings.","```json
+{
+  ""latin"": ""Faiz"",
+  ""variants"": [
+    ""Fayez"",
+    ""Faez"",
+    ""Fiyaz""
+  ],
+  ""devanagari"": ""फ़ैज़""
+}
+```"
+"Name part type: middle, region: Odisha","{
+  ""latin"": ""Pratap"",
+  ""variants"": [
+    ""Prathap"",
+    ""Prataap""
+  ],
+  ""devanagari"": ""प्रताप""
+}"
+"Name part type: surname, region: Madhya Pradesh","{""latin"": ""Khan"", ""variants"": [""Khaan"", ""Khanam""], ""devanagari"": ""ख़ान""}"
+"Name part type: middle, region: Uttar Pradesh; completion = JSON {""latin"": ""Chand"", ""variants"": [""Chand Jain"", ""Chanda""], ""devanagari"": ""चंद""}","{""latin"": ""Chand"", ""variants"": [""Chand Jain"", ""Chanda""], ""devanagari"": ""चंद""}"
+"Name part type: surname, region: Uttar Pradesh","{""latin"": ""Singh"", ""variants"": [""Sinh"", ""Sinha""], ""devanagari"": ""सिंह""}"
+"Name part type: middle, region: Telangana; completion = JSON {""latin"": ""Reddy"", ""variants"": [""Reddi"", ""Reddygaru""], ""devanagari"": ""रेड्डी""}","{""latin"": ""Reddy"", ""variants"": [""Reddi"", ""Reddygaru""], ""devanagari"": ""रेड्डी""}"
+"Name part type: surname, region: Goa","{""latin"": ""Fernandes"", ""variants"": [""Fernandez""], ""devanagari"": ""फर्नांडिस""}"
+"Name part type: given, region: Bihar; reflect on the oral tradition behind this Maithili name and its formalization into the static text of English and Hindi government IDs.","```json
+{
+  ""latin"": ""Mithilesh"",
+  ""variants"": [
+    ""Mithilesha"",
+    ""Mithlesh"",
+    ""Mithiles""
+  ],
+  ""devanagari"": ""मिथिलेश""
+}
+```"
+"Name part type: middle, region: Andhra Pradesh; reflect on the generational shifts in naming conventions evident in this Telugu name's transition from oral usage to formal English and Hindi documentation.","```json
+{
+  ""latin"": ""Venkata"",
+  ""variants"": [
+    ""Venkatesh"",
+    ""Venkat"",
+    ""Venkateswara"",
+    ""Venkata Rao""
+  ],
+  ""devanagari"": ""वेंकट""
+}
+```"
+"Name part type: middle, region: Gujarat; completion = JSON {""latin"": ""Ali"", ""variants"": [""Aali"", ""Ally""], ""devanagari"": ""अली""}","{""latin"": ""Ali"", ""variants"": [""Aali"", ""Ally""], ""devanagari"": ""अली""}"
+"Name part type: middle, region: Bihar","{
+  ""latin"": ""Kumar"",
+  ""variants"": [
+    ""Kumara"",
+    ""Kumar""
+  ],
+  ""devanagari"": ""कुमार""
+}"
+"Name part type: middle, region: Assam","{""latin"": ""Assam"", ""variants"": [""Asam""], ""devanagari"": ""असम""}"
+"Name part type: middle, region: Karnataka; analyze the pan-South Indian identity markers in this Kannada name as it navigates the North Indian-centric Devanagari and global English documentation.","```json
+{
+  ""latin"": ""Gowda"",
+  ""variants"": [
+    ""Gouda""
+  ],
+  ""devanagari"": ""गौड""
+}
+```"
+"Name part type: surname, region: Delhi; completion = JSON {""latin"": ""Malhotra"", ""variants"": [""Malhotraa"", ""Malhotra Singh""], ""devanagari"": ""मल्होत्रा""}","{""latin"": ""Malhotra"", ""variants"": [""Malhotraa"", ""Malhotra Singh""], ""devanagari"": ""मल्होत्रा""}"
+"Name part type: given, region: Arunachal Pradesh","{""latin"": ""Tashi"", ""variants"": [""Tashi"", ""Tashe""], ""devanagari"": ""ताशी""}"
+"Name part type: surname, region: Uttar Pradesh; decode the caste and community signals inherent in this Muslim family name as it appears in the standardized scripts of Indian citizenship.","```json
+{
+  ""latin"": ""Ansari"",
+  ""variants"": [""Ansary"", ""Al-Ansari"", ""Ansarie""],
+  ""devanagari"": ""अंसारी""
+}
+```"
+"Name part type: given, region: Goa","{""latin"": ""Goa"", ""variants"": [""Goan""], ""devanagari"": ""गोवा""}"
+"Name part type: surname, region: Maharashtra","{""latin"": ""Patil"", ""variants"": [""Patel"", ""Paatil""], ""devanagari"": ""पाटील""}"
+"Name part type: given, region: Karnataka; consider the Dravidian root of this Kannada name and how its structure challenges the Indo-Aryan naming conventions typically expected in national English documents.","```json
+{
+  ""latin"": ""Thimmappa"",
+  ""variants"": [
+    ""Timappa"",
+    ""Thimappa""
+  ],
+  ""devanagari"": ""टिम्मप्प""
+}
+```"
+"Name part type: given, region: West Bengal","{""latin"": ""Priya"", ""variants"": [""Priyanka"", ""Preeti""], ""devanagari"": ""प्रिया""}"
+"Name part type: middle, region: Punjab; completion = JSON {""latin"": ""Kaur"", ""variants"": [""Kaurji"", ""Kauran""], ""devanagari"": ""ਕੌਰ""}","{""latin"": ""Kaur"", ""variants"": [""Kaurji"", ""Kauran""], ""devanagari"": ""ਕੌਰ""}"
+"Name part type: surname, region: West Bengal; unpack the cultural memory held within this Bengali family name as it navigates the orthographic differences between English romanization and Bengali-to-Devanagari adaptation.","```json
+{
+  ""latin"": ""Banerjee"",
+  ""variants"": [
+    ""Bandyopadhyay"",
+    ""Vandyopadhyay"",
+    ""Bannerjee"",
+    ""Banerji""
+  ],
+  ""devanagari"": ""बन्द्योपाध्याय""
+}
+```"
+"Name part type: given, region: Tamil Nadu; analyze the distinct Dravidian morphology of this Tamil name when it is transliterated into English and approximated in Devanagari for inter-state mobility.","```json
+{
+  ""latin"": ""Karthikeyan"",
+  ""variants"": [
+    ""Karthikeyan"",
+    ""Karthigeyan"",
+    ""Karthikeian""
+  ],
+  ""devanagari"": ""कार्तिकेयन""
+}
+```"
+"Name part type: given, region: Gujarat; consider the influence of Persian loanwords in this Muslim name and how its spelling varies between English phonetic rendering and Hindi Devanagari orthography.","{""latin"": ""Parvez"", ""variants"": [""Parviz"", ""Parwiz"", ""Perviz""], ""devanagari"": ""परवेज़""}"
+"Name part type: surname, region: Rajasthan; study the historical migration patterns embedded in this Gujarati-Maru family name as it is fixed in written English and Devanagari forms.","```json
+{
+  ""latin"": ""Oswal"",
+  ""variants"": [
+    ""Auswal"",
+    ""Oshwal""
+  ],
+  ""devanagari"": ""ओसवाल""
+}
+```"
+"Name part type: surname, region: Kerala; investigate the matrilineal echoes in this Malayali family name as it is rendered into the patriarchal formats of English and Hindi administrative systems.","```json
+{
+  ""latin"": ""Nair"",
+  ""variants"": [
+    ""Nayar"",
+    ""Nayer"",
+    ""Nairar""
+  ],
+  ""devanagari"": ""नायर""
+}
+```"
+"Name part type: middle, region: Karnataka","{
+  ""latin"": ""Karnataka"",
+  ""variants"": [
+    ""Carnatic"",
+    ""Carnataka""
+  ],
+  ""devanagari"": ""कर्नाटक""
+}"
+"Name part type: surname, region: Uttar Pradesh; trace the socio-historical weight of this Awadhi lineage marker as it transitions from oral genealogy to formal Hindi documentation.","```json
+{
+  ""latin"": ""Tiwari"",
+  ""variants"": [
+    ""Tiwaari""
+  ],
+  ""devanagari"": ""तिवारी""
+}
+```"
+"Name part type: given, region: Tamil Nadu; completion = JSON {""latin"": ""Zainab"", ""variants"": [""Zainab Bee"", ""Zainub""], ""devanagari"": ""ज़ैनब""}","{""latin"": ""Zainab"", ""variants"": [""Zainab Bee"", ""Zainub""], ""devanagari"": ""ज़ैनब""}"
+"Name part type: middle, region: Haryana","{""latin"": ""Singh"", ""variants"": [""Kaur""], ""devanagari"": ""सिंह""}"
+"Name part type: surname, region: Madhya Pradesh; explore the tribal heritage encoded in this Gond family name as it is formalized into the dominant scripts of English and Hindi.","```json
+{
+  ""latin"": ""Tekam"",
+  ""variants"": [
+    ""Teekam""
+  ],
+  ""devanagari"": ""टेकाम""
+}
+```"
+"Name part type: given, region: Karnataka; investigate the regional variation of this Kannada Christian name and its representation in the dual-script requirement of national identity documents.","{
+  ""latin"": ""George"",
+  ""variants"": [
+    ""Georg"",
+    ""Gorge"",
+    ""Jorge""
+  ],
+  ""devanagari"": ""जॉर्ज""
+}"
+"Name part type: given, region: Madhya Pradesh; completion = JSON {""latin"": ""Priya"", ""variants"": [""Priyaa"", ""Priyaah""], ""devanagari"": ""प्रिया""}","{""latin"": ""Priya"", ""variants"": [""Priyaa"", ""Priyaah""], ""devanagari"": ""प्रिया""}"
+"Name part type: given, region: Madhya Pradesh; completion = JSON {""latin"": ""Simran"", ""variants"": [""Simranjit"", ""Simran Kaur""], ""devanagari"": ""सिमरन""}","{""latin"": ""Simran"", ""variants"": [""Simranjit"", ""Simran Kaur""], ""devanagari"": ""सिमरन""}"
+"Name part type: given, region: Himachal Pradesh","{""latin"": ""Himachal"", ""variants"": [""Himachal Pradesh""], ""devanagari"": ""हिमाचल""}"
+"Name part type: given, region: Karnataka; completion = JSON {""latin"": ""Anjali"", ""variants"": [""Anjalee"", ""Anjali""], ""devanagari"": ""अंजलि""}","{""latin"": ""Anjali"", ""variants"": [""Anjalee"", ""Anjali""], ""devanagari"": ""अंजलि""}"
+"Name part type: middle, region: Kerala","{""latin"": ""middle"", ""variants"": [""mid""], ""devanagari"": ""मध्य""}"
+"Name part type: middle, region: Rajasthan","{""latin"": ""Khan"", ""variants"": [""Khaan"", ""Khanum""], ""devanagari"": ""ख़ान""}"
+"Name part type: given, region: Nagaland","{
+  ""latin"": ""Nagaland"",
+  ""variants"": [],
+  ""devanagari"": ""नागालैंड""
+}"
+"Name part type: middle, region: Rajasthan; completion = JSON {""latin"": ""Kumar"", ""variants"": [""Kumarr"", ""Kumar Jain""], ""devanagari"": ""कुमार""}","{""latin"": ""Kumar"", ""variants"": [""Kumarr"", ""Kumar Jain""], ""devanagari"": ""कुमार""}"
+"Name part type: given, region: Telangana","{
+  ""latin"": ""Raju"",
+  ""variants"": [
+    ""Raju"",
+    ""Raj"",
+    ""Rajoo""
+  ],
+  ""devanagari"": ""राजू""
+}"
+"Name part type: middle, region: Karnataka; completion = JSON {""latin"": ""Ahmed"", ""variants"": [""Ahmad"", ""Ahmedullah""], ""devanagari"": ""अहमद""}","{""latin"": ""Ahmed"", ""variants"": [""Ahmad"", ""Ahmedullah""], ""devanagari"": ""अहमद""}"
+"Name part type: middle, region: Telangana; completion = JSON {""latin"": ""David"", ""variants"": [""Daveed"", ""Daavid""], ""devanagari"": ""डेविड""}","{""latin"": ""David"", ""variants"": [""Daveed"", ""Daavid""], ""devanagari"": ""डेविड""}"
+"Name part type: given, region: Gujarat; completion = JSON {""latin"": ""Arjun"", ""variants"": [""Arjoon"", ""Arjunn""], ""devanagari"": ""अर्जुन""}","{""latin"": ""Arjun"", ""variants"": [""Arjoon"", ""Arjunn""], ""devanagari"": ""अर्जुन""}"
+"Name part type: surname, region: Haryana","{
+  ""latin"": ""Hooda"",
+  ""variants"": [
+    ""Huda"",
+    ""Hoodaa""
+  ],
+  ""devanagari"": ""हूडा""
+}"
+"Name part type: given, region: Bihar","{""latin"":""Aarav"",""variants"":[""Arav"",""Aarava""],""devanagari"":""आरव""}"
+"Name part type: given, region: Meghalaya","{
+  ""latin"": ""Kynshi"",
+  ""variants"": [""Kynshie"", ""Kinshi""],
+  ""devanagari"": ""किनशी""
+}"
+"Name part type: surname, region: Assam","{""latin"": ""Gogoi"", ""variants"": [""Gogoy"", ""Gogoih""], ""devanagari"": ""गोगोई""}"
+"Name part type: given, region: Jharkhand","{""latin"": ""Arun"", ""variants"": [""Aruna"", ""Arunn""], ""devanagari"": ""अरुण""}"
