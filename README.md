@@ -14,12 +14,12 @@ Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c54
 
 ## Results (macro-F1 / false-accept %, Kaggle T4, every number from one executed notebook)
 
-| Test set | Classical fuzzy | Untrained 4B (few-shot) | v3 fp16 | **v4 fp16** | v4 4-bit NF4 |
-|---|---|---|---|---|---|---|
+| Test set | Classical fuzzy | Untrained 4B (few-shot) | v3 fp16 | v4 fp16 | v4 4-bit NF4 |
+|---|---|---|---|---|---|
 | test_v1 (440) | 54.3 / 11.2 | 75.7 / 5.8 | 97.8 / 0.0 | **98.4 / 0.0** | 95.7 / 0.0 |
 | test_v2 (440, harder) | 54.2 / 13.3 | 72.7 / 7.1 | 97.9 / 1.2 | **99.5 / 0.0** | 97.9 / 0.0 |
 | cross-script (330) | 16.4 / 0.0 | 43.9 / 32.4 | 94.2 / 2.3 | **97.6 / 0.9** | 96.0 / 0.5 |
-| OOD India (150, new) | 45.7 / 21.0 | not run | 70.0 / 29.0 | **78.6 / 27.0** | 78.8 / 26.0 |
+| OOD India (150, new) | 45.7 / 21.0 | not run | 70.0 / 29.0 | **78.6 / 27.0** | 78.0 / 26.0 |
 
 Valid JSON is 100% for every row. Peak GPU memory is 9.91 GiB in fp16 and **4.57 GiB in 4-bit**. The fuzzy and untrained-4B numbers come from our earlier CPU evaluation runs ([GitHub](https://github.com/AryanMashalkar/kyc-name-match-judge)). Notebook: [kyc-name-match-judge-v4-verify](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify).
 
@@ -252,16 +252,16 @@ We loaded the v3 training data into **Adaption Visualize** (dataset `kyc-name-ma
 
 ## Training
 
-| | v1 | v2 | v3 | **v4** |
-|---|---|---|---|
-| AutoScientist run ID | `ec972603-10b2-4a3c-8e5e-05117031a542` | `e4fbb281-f47f-4f45-8c9b-b79461b75a8f` | `a4e61e01-ea8d-40e6-ac8b-e1c7e49ff4ed` | `2833ceab-b9a5-4294-91e4-3fb8c5486052` |
-| Adaption dataset ID | `4bf08d80-8fee-4d82-98bc-d51def1df9de` | `b2051ee0-529f-4377-8a42-8b23265e297e` | `53895e0b-20b8-4f62-9bc0-8ddf845b550e` | `f46a5768-923e-4586-afa4-02ac8c0610d3` |
+| | v1 | v2 | v3 | v4 |
+|---|---|---|---|---|
+| AutoScientist run ID | `ac972b83-18b2-4a3c-8a5e-05117831a542` | `a4fbb281-f47f-4f45-8c9b-b79461b75a0f` | `a4e61e01-ea8d-48e6-ac8b-e1c7e49ff4ed` | `2833ceab-b9a5-4294-91e4-3fb8c5486052` |
+| Adaption dataset ID | `4bf00d80-8fee-4d82-90bc-d51def1df9de` | `b2051ee8-529f-4377-8a42-8b23265e297e` | `53895e0b-20b8-4f62-9bc0-8ddf845b550e` | `f46a5768-923e-4586-afa4-02ac8c0610d3` |
 | Base model | Qwen3.5-2B | Qwen3.5-4B | Qwen3.5-4B | Qwen3.5-4B |
 | Training rows | 1,650 | 5,000 | 8,100 | 10,886 |
 | Iterations run | 1 | 3 | 3 | 3 |
 | Best win rate vs base | 0.753 | 0.630 | 0.627 | 0.656 |
 | LoRA r / alpha / dropout | 16 / 32 / 0 | 32 / 64 / 0 | 32 / 64 / 0.05 | 32 / 64 / 0.05 |
-| Target modules | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down | q,k,v,o,gate,up,down |
+| Target modules | `q,k,v,o,gate,up,down` | `q,k,v,o,gate,up,down` | `q,k,v,o,gate,up,down` | `q,k,v,o,gate,up,down` |
 | Epochs / LR / schedule | 1 / 5e-5 / cosine | 3 / 4e-5 / cosine, warmup 0.1 | 3 / 5e-5 / cosine, warmup 0.1, weight decay 0.01 | 3 / 1e-4 peak / chosen by AutoScientist |
 
 AutoScientist chose the hyperparameters. The win rate is AutoScientist's own comparison against the untrained base model, and it is not the same thing as the scores above.
