@@ -1,4 +1,39 @@
-# KYC name-mismatch judge v3 (Qwen3.5-4B LoRA)
+# KYC name-mismatch judge v4 (Qwen3.5-4B LoRA)
+
+Trained with **AutoScientist by Adaption**. **v4 is the current release.** The v3 write-up below is kept for the full history.
+
+![Macro--F1 test_v2](https://img.shields.io/badge/Macro--F1%20test__v2-99.5%25-338ced) ![Cross--script F1](https://img.shields.io/badge/Cross--script%20F1-97.6%25-338ced) ![False accept](https://img.shields.io/badge/False%20accept%20test__v1%2Fv2-0.0%25-00a888) ![Scripts](https://img.shields.io/badge/Scripts-6-9887ef) ![4--bit](https://img.shields.io/badge/4--bit-4.57%20GiB-9887ef) ![Valid JSON](https://img.shields.io/badge/Valid%20JSON-100%25-00a888) [![HF](https://img.shields.io/badge/Hugging%20Face-v4%20model-ffcc4d)](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v4) [![Kaggle](https://img.shields.io/badge/Kaggle-v4%20model-20beff)](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v4) [![Notebook](https://img.shields.io/badge/Kaggle-v4%20T4%20notebook-20beff)](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify)
+
+**v4 links:** [Model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v4) · [Dataset on Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4) · [Model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v4) · [Dataset on Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v4) · [Executed v4 T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify)
+
+A self-hostable LoRA judge for Indian KYC name checks. It compares two names (Latin, Devanagari, Tamil, Telugu, Bengali or Gujarati script) and answers `{"decision": SAME | NEEDS_PROOF | DIFFERENT, "reason": ...}`. It runs inside a bank's own network, in 4.6 GB of GPU memory at 4-bit, so customer names never leave the premises.
+
+Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c5486052`, 3 iterations, best win rate 0.656 (v3: 0.627), LoRA r32 / alpha 64 / dropout 0.05, 3 epochs. The training data is [`indian-kyc-name-pairs-v4`](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4): 10,886 rows. v3 stays published at [AryanM121/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b).
+
+## Results (macro-F1 / false-accept %, Kaggle T4, every number from one executed notebook)
+
+| Test set | Classical fuzzy | Untrained 4B (few-shot) | v3 fp16 | **v4 fp16** | v4 4-bit NF4 |
+|---|---|---|---|---|---|
+| test_v1 (440) | 54.3 / 11.2 | 75.7 / 5.8 | 97.8 / 0.0 | **98.4 / 0.0** | 95.7 / 0.0 |
+| test_v2 (440, harder) | 54.2 / 13.3 | 72.7 / 7.1 | 97.9 / 1.2 | **99.5 / 0.0** | 97.9 / 0.0 |
+| cross-script (330) | 16.4 / 0.0 | 43.9 / 32.4 | 94.2 / 2.3 | **97.6 / 0.9** | 96.0 / 0.5 |
+| OOD India (150, new) | 45.7 / 21.0 | not run | 70.0 / 29.0 | **78.6 / 27.0** | 78.8 / 26.0 |
+
+Valid JSON is 100% for every row. Peak GPU memory is 9.91 GiB in fp16 and **4.57 GiB in 4-bit**. The fuzzy and untrained-4B numbers come from our earlier CPU evaluation runs ([GitHub](https://github.com/AryanMashalkar/kyc-name-match-judge)). Notebook: [kyc-name-match-judge-v4-verify](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify).
+
+**OOD India by bucket (macro-F1, v3 → v4):** adversarial lookalikes 37.6 → **72.5**, relation prefixes + lowercase titles 54.9 → **67.5**, OCR noise 54.9 → **64.9**, South Indian initials 100.0 → 100.0, multi-script 86.1 → 82.2 (lower in fp16; 89.8 in 4-bit).
+
+## The loop that produced v4
+1. **Adaption Visualize** on v3's training data pointed us at near-identical name traps. Our follow-up audit (`near_identical_audit.py`) then counted 744 near-identical `SAME / SPELLING_VARIANT` pairs and **0** near-identical `NEEDS_PROOF / SURNAME_MISMATCH` pairs. That explains v3's Shah/Sharma errors on test_v2.
+2. v4 data adds **226** near-identical surname traps (Patel/Patil, Mehta/Mehra, Gupta/Gupte and more), keeping Shah, Sharma and Singh out of training so the test stays honest. It also adds lowercase honorifics, S/O-W/O-D/O prefixes, PAN/Aadhaar OCR noise, South Indian initial-first twins, and pairs in Tamil, Telugu, Bengali and Gujarati. Every non-Latin row is converted deterministically and checked against its Unicode block.
+3. **AutoScientist** retrained on it. On test_v2, false-accepts went from 1.2% to **0.0%** and macro-F1 from 97.9 to **99.5**.
+
+Leakage: normalized full-name overlap of train_v4 with every test set is 0, 0, 0, 0.
+
+
+---
+
+# v3 release (previous version)
 
 Trained with **AutoScientist by Adaption**.
 

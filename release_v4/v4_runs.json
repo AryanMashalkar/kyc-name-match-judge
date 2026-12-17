@@ -8,11 +8,18 @@
       "model": "Qwen/Qwen3.5-4B",
       "max_iterations": 3,
       "status_at_launch": "running",
-      "status_confirmed": "running"
+      "status_confirmed": "running",
+      "best_win_rate": 0.6563,
+      "iterations_completed": 3.0
     },
     "9b": {
+      "run_id": "8e858177-b563-44e9-80e1-08d13e5ac9be",
       "model": "Qwen/Qwen3.5-9B",
-      "error": "Error code: 429 - {'statusCode': 429, 'error': 'Too Many Requests', 'message': 'Rate limit exceeded for autoscientist requests. Retry after 1716 seconds.'}"
+      "max_iterations": 1,
+      "dataset_id": "0f0e5df6-7cfd-4bc5-b2b9-11b571d73b01",
+      "note": "same train_v4 file uploaded again (one run per dataset)",
+      "status_confirmed": "running",
+      "launched_utc": "2026-12-17T15:08:56Z"
     }
   },
   "launched_utc": "2026-12-17T13:31:44Z"
