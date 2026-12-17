@@ -9,6 +9,17 @@ The model is a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**, built
 - Run it yourself: [Kaggle notebook on a free T4](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) (loads the adapter, checks all 128 LoRA layers are active, reproduces the scores, measures latency and GPU memory)
 - Full results, training details and the data-cleaning audit are in the model card: [`release_v3/README.md`](release_v3/README.md)
 
+
+### Reproduced independently on a free Kaggle T4 ([notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4))
+
+| Test set | Macro-F1 | Hard F1 | False accept | Valid JSON |
+|---|---|---|---|---|
+| test_v1 (440) | 97.8 | 95.8 | 0.0% | 100% |
+| test_v2 (440) | 97.9 | 97.2 | 1.2% | 100% |
+| Cross-script (330) | 94.2 | 94.2 | 2.3% | 100% |
+
+fp16 on a T4, versus bf16 on CPU for the main table, so a few answers differ. All 128 LoRA layers are active. Peak GPU memory is 9.9 GiB, and one KYC check takes about 1.9 s (p50) / 2.0 s (p95) at batch size 1, or about 3 pairs per second batched.
+
 ## Repository
 
 | Path | What it does |
