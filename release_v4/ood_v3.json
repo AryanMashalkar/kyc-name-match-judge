@@ -1,0 +1,360 @@
+{
+ "all": {
+  "n": 150,
+  "accuracy": 70.7,
+  "macro_f1": 69.7,
+  "false_accept_rate": 28.0,
+  "reason_accuracy": 64.0,
+  "valid_json": 100.0
+ },
+ "adversarial_lookalike": {
+  "n": 30,
+  "accuracy": 50.0,
+  "macro_f1": 44.2,
+  "false_accept_rate": 75.0,
+  "reason_accuracy": 50.0,
+  "valid_json": 100.0
+ },
+ "multi_script": {
+  "n": 30,
+  "accuracy": 86.7,
+  "macro_f1": 86.1,
+  "false_accept_rate": 20.0,
+  "reason_accuracy": 86.7,
+  "valid_json": 100.0
+ },
+ "ocr_noise": {
+  "n": 30,
+  "accuracy": 63.3,
+  "macro_f1": 54.9,
+  "false_accept_rate": 30.0,
+  "reason_accuracy": 43.3,
+  "valid_json": 100.0
+ },
+ "relation_titles": {
+  "n": 30,
+  "accuracy": 56.7,
+  "macro_f1": 54.9,
+  "false_accept_rate": 15.0,
+  "reason_accuracy": 43.3,
+  "valid_json": 100.0
+ },
+ "south_indian_initials": {
+  "n": 30,
+  "accuracy": 96.7,
+  "macro_f1": 96.7,
+  "false_accept_rate": 0.0,
+  "reason_accuracy": 96.7,
+  "valid_json": 100.0
+ },
+ "errors": [
+  {
+   "a": "প্রণয রাঘবন",
+   "b": "Pranav Raghavan",
+   "bucket": "multi_script",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Tejas Parikh",
+   "b": "তেজল পারিখ",
+   "bucket": "multi_script",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "అంకిత్ కోఠారీ",
+   "b": "Ankita Kothari",
+   "bucket": "multi_script",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SCRIPT_VARIANT"
+  },
+  {
+   "a": "অংকিত চেট্টিযার",
+   "b": "Ankita Chettiar",
+   "bucket": "multi_script",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SCRIPT_VARIANT"
+  },
+  {
+   "a": "Ishaan Shekhar Chettiar",
+   "b": "H. S. Chettiar",
+   "bucket": "south_indian_initials",
+   "gold": "DIFFERENT/INITIAL_CONFLICT",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "kum. ankita gokhale",
+   "b": "Ankit Gokhale",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "Chandrakant Gokhale",
+   "b": "CHANDRAKANT GOKHALE W/O JAYANTHI GOKHALE",
+   "bucket": "relation_titles",
+   "gold": "SAME/HONORIFIC",
+   "got": "NEEDS_PROOF/MISSING_PART"
+  },
+  {
+   "a": "mr. tanmay parikh",
+   "b": "Tanmay Krishnaswamy",
+   "bucket": "relation_titles",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "DIFFERENT/MIDDLE_NAME_MISMATCH"
+  },
+  {
+   "a": "Tejal Krishnaswamy",
+   "b": "smt tejas krishnaswamy",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "sri hiren apte",
+   "b": "Hiren Krishnaswamy",
+   "bucket": "relation_titles",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "DIFFERENT/MIDDLE_NAME_MISMATCH"
+  },
+  {
+   "a": "Tejal Dholakia",
+   "b": "sri tejas dholakia",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/HONORIFIC"
+  },
+  {
+   "a": "Kalyani Apte",
+   "b": "KALYANI APTE S/O KALYANI APTE",
+   "bucket": "relation_titles",
+   "gold": "SAME/HONORIFIC",
+   "got": "NEEDS_PROOF/MISSING_PART"
+  },
+  {
+   "a": "Pranay Parikh",
+   "b": "kumari pranav parikh",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "kum. ankita kurup",
+   "b": "Ankit Kurup",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/HONORIFIC"
+  },
+  {
+   "a": "KUNAL KOTHARI W/O CHANDRAKANT KOTHARI",
+   "b": "Kunal Kothari",
+   "bucket": "relation_titles",
+   "gold": "SAME/HONORIFIC",
+   "got": "NEEDS_PROOF/MISSING_PART"
+  },
+  {
+   "a": "Tejal Chettiar",
+   "b": "smt. tejas chettiar",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "dr. pranav ganguly",
+   "b": "Pranay Ganguly",
+   "bucket": "relation_titles",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/HONORIFIC"
+  },
+  {
+   "a": "LALITHA KELKAR W/O KALYANI KELKAR",
+   "b": "Lalitha Kelkar",
+   "bucket": "relation_titles",
+   "gold": "SAME/HONORIFIC",
+   "got": "NEEDS_PROOF/MISSING_PART"
+  },
+  {
+   "a": "PRANAV  RAGHAVAN",
+   "b": "Pranay Raghavan",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "N1RAV  KRISHNASWAMY",
+   "b": "Niraj Krishnaswamy",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Pranay Kurup",
+   "b": "PRANAVKURUP",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "1ALITHA PAR1KH",
+   "b": "Lalitha Parikh",
+   "bucket": "ocr_noise",
+   "gold": "SAME/SPELLING_VARIANT",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "ANKITA  CHAKRAB0RTY",
+   "b": "Ankit Chakraborty",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "ANK1TAKELKAR",
+   "b": "Ankit Kelkar",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "ANKITA KR1SHNASWAMY",
+   "b": "Ankit Krishnaswamy",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "Tejal Dholakia",
+   "b": "TEJAS DH0LAKIA",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Ankit Parikh",
+   "b": "ANKITA  PAR1KH",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "TEJASKURUP",
+   "b": "Tejal Kurup",
+   "bucket": "ocr_noise",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "Hetal Raghavan",
+   "b": "HETA1RAGHAVAN",
+   "bucket": "ocr_noise",
+   "gold": "SAME/SPELLING_VARIANT",
+   "got": "NEEDS_PROOF/INITIALS"
+  },
+  {
+   "a": "Saravanan Bora",
+   "b": "Saravanan Vora",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Tejas Kurup",
+   "b": "Tejal Kurup",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Tanmay Sood",
+   "b": "Tanmay Sodhi",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Tejas Kothari",
+   "b": "Tejal Kothari",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Lalitha Bora",
+   "b": "Lalitha Vora",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Chandrakant Mani",
+   "b": "Chandrakant Mane",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Tejal Parikh",
+   "b": "Tejas Parikh",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Ganesan Mani",
+   "b": "Ganesan Mane",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Arindam Sodhi",
+   "b": "Arindam Sood",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Sundaram Sodhi",
+   "b": "Sundaram Sood",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Nirav Chakraborty",
+   "b": "Niraj Chakraborty",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Sharada Bora",
+   "b": "Sharada Vora",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Pranav Dholakia",
+   "b": "Pranay Dholakia",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Ganesan Bora",
+   "b": "Ganesan Vora",
+   "bucket": "adversarial_lookalike",
+   "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  },
+  {
+   "a": "Pranay Apte",
+   "b": "Pranav Apte",
+   "bucket": "adversarial_lookalike",
+   "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+   "got": "SAME/SPELLING_VARIANT"
+  }
+ ]
+}

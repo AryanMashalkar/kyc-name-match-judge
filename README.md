@@ -58,22 +58,37 @@ Throughput at batch size 8 on the T4: 2.48 pairs/s in fp16 and 1.81 pairs/s in 4
 
 Every cell is a recorded output from our evaluation runs. `showcase_v3.py` picks the rows, and the [notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) regenerates the v3 column live. The last two rows are real v3 failures, kept in on purpose.
 
-| Set | Name A | Name B | True label | Classical fuzzy | Untrained 4B (few-shot) | Tuned v3 |
-|---|---|---|---|---|---|---|
-| cross_script | बसवराज साराभाई | Basavaraj Sarabhai | SAME / SCRIPT_VARIANT | ❌ DIFFERENT | ✅ SAME / SCRIPT_VARIANT | ✅ SAME / SCRIPT_VARIANT |
-| cross_script | सविता व्यास | Savita Sarabhai | NEEDS_PROOF / SURNAME_MISMATCH | ❌ DIFFERENT | ❌ DIFFERENT / GIVEN_NAME_MISMATCH | ✅ NEEDS_PROOF / SURNAME_MISMATCH |
-| cross_script | श्री. बोमन व्यास | Boman Vyas | SAME / HONORIFIC | ❌ DIFFERENT | ✅ SAME / SCRIPT_VARIANT | ✅ SAME / HONORIFIC |
-| cross_script | मंजुनाथ रतन सैनी | T Ratan Saini | DIFFERENT / INITIAL_CONFLICT | ✅ DIFFERENT | ❌ NEEDS_PROOF / INITIALS | ✅ DIFFERENT / INITIAL_CONFLICT |
-| test_v2 | Amit Lal Joshi | amit l. joshi | NEEDS_PROOF / INITIALS | ❌ SAME | ❌ SAME / SPELLING_VARIANT | ✅ NEEDS_PROOF / INITIALS |
-| test_v2 | Lakshmi G. Sharma | Lakshmi Baburao Sharma | DIFFERENT / INITIAL_CONFLICT | ❌ NEEDS_PROOF | ❌ NEEDS_PROOF / MISSING_PART | ✅ DIFFERENT / INITIAL_CONFLICT |
-| test_v1 | Seema Lal Reddy | REEMA LAL REDDY | DIFFERENT / GIVEN_NAME_MISMATCH | ❌ SAME | ❌ SAME / SPELLING_VARIANT | ✅ DIFFERENT / GIVEN_NAME_MISMATCH |
-| test_v2 | Sumit Kumar Tewari | Sumit Kumar Tiwari | SAME / SPELLING_VARIANT | ✅ SAME | ❌ DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ SAME / SPELLING_VARIANT |
-| test_v2 | तिवारी संगीता कुमार | Sangeeta Kumar Tiwari | SAME / REORDERED | ❌ DIFFERENT | ❌ DIFFERENT / SCRIPT_VARIANT | ✅ SAME / REORDERED |
-| test_v1 | Amit Kumar Kamble | Amit Baburao Kamble | DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME / SPELLING_VARIANT | ✅ DIFFERENT / MIDDLE_NAME_MISMATCH |
-| test_v2 | Tushar Baburao Shah | Tushar Baburao Sharma | NEEDS_PROOF / SURNAME_MISMATCH | ❌ SAME | ❌ DIFFERENT / SURNAME_MISMATCH | ❌ SAME / SPELLING_VARIANT |
-| cross_script | VARUN KRISHAN SOLANKI | तरुण कृष्ण सोलंकी | DIFFERENT / GIVEN_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME / SCRIPT_VARIANT | ❌ SAME / SCRIPT_VARIANT |
+| Name A | Name B | Truth | Fuzzy | Base 4B | **Tuned v3** |
+|---|---|---|---|---|---|
+| बसवराज साराभाई | Basavaraj Sarabhai | SAME / SCRIPT_VARIANT | ❌ DIFFERENT | ✅ SAME | ✅ SAME / SCRIPT_VARIANT |
+| सविता व्यास | Savita Sarabhai | NEEDS_PROOF / SURNAME_MISMATCH | ❌ DIFFERENT | ❌ DIFFERENT | ✅ NEEDS_PROOF / SURNAME_MISMATCH |
+| श्री. बोमन व्यास | Boman Vyas | SAME / HONORIFIC | ❌ DIFFERENT | ✅ SAME | ✅ SAME / HONORIFIC |
+| मंजुनाथ रतन सैनी | T Ratan Saini | DIFFERENT / INITIAL_CONFLICT | ✅ DIFFERENT | ❌ NEEDS_PROOF | ✅ DIFFERENT / INITIAL_CONFLICT |
+| Amit Lal Joshi | amit l. joshi | NEEDS_PROOF / INITIALS | ❌ SAME | ❌ SAME | ✅ NEEDS_PROOF / INITIALS |
+| Lakshmi G. Sharma | Lakshmi Baburao Sharma | DIFFERENT / INITIAL_CONFLICT | ❌ NEEDS_PROOF | ❌ NEEDS_PROOF | ✅ DIFFERENT / INITIAL_CONFLICT |
+| Seema Lal Reddy | REEMA LAL REDDY | DIFFERENT / GIVEN_NAME_MISMATCH | ❌ SAME | ❌ SAME | ✅ DIFFERENT / GIVEN_NAME_MISMATCH |
+| Sumit Kumar Tewari | Sumit Kumar Tiwari | SAME / SPELLING_VARIANT | ✅ SAME | ❌ DIFFERENT | ✅ SAME / SPELLING_VARIANT |
+| तिवारी संगीता कुमार | Sangeeta Kumar Tiwari | SAME / REORDERED | ❌ DIFFERENT | ❌ DIFFERENT | ✅ SAME / REORDERED |
+| Amit Kumar Kamble | Amit Baburao Kamble | DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME | ✅ DIFFERENT / MIDDLE_NAME_MISMATCH |
+| Tushar Baburao Shah | Tushar Baburao Sharma | NEEDS_PROOF / SURNAME_MISMATCH | ❌ SAME | ❌ DIFFERENT | ❌ SAME / SPELLING_VARIANT |
+| VARUN KRISHAN SOLANKI | तरुण कृष्ण सोलंकी | DIFFERENT / GIVEN_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME | ❌ SAME / SCRIPT_VARIANT |
 
 ![Confusion matrices for v3](assets/error_analysis_matrix.png)
+
+## New: out-of-distribution India stress test (v4 in training)
+
+We built a fourth held-out set, `data/v4/test_ood_india.jsonl`: 150 pairs with fresh names, in 5 buckets of 30 and 50 rows per decision. It covers Tamil, Telugu, Bengali and Gujarati script, South Indian initials, S/O–W/O–D/O prefixes with lowercase titles, PAN/Aadhaar OCR noise, and near-identical surname and given-name traps. v3 was never trained on these scripts or patterns, so this is a hard test for it.
+
+| Bucket (30 pairs each) | Classical fuzzy F1 | **v3 F1** | v3 false-accept % |
+|---|---|---|---|
+| South Indian initials | 73.1 | **96.7** | 0.0 |
+| Multi-script (Tamil/Telugu/Bengali/Gujarati/Devanagari) | 16.7 | **86.1** | 20.0 |
+| OCR noise | 47.6 | **54.9** | 30.0 |
+| Relation prefixes + lowercase titles | 35.6 | **54.9** | 15.0 |
+| Adversarial lookalikes | 31.3 | **44.2** | 75.0 |
+| **All 150** | 45.7 (FA 21.0%) | **69.7** | 28.0 |
+
+This shows v3's limits: one-letter given-name and surname lookalikes (Tejas/Tejal, Sood/Sodhi, Mane/Mani) get accepted as spelling variants. v4 (`train_v4`, 10,886 rows) targets these gaps. Near-identical `NEEDS_PROOF / SURNAME_MISMATCH` training pairs go from 0 to 226, with Shah, Sharma and Singh held out. v4 is training on Adaption now (run `2833ceab-b9a5-4294-91e4-3fb8c5486052`). It ships only if it beats v3 here without losing on test_v1, test_v2 or false-accepts. Note that this test was built alongside the v4 data, so it targets what v4 adds. The per-row v3 outputs are in `release_v4/preds_v3_ood.jsonl`, and every error is listed in `release_v4/ood_v3.json`. One OOD row has an odd relation prefix (a name listed as its own S/O).
 
 ## Why a small model you can run yourself
 
