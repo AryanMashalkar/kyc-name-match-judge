@@ -44,6 +44,19 @@ In the sample, Latin script has 3,132 rows and Devanagari 1,365. Tamil, Telugu, 
 v3's data had **0** near-identical `NEEDS_PROOF / SURNAME_MISMATCH` pairs. In the v4 sample, Visualize finds **137** such pairs at 1 to 3 characters apart (for example nandini gupta / nandini gupte and BHAVESH GOPAL JANI / BHAVESH GOPAL JAIN). Our full-file audit counts 226 at up to 2 edits. All of them are Latin, because a name in two different scripts is never a few characters apart.
 
 
+## Optional high-security mode (no retraining)
+
+Most of v4's remaining OOD false-accepts are Latin lookalikes such as Tejas/Tejal that it calls `SAME / SPELLING_VARIANT`. A bank that prefers more manual review over any false accept can send every Latin `SPELLING_VARIANT` to a reviewer (`strict_mode.py`, measured on the saved v4 predictions):
+
+| Test set | Default macro-F1 / false-accept % | Strict mode |
+|---|---|---|
+| test_v1 | 98.4 / 0.0 | 90.4 / 0.0 |
+| test_v2 | 99.5 / 0.0 | 91.3 / 0.0 |
+| OOD India | 78.6 / 27.0 | 67.6 / **10.0** |
+
+Strict mode cuts OOD false-accepts from 27% to 10%. The cost is that about 1 in 5 genuine SAME pairs goes to a human, which lowers macro-F1. The default stays the published setting. Strict mode is a deployment choice, not a different model.
+
+
 ---
 
 # v3 release (previous version)
