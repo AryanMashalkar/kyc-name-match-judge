@@ -155,7 +155,7 @@ Every cell is a recorded output from our evaluation runs. `showcase_v3.py` picks
 
 ![Confusion matrices for v3](assets/error_analysis_matrix.png)
 
-## New: out-of-distribution India stress test (v4 in training)
+## Out-of-distribution India stress test (v3 results; v4 results are at the top)
 
 We built a fourth held-out set, `data/v4/test_ood_india.jsonl`: 150 pairs with fresh names, in 5 buckets of 30 and 50 rows per decision. It covers Tamil, Telugu, Bengali and Gujarati script, South Indian initials, S/O–W/O–D/O prefixes with lowercase titles, PAN/Aadhaar OCR noise, and near-identical surname and given-name traps. v3 was never trained on these scripts or patterns, so this is a hard test for it.
 
@@ -168,7 +168,7 @@ We built a fourth held-out set, `data/v4/test_ood_india.jsonl`: 150 pairs with f
 | Adversarial lookalikes | 31.3 | **44.2** | 75.0 |
 | **All 150** | 45.7 (FA 21.0%) | **69.7** | 28.0 |
 
-This shows v3's limits: one-letter given-name and surname lookalikes (Tejas/Tejal, Sood/Sodhi, Mane/Mani) get accepted as spelling variants. v4 (`train_v4`, 10,886 rows) targets these gaps. Near-identical `NEEDS_PROOF / SURNAME_MISMATCH` training pairs go from 0 to 226, with Shah, Sharma and Singh held out. v4 is training on Adaption now (run `2833ceab-b9a5-4294-91e4-3fb8c5486052`). It ships only if it beats v3 here without losing on test_v1, test_v2 or false-accepts. Note that this test was built alongside the v4 data, so it targets what v4 adds. The per-row v3 outputs are in `release_v4/preds_v3_ood.jsonl`, and every error is listed in `release_v4/ood_v3.json`. One OOD row has an odd relation prefix (a name listed as its own S/O).
+This shows v3's limits: one-letter given-name and surname lookalikes (Tejas/Tejal, Sood/Sodhi, Mane/Mani) get accepted as spelling variants. v4 (`train_v4`, 10,886 rows) targets these gaps. Near-identical `NEEDS_PROOF / SURNAME_MISMATCH` training pairs go from 0 to 226, with Shah, Sharma and Singh held out. v4 (run `2833ceab-b9a5-4294-91e4-3fb8c5486052`) beat v3 here and on every other test set. See the top of this page. Note that this test was built alongside the v4 data, so it targets what v4 adds. The per-row v3 outputs are in `release_v4/preds_v3_ood.jsonl`, and every error is listed in `release_v4/ood_v3.json`. One OOD row has an odd relation prefix (a name listed as its own S/O).
 
 ## Why a small model you can run yourself
 
