@@ -175,7 +175,7 @@ def judge(a, b):
 print(judge("Lakshmi K Reddy", "Lakshmi Kumar Reddy"))   # {"decision": "NEEDS_PROOF", "reason": "INITIALS"}
 ```
 
-There is a live demo in the Space `AryanM121/kyc-name-match-judge`.
+To check the scores yourself, open the [Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).
 
 ## Credits
 

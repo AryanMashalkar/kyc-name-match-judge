@@ -6,7 +6,7 @@ The model is a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**, built
 
 - Model: [Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b) · [Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge)
 - Dataset: [Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs) · [Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs)
-- Demo: [Hugging Face Space](https://huggingface.co/spaces/AryanM121/kyc-name-match-judge)
+- Run it yourself: [Kaggle notebook on a free T4](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) (loads the adapter, checks all 128 LoRA layers are active, reproduces the scores, measures latency and GPU memory)
 - Full results, training details and the data-cleaning audit are in the model card: [`release_v3/README.md`](release_v3/README.md)
 
 ## Repository
@@ -19,7 +19,7 @@ The model is a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**, built
 | `master_table.py` | Builds the ablation table from `preds/` |
 | `upload.py`, `launch.py`, `status.py`, `adaption_client.py` | Upload data and run AutoScientist through the Adaption SDK |
 | `publish_hf.py`, `publish_kaggle.py` | Publish model and dataset (dry run unless `--yes`) |
-| `space/` | Gradio demo for a Hugging Face Space |
+| `space/` | Gradio demo app (runs locally with `python space/app.py`; Hugging Face hosts Gradio Spaces only on paid plans) |
 | `data/` | Train and test sets (`data/v3/` for v3) |
 | `preds/` | Model outputs behind every number in the cards |
 | `release/` | v2 cards (fallback), `release_v3/` v3 cards and results |
