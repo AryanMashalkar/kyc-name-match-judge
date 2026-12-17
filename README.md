@@ -31,6 +31,19 @@ Valid JSON is 100% for every row. Peak GPU memory is 9.91 GiB in fp16 and **4.57
 Leakage: normalized full-name overlap of train_v4 with every test set is 0, 0, 0, 0.
 
 
+## Adaption Visualize on the v4 data
+
+Visualize works on a 5,000-row sample of the 10,886-row `train_v4`, so its counts are smaller than the full-file audit.
+
+![Rows by writing script and decision](assets/visualize_v4_scripts.jpg)
+
+In the sample, Latin script has 3,132 rows and Devanagari 1,365. Tamil, Telugu, Bengali and Gujarati have 113 to 142 rows each, with NEEDS_PROOF the largest decision in each of those four scripts.
+
+![Near-identical surname traps](assets/visualize_v4_surnames.jpg)
+
+v3's data had **0** near-identical `NEEDS_PROOF / SURNAME_MISMATCH` pairs. In the v4 sample, Visualize finds **137** such pairs at 1 to 3 characters apart (for example nandini gupta / nandini gupte and BHAVESH GOPAL JANI / BHAVESH GOPAL JAIN). Our full-file audit counts 226 at up to 2 edits. All of them are Latin, because a name in two different scripts is never a few characters apart.
+
+
 ---
 
 # v3 release (previous version)
