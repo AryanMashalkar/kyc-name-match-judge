@@ -4,6 +4,8 @@ A self-hostable LoRA judge for Indian KYC name checks. It compares two names (La
 
 Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c5486052`, 3 iterations, best win rate 0.656 (v3: 0.627), LoRA r32 / alpha 64 / dropout 0.05, 3 epochs. The training data is [`indian-kyc-name-pairs-v4`](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4): 10,886 rows. v3 stays published at [AryanM121/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b).
 
+![v4 benchmark](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/benchmark_v4.png)
+
 ## Results (macro-F1 / false-accept %, Kaggle T4, every number from one executed notebook)
 
 | Test set | Classical fuzzy | Untrained 4B (few-shot) | v3 fp16 | **v4 fp16** | v4 4-bit NF4 |
@@ -23,6 +25,9 @@ Valid JSON is 100% for every row. Peak GPU memory is 9.91 GiB in fp16 and **4.57
 3. **AutoScientist** retrained on it. On test_v2, false-accepts went from 1.2% to **0.0%** and macro-F1 from 97.9 to **99.5**.
 
 Leakage: normalized full-name overlap of train_v4 with every test set is 0, 0, 0, 0.
+
+## Optional high-security mode (no retraining)
+A bank that prefers manual review over any false accept can send every Latin-script `SAME / SPELLING_VARIANT` to a reviewer (`strict_mode.py` on GitHub, measured on saved v4 predictions). OOD India false-accepts drop from 27.0% to **10.0%**. The cost is lower macro-F1 (test_v1 98.4 → 90.4, test_v2 99.5 → 91.3, OOD 78.6 → 67.6), because about 1 in 5 genuine matches goes to a human. The default setting is the published one.
 
 ## Load it (use AutoModelForImageTextToText)
 ```python
