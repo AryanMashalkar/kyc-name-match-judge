@@ -12,6 +12,16 @@ datasets: [AryanM121/indian-kyc-name-pairs]
 
 Trained with **AutoScientist by Adaption**.
 
+![Benchmark: macro-F1 and false-accept rate](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/benchmark_hero.png)
+
+![Macro--F1](https://img.shields.io/badge/Macro--F1-98.1%25-338ced) ![Cross--script F1](https://img.shields.io/badge/Cross--script%20F1-94.5%25-338ced) ![False accept test_v1](https://img.shields.io/badge/False%20accept%20test_v1-0.0%25-00a888) ![Valid JSON](https://img.shields.io/badge/Valid%20JSON-100%25-00a888) ![On--prem](https://img.shields.io/badge/On--prem-1×T4%209.91%20GiB%20fp16%20/%204.57%20GiB%204--bit-9887ef) ![License](https://img.shields.io/badge/License-Apache%202.0-555555) [![HF](https://img.shields.io/badge/Hugging%20Face-model-ffcc4d)](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b) [![Kaggle](https://img.shields.io/badge/Kaggle-model-20beff)](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge) [![Notebook](https://img.shields.io/badge/Kaggle-T4%20notebook-20beff)](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4)
+
+**Links:** [Model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b) · [Dataset on Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs) · [Model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge) · [Dataset on Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs) · [Executed Kaggle T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) · [GitHub](https://github.com/AryanMashalkar/kyc-name-match-judge)
+
+> **In 15 seconds.** Indian banks must check that the name on a PAN card ("Laxmi Tewari") matches the Aadhaar ("लक्ष्मी तिवारी") and the account form ("Lakshmi Tiwari"). Fuzzy matching can't read Devanagari, and a general LLM API means sending customer names abroad. This is a 4B open model with a 170 MB adapter, trained with Adaption's AutoScientist. It runs inside the bank's own network on one free-tier T4: **9.91 GiB of GPU memory in fp16, or 4.57 GiB in 4-bit**. It reaches **98.1 / 97.9 / 94.5 macro-F1** on three held-out test sets, and cuts cross-script false accepts from **32.4% to 2.3%**.
+
+
+
 Indian KYC often has to check that the name on one document matches the name on another, for example a PAN card in English and an Aadhaar or voter ID in Hindi or Marathi Devanagari. String similarity fails at this. "सौरव जोशी" and "Sourav Joshi" share no characters, while "Seema" and "Reema" differ by one letter and are two different people.
 
 This model reads two names and answers with one decision and one reason as JSON:
@@ -28,29 +38,52 @@ This model reads two names and answers with one decision and one reason as JSON:
 
 NEEDS_PROOF means a human should ask for a supporting document. The model is a triage aid that routes pairs to a reviewer. It does not approve identities on its own.
 
-### Reproduced independently on a free Kaggle T4 ([notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4))
+## Master comparison
 
-| Test set | Macro-F1 | Hard F1 | False accept | Valid JSON |
-|---|---|---|---|---|
-| test_v1 (440) | 97.8 | 95.8 | 0.0% | 100% |
-| test_v2 (440) | 97.9 | 97.2 | 1.2% | 100% |
-| Cross-script (330) | 94.2 | 94.2 | 2.3% | 100% |
+FAR = false-accept rate, the share of not-SAME pairs called SAME. That is the costly error in KYC. The CPU rows are the reference evaluation. The Kaggle rows were rerun independently in the [public notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) on a Tesla T4, where fp16 and NF4 change a handful of answers.
 
-fp16 on a T4, versus bf16 on CPU for the main table, so a few answers differ. All 128 LoRA layers are active. Peak GPU memory is 9.9 GiB, and one KYC check takes about 1.9 s (p50) / 2.0 s (p95) at batch size 1, or about 3 pairs per second batched.
+| Method | Run on | test_v1 F1 / FAR | test_v2 F1 / FAR | Cross-script F1 / FAR | Valid JSON | Peak VRAM | Latency, 1 pair |
+|---|---|---|---|---|---|---|---|
+| Classical fuzzy | CPU, bf16 | 54.3 / 11.2% | 54.2 / 13.3% | 16.4 / 0.0% | n/a | n/a | n/a |
+| Untrained Qwen3.5-4B (few-shot) | CPU, bf16 | 75.7 / 5.8% | 72.7 / 7.1% | 43.9 / 32.4% | 100% | n/a | n/a |
+| Tuned 2B v1 | CPU, bf16 | 70.5 / 6.7% | 68.5 / 8.3% | 51.7 / 43.4% | 100% | n/a | n/a |
+| Tuned 4B v2 | CPU, bf16 | 96.2 / 0.4% | 95.7 / 1.2% | 91.7 / 2.3% | 100% | n/a | n/a |
+| **Tuned 4B v3** | CPU, bf16 | **98.1 / 0.0%** | **97.9 / 1.2%** | **94.5 / 2.3%** | 100% | n/a | n/a |
+| Tuned 4B v3 | [Kaggle T4](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4), fp16 | 97.8 / 0.0% | 97.9 / 1.2% | 94.2 / 2.3% | 100% | 9.91 GiB | 1806 ms (p50) |
+| Tuned 4B v3, **4-bit NF4** | [Kaggle T4](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4), NF4 + fp16 compute | 93.6 / 0.0% | 94.0 / 1.7% | 89.5 / 1.8% | 100% | 4.57 GiB | 2479 ms (p50) |
 
-## Where fuzzy matching and the base model fail, and v3 gets it right
+Throughput at batch size 8 on the T4: 2.48 pairs/s in fp16 and 1.81 pairs/s in 4-bit NF4. p95 latency for one pair: 1924 ms in fp16 and 2666 ms in NF4.
 
-These are five real pairs from our held-out test sets, with real outputs. v3's answer is correct in all five (decision and reason). Base 4B is the untrained model given examples in the prompt.
+**The 4-bit trade-off, measured.** NF4 halves GPU memory (9.91 → 4.57 GiB) but costs about 4 macro-F1 points. Almost all of the extra errors are INITIALS pairs called INITIAL_CONFLICT, which turns NEEDS_PROOF into DIFFERENT. That is the safe direction for KYC: the customer is sent to manual review, not wrongly accepted. False accepts stay at or below fp16 on two of the three sets. Our recommendation is fp16/bf16 on a 16 GB GPU, with NF4 for constrained hardware. All 128 LoRA layers are attached in both modes (asserted in the notebook).
 
-| Name A | Name B | Fuzzy match | Base Qwen3.5-4B | **v3** |
-|---|---|---|---|---|
-| Seema Lal Reddy | REEMA LAL REDDY | SAME ❌ | SAME ❌ (spelling variant) | **DIFFERENT** (given-name mismatch): one letter, two different people |
-| Mansoor Almeida | मंसूर ढिल्लों | DIFFERENT ❌ | SAME ❌ (script variant) | **NEEDS_PROOF** (surname mismatch) |
-| Laxmi Tewari | Lakshmi Tiwari | NEEDS_PROOF ❌ | DIFFERENT ❌ | **SAME** (spelling variant) |
-| फारूकी बोमन कृष्ण | Boman Krishan Farooqi | DIFFERENT ❌ | DIFFERENT ❌ | **SAME** (reordered, across scripts) |
-| Lakshmi K Reddy | Lakshmi Kumar Reddy | SAME ❌ | DIFFERENT ❌ | **NEEDS_PROOF** (initials) |
+![AutoScientist progression and on-prem efficiency](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/ablation_and_efficiency.png)
 
-In the first two rows the base model accepts the wrong person. That is the costly error in KYC. On the cross-script test set, the base model does this for 32.4% of not-SAME pairs; v3 does it for 2.3%.
+> **Critical catch: Qwen3.5-4B silently drops all 128 LoRA layers under `AutoModelForCausalLM`.** The checkpoint is `Qwen3_5ForConditionalGeneration` (vision-language), so the adapter's weights live under `model.language_model.layers.*`. Loaded with `AutoModelForCausalLM`, PEFT only prints a "missing adapter keys" warning and you are silently evaluating the untrained base model. Our scripts, demo app and notebook load with `AutoModelForImageTextToText` and refuse to run unless the adapter is attached:
+> ```python
+> model = PeftModel.from_pretrained(AutoModelForImageTextToText.from_pretrained(BASE, dtype=torch.float16), ADAPTER)
+> assert sum(n.endswith("lora_A.default") for n, _ in model.named_modules()) == 128, "adapter not applied"
+> ```
+
+## Side by side: 12 hard KYC pairs (10 wins, 2 honest failures)
+
+Every cell is a recorded output from our evaluation runs. `showcase_v3.py` picks the rows, and the [notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) regenerates the v3 column live. The last two rows are real v3 failures, kept in on purpose.
+
+| Set | Name A | Name B | True label | Classical fuzzy | Untrained 4B (few-shot) | Tuned v3 |
+|---|---|---|---|---|---|---|
+| cross_script | बसवराज साराभाई | Basavaraj Sarabhai | SAME / SCRIPT_VARIANT | ❌ DIFFERENT | ✅ SAME / SCRIPT_VARIANT | ✅ SAME / SCRIPT_VARIANT |
+| cross_script | सविता व्यास | Savita Sarabhai | NEEDS_PROOF / SURNAME_MISMATCH | ❌ DIFFERENT | ❌ DIFFERENT / GIVEN_NAME_MISMATCH | ✅ NEEDS_PROOF / SURNAME_MISMATCH |
+| cross_script | श्री. बोमन व्यास | Boman Vyas | SAME / HONORIFIC | ❌ DIFFERENT | ✅ SAME / SCRIPT_VARIANT | ✅ SAME / HONORIFIC |
+| cross_script | मंजुनाथ रतन सैनी | T Ratan Saini | DIFFERENT / INITIAL_CONFLICT | ✅ DIFFERENT | ❌ NEEDS_PROOF / INITIALS | ✅ DIFFERENT / INITIAL_CONFLICT |
+| test_v2 | Amit Lal Joshi | amit l. joshi | NEEDS_PROOF / INITIALS | ❌ SAME | ❌ SAME / SPELLING_VARIANT | ✅ NEEDS_PROOF / INITIALS |
+| test_v2 | Lakshmi G. Sharma | Lakshmi Baburao Sharma | DIFFERENT / INITIAL_CONFLICT | ❌ NEEDS_PROOF | ❌ NEEDS_PROOF / MISSING_PART | ✅ DIFFERENT / INITIAL_CONFLICT |
+| test_v1 | Seema Lal Reddy | REEMA LAL REDDY | DIFFERENT / GIVEN_NAME_MISMATCH | ❌ SAME | ❌ SAME / SPELLING_VARIANT | ✅ DIFFERENT / GIVEN_NAME_MISMATCH |
+| test_v2 | Sumit Kumar Tewari | Sumit Kumar Tiwari | SAME / SPELLING_VARIANT | ✅ SAME | ❌ DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ SAME / SPELLING_VARIANT |
+| test_v2 | तिवारी संगीता कुमार | Sangeeta Kumar Tiwari | SAME / REORDERED | ❌ DIFFERENT | ❌ DIFFERENT / SCRIPT_VARIANT | ✅ SAME / REORDERED |
+| test_v1 | Amit Kumar Kamble | Amit Baburao Kamble | DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME / SPELLING_VARIANT | ✅ DIFFERENT / MIDDLE_NAME_MISMATCH |
+| test_v2 | Tushar Baburao Shah | Tushar Baburao Sharma | NEEDS_PROOF / SURNAME_MISMATCH | ❌ SAME | ❌ DIFFERENT / SURNAME_MISMATCH | ❌ SAME / SPELLING_VARIANT |
+| cross_script | VARUN KRISHAN SOLANKI | तरुण कृष्ण सोलंकी | DIFFERENT / GIVEN_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME / SCRIPT_VARIANT | ❌ SAME / SCRIPT_VARIANT |
+
+![Confusion matrices for v3](https://raw.githubusercontent.com/AryanMashalkar/kyc-name-match-judge/main/assets/error_analysis_matrix.png)
 
 ## Why a small model you can run yourself
 
@@ -91,6 +124,24 @@ v2 made 14 errors on test_v1. 13 of them confused INITIALS (the initial matches,
 | One-letter spellings | 380 | Accepted spellings one letter apart (Anita/Anitha, Pande/Pandey), so a single-letter edit alone does not decide the answer |
 | Cross-script | 780 | New names from the cleaned lexicon, one side in Devanagari, across all reasons that can cross scripts |
 
+## Adaption stack: what was used, and where
+
+| Adaption tool | What we did | Evidence |
+|---|---|---|
+| **AutoScientist** | 3 runs: v1 on Qwen3.5-2B (1 iteration), v2 and v3 on Qwen3.5-4B (3 iterations each). AutoScientist chose LoRA rank, learning rate, epochs and schedule. | Run IDs and hyperparameters in the Training table below, read from the Adaption API and the adapters' `adapter_config.json` |
+| **Hosted LLM (Qwen3.5-397B on Adaption)** | Generated the cross-script name lexicon: 526 raw rows, 217 kept after validation | `cleaning_audit.json` |
+| **Adaptive Data: Invent** | Same lexicon request (157 rows returned). Audited and rejected: code fences, and place names such as "Karnataka" given as people | `cleaning_audit_adaptive_data_invent.json` |
+| **Adaptive Data: rewrite pilot** | 200-row pilot on v1 data: 34 completions wrapped in code fences and 8 labels changed, so it was not used. Labels stay set by construction | `data/adapt_pilot_200.csv` |
+| **Visualize** | See "Adaption Visualize insights" below | Screenshots in `assets/` |
+
+## Adaption Visualize insights
+
+<!-- AUTHOR: add your Visualize screenshots as assets/visualize_1.png, assets/visualize_2.png and uncomment the lines below. -->
+<!-- ![Visualize 1](assets/visualize_1.png) -->
+<!-- ![Visualize 2](assets/visualize_2.png) -->
+
+_Screenshots and findings from Adaption's Visualize view of the training data are added here by the author._
+
 ## Training
 
 | | v1 | v2 | v3 |
@@ -108,6 +159,16 @@ v2 made 14 errors on test_v1. 13 of them confused INITIALS (the initial matches,
 AutoScientist chose the hyperparameters. The win rate is AutoScientist's own comparison against the untrained base model, and it is not the same thing as the scores above.
 
 ## Data cleaning audit
+
+Measured leakage and balance (from `analysis_v3.py`; names normalised for case, dots and spacing):
+
+| Split | Rows | SAME / NEEDS_PROOF / DIFFERENT | Cross-script pairs | Pairs also in train | Full names also in train |
+|---|---|---|---|---|---|
+| train_v3 | 8,100 | 3045 / 2353 / 2702 | 2676 | n/a | n/a |
+| test_v1 | 440 | 200 / 120 / 120 | 88 | 0 | 0 |
+| test_v2 | 440 | 200 / 120 / 120 | 89 | 0 | 0 |
+| cross-script | 330 | 111 / 111 / 108 | 330 | 0 | 0 |
+
 
 The cross-script names came from Qwen3.5-397B, hosted on Adaption and called through the Adaption API. They were then validated automatically by `make_data_v3.py` (full counts in `cleaning_audit.json`):
 
@@ -129,12 +190,6 @@ The cross-script names came from Qwen3.5-397B, hosted on Adaption and called thr
 We also ran Adaption's Adaptive Data **Invent** with the same request (400 rows asked, 157 returned, about 40 credits, dataset `bcf226d8-2597-4ec7-9dfb-a3953831f5d7`). It was too slow for our timeline, and it needed the same cleaning. 27 of the 157 rows were wrapped in code fences. 66 named people already in our pools. After the format checks above, 68 survived, but several of those were place names given as person names ("Karnataka", "Rajasthan", "Sikkim", "Telangana"). Format checks can't catch that, so this output was not used. The audit is in `cleaning_audit_adaptive_data_invent.json`.
 
 Labels are never taken from a generator. Each pair is built to match a label chosen first, so a generator can only supply names, not decisions. Earlier we piloted Adaption's Adaptive Data rewrite on 200 v1 rows. It wrapped 34 completions in code fences and changed 8 labels, so that output was not used. v2 also fixed 38 v1 rows where a pair written in two scripts had been labelled EXACT; those are now SCRIPT_VARIANT.
-
-## Visual analysis (Adaption Visualize)
-
-<!-- AUTHOR: insert Adaption Visualize screenshots and findings here -->
-
-_Screenshots and notes from Adaption's Visualize view of the training data go here._
 
 ## Errors that remain
 
@@ -159,6 +214,8 @@ Every prediction is in `preds/` for inspection.
 
 Load the base model with **`AutoModelForImageTextToText`**. Qwen3.5-4B's checkpoint is `Qwen3_5ForConditionalGeneration`, and the adapter's weights sit under `model.language_model.*`. If you load with `AutoModelForCausalLM`, PEFT only warns about "missing adapter keys" and runs the untrained base model. We checked this: all 128 LoRA layers are dropped.
 
+Verified on 17 Dec 2026 by running this exact code on CPU against the published adapter; the comments are its real outputs.
+
 ```python
 import torch
 from transformers import AutoModelForImageTextToText, AutoTokenizer
@@ -182,7 +239,8 @@ def judge(a, b):
     y = model.generate(**x, max_new_tokens=40, do_sample=False)
     return tok.decode(y[0][x["input_ids"].shape[1]:], skip_special_tokens=True)
 
-print(judge("Lakshmi K Reddy", "Lakshmi Kumar Reddy"))   # {"decision": "NEEDS_PROOF", "reason": "INITIALS"}
+print(judge("Laxmi Tewari", "Lakshmi Tiwari"))      # {"decision": "SAME", "reason": "SPELLING_VARIANT"}
+print(judge("Seema Lal Reddy", "REEMA LAL REDDY"))  # {"decision": "DIFFERENT", "reason": "GIVEN_NAME_MISMATCH"}
 ```
 
 To check the scores yourself, open the [Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).

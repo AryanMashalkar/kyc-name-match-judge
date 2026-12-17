@@ -1,0 +1,512 @@
+{
+ "confusion": {
+  "test_v1": {
+   "SAME": {
+    "SAME": 199,
+    "DIFFERENT": 0,
+    "NEEDS_PROOF": 1,
+    "None": 0
+   },
+   "DIFFERENT": {
+    "SAME": 0,
+    "DIFFERENT": 119,
+    "NEEDS_PROOF": 1,
+    "None": 0
+   },
+   "NEEDS_PROOF": {
+    "SAME": 0,
+    "DIFFERENT": 5,
+    "NEEDS_PROOF": 115,
+    "None": 0
+   }
+  },
+  "test_v2": {
+   "SAME": {
+    "SAME": 200,
+    "DIFFERENT": 0,
+    "NEEDS_PROOF": 0,
+    "None": 0
+   },
+   "DIFFERENT": {
+    "SAME": 0,
+    "DIFFERENT": 120,
+    "NEEDS_PROOF": 0,
+    "None": 0
+   },
+   "NEEDS_PROOF": {
+    "SAME": 3,
+    "DIFFERENT": 5,
+    "NEEDS_PROOF": 112,
+    "None": 0
+   }
+  },
+  "cross_script": {
+   "SAME": {
+    "SAME": 111,
+    "DIFFERENT": 0,
+    "NEEDS_PROOF": 0,
+    "None": 0
+   },
+   "DIFFERENT": {
+    "SAME": 3,
+    "DIFFERENT": 99,
+    "NEEDS_PROOF": 6,
+    "None": 0
+   },
+   "NEEDS_PROOF": {
+    "SAME": 2,
+    "DIFFERENT": 7,
+    "NEEDS_PROOF": 102,
+    "None": 0
+   }
+  }
+ },
+ "per_class": {
+  "test_v1": {
+   "SAME": {
+    "precision": 100.0,
+    "recall": 99.5,
+    "f1": 99.7,
+    "support": 200
+   },
+   "DIFFERENT": {
+    "precision": 96.0,
+    "recall": 99.2,
+    "f1": 97.5,
+    "support": 120
+   },
+   "NEEDS_PROOF": {
+    "precision": 98.3,
+    "recall": 95.8,
+    "f1": 97.0,
+    "support": 120
+   }
+  },
+  "test_v2": {
+   "SAME": {
+    "precision": 98.5,
+    "recall": 100.0,
+    "f1": 99.3,
+    "support": 200
+   },
+   "DIFFERENT": {
+    "precision": 96.0,
+    "recall": 100.0,
+    "f1": 98.0,
+    "support": 120
+   },
+   "NEEDS_PROOF": {
+    "precision": 100.0,
+    "recall": 93.3,
+    "f1": 96.6,
+    "support": 120
+   }
+  },
+  "cross_script": {
+   "SAME": {
+    "precision": 95.7,
+    "recall": 100.0,
+    "f1": 97.8,
+    "support": 111
+   },
+   "DIFFERENT": {
+    "precision": 93.4,
+    "recall": 91.7,
+    "f1": 92.5,
+    "support": 108
+   },
+   "NEEDS_PROOF": {
+    "precision": 94.4,
+    "recall": 91.9,
+    "f1": 93.2,
+    "support": 111
+   }
+  }
+ },
+ "errors": {
+  "test_v1": [
+   {
+    "id": "test-0104",
+    "name_a": "Arun L Shah",
+    "name_b": "Arun Lal Shah",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test-0342",
+    "name_a": "smt. seema reddy",
+    "name_b": "Seema Reddy",
+    "gold": "SAME/HONORIFIC",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "test-0269",
+    "name_a": "Tarun L Joshi",
+    "name_b": "Tarun Lal Joshi",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test-0027",
+    "name_a": "सुनीता कुमार सिंह",
+    "name_b": "S Kumar Singh",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test-0318",
+    "name_a": "M Shankar Sharma",
+    "name_b": "लक्ष्मी शंकर शर्मा",
+    "gold": "DIFFERENT/INITIAL_CONFLICT",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "test-0335",
+    "name_a": "Fatima L Shah",
+    "name_b": "Fatima Lal Shah",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test-0346",
+    "name_a": "लक्ष्मी चटर्जी",
+    "name_b": "L Chatterjee",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   }
+  ],
+  "test_v2": [
+   {
+    "id": "test2-0049",
+    "name_a": "Sunita S Joshi",
+    "name_b": "Sunita Shankar Joshi",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test2-0237",
+    "name_a": "फ़ातिमा अंसारी",
+    "name_b": "Fatima Kumar Ansari",
+    "gold": "NEEDS_PROOF/MISSING_PART",
+    "v3": "DIFFERENT/MIDDLE_NAME_MISMATCH"
+   },
+   {
+    "id": "test2-0005",
+    "name_a": "S Lal Kamble",
+    "name_b": "Seema Lal Kamble",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test2-0117",
+    "name_a": "Tarun Kumar Shah",
+    "name_b": "Tarun Kumar Singh",
+    "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+    "v3": "SAME/SPELLING_VARIANT"
+   },
+   {
+    "id": "test2-0401",
+    "name_a": "सीमा चटर्जी",
+    "name_b": "S Chatterjee",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test2-0038",
+    "name_a": "Prakash L Singh",
+    "name_b": "Prakash Lal Singh",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "test2-0007",
+    "name_a": "AMIT LAL SHARMA",
+    "name_b": "Amit Lal Shah",
+    "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+    "v3": "SAME/SPELLING_VARIANT"
+   },
+   {
+    "id": "test2-0084",
+    "name_a": "Tushar Baburao Shah",
+    "name_b": "Tushar Baburao Sharma",
+    "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+    "v3": "SAME/SPELLING_VARIANT"
+   }
+  ],
+  "cross_script": [
+   {
+    "id": "xs-0003",
+    "name_a": "Saeed J Bhosale",
+    "name_b": "सईद जीत भोसले",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0006",
+    "name_a": "VARUN KRISHAN SOLANKI",
+    "name_b": "तरुण कृष्ण सोलंकी",
+    "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+    "v3": "SAME/SCRIPT_VARIANT"
+   },
+   {
+    "id": "xs-0043",
+    "name_a": "बसवराज पांडुरंग ढिल्लों",
+    "name_b": "Basavaraj Bhaiya Dhillon",
+    "gold": "DIFFERENT/MIDDLE_NAME_MISMATCH",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0044",
+    "name_a": "M Avinash Virk",
+    "name_b": "बसवराज अविनाश वीरक",
+    "gold": "DIFFERENT/INITIAL_CONFLICT",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0078",
+    "name_a": "Varun Madhav Sonani",
+    "name_b": "तरुण माधव सोनाणी",
+    "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+    "v3": "SAME/SCRIPT_VARIANT"
+   },
+   {
+    "id": "xs-0084",
+    "name_a": "Gurmeet M Sequeira",
+    "name_b": "गुरमीत माधव सेक्वेरा",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0093",
+    "name_a": "R Pandurang Thorat",
+    "name_b": "राशिद पांडुरंग ठोरात",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0105",
+    "name_a": "Varun Krishan Netam",
+    "name_b": "तरुण कृष्ण नेटम",
+    "gold": "DIFFERENT/GIVEN_NAME_MISMATCH",
+    "v3": "SAME/SCRIPT_VARIANT"
+   },
+   {
+    "id": "xs-0183",
+    "name_a": "B Jit Thorat",
+    "name_b": "बोमन जीत ठोरात",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0185",
+    "name_a": "Meera Zaidi",
+    "name_b": "मीरा देसाई",
+    "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+    "v3": "SAME/SPELLING_VARIANT"
+   },
+   {
+    "id": "xs-0201",
+    "name_a": "J Avinash Thind",
+    "name_b": "जहांगीर अविनाश थिंद",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0230",
+    "name_a": "ARJUN DAR",
+    "name_b": "अर्जुन दावर",
+    "gold": "NEEDS_PROOF/SURNAME_MISMATCH",
+    "v3": "SAME/SCRIPT_VARIANT"
+   },
+   {
+    "id": "xs-0242",
+    "name_a": "अमनदीप पांडुरंग फारूकी",
+    "name_b": "Amandeep A Farooqi",
+    "gold": "DIFFERENT/INITIAL_CONFLICT",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0255",
+    "name_a": "भारत ढिल्लों",
+    "name_b": "B Dhillon",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   },
+   {
+    "id": "xs-0260",
+    "name_a": "p jit shelke",
+    "name_b": "मंजुनाथ जीत शेलके",
+    "gold": "DIFFERENT/INITIAL_CONFLICT",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0304",
+    "name_a": "Farokh Balaji Rodrigues",
+    "name_b": "फ़र्रोक़ भैया रॉड्रिग्स",
+    "gold": "DIFFERENT/MIDDLE_NAME_MISMATCH",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0305",
+    "name_a": "सोराब पांडुरंग दावर",
+    "name_b": "Sorab S Davar",
+    "gold": "DIFFERENT/INITIAL_CONFLICT",
+    "v3": "NEEDS_PROOF/INITIALS"
+   },
+   {
+    "id": "xs-0318",
+    "name_a": "कुलजीत भाटी",
+    "name_b": "K Bhati",
+    "gold": "NEEDS_PROOF/INITIALS",
+    "v3": "DIFFERENT/INITIAL_CONFLICT"
+   }
+  ]
+ },
+ "dataset_audit": {
+  "train_v3": {
+   "n": 8100,
+   "decision": {
+    "SAME": 3045,
+    "NEEDS_PROOF": 2353,
+    "DIFFERENT": 2702
+   },
+   "reason": {
+    "REORDERED": 585,
+    "INITIALS": 1185,
+    "MISSING_PART": 584,
+    "GIVEN_NAME_MISMATCH": 936,
+    "SPELLING_VARIANT": 835,
+    "EXACT": 455,
+    "SCRIPT_VARIANT": 585,
+    "MIDDLE_NAME_MISMATCH": 583,
+    "HONORIFIC": 585,
+    "INITIAL_CONFLICT": 1183,
+    "SURNAME_MISMATCH": 584
+   },
+   "cross_script": 2676,
+   "both_devanagari": 0,
+   "hard": 5150
+  },
+  "test_v1": {
+   "n": 440,
+   "decision": {
+    "SAME": 200,
+    "DIFFERENT": 120,
+    "NEEDS_PROOF": 120
+   },
+   "reason": {
+    "SCRIPT_VARIANT": 45,
+    "MIDDLE_NAME_MISMATCH": 40,
+    "SURNAME_MISMATCH": 40,
+    "REORDERED": 40,
+    "HONORIFIC": 40,
+    "INITIALS": 40,
+    "SPELLING_VARIANT": 40,
+    "GIVEN_NAME_MISMATCH": 40,
+    "MISSING_PART": 40,
+    "INITIAL_CONFLICT": 40,
+    "EXACT": 35
+   },
+   "cross_script": 88,
+   "both_devanagari": 0,
+   "hard": 172,
+   "exact_pair_overlap_with_train": 0,
+   "normalized_full_name_overlap_with_train": 0
+  },
+  "test_v2": {
+   "n": 440,
+   "decision": {
+    "DIFFERENT": 120,
+    "SAME": 200,
+    "NEEDS_PROOF": 120
+   },
+   "reason": {
+    "GIVEN_NAME_MISMATCH": 40,
+    "REORDERED": 40,
+    "MISSING_PART": 40,
+    "EXACT": 40,
+    "SURNAME_MISMATCH": 40,
+    "SPELLING_VARIANT": 40,
+    "SCRIPT_VARIANT": 40,
+    "INITIALS": 40,
+    "MIDDLE_NAME_MISMATCH": 40,
+    "HONORIFIC": 40,
+    "INITIAL_CONFLICT": 40
+   },
+   "cross_script": 89,
+   "both_devanagari": 0,
+   "hard": 181,
+   "exact_pair_overlap_with_train": 0,
+   "normalized_full_name_overlap_with_train": 0
+  },
+  "cross_script": {
+   "n": 330,
+   "decision": {
+    "SAME": 111,
+    "NEEDS_PROOF": 111,
+    "DIFFERENT": 108
+   },
+   "reason": {
+    "HONORIFIC": 37,
+    "REORDERED": 37,
+    "SCRIPT_VARIANT": 37,
+    "INITIALS": 37,
+    "MISSING_PART": 37,
+    "SURNAME_MISMATCH": 37,
+    "GIVEN_NAME_MISMATCH": 36,
+    "MIDDLE_NAME_MISMATCH": 36,
+    "INITIAL_CONFLICT": 36
+   },
+   "cross_script": 330,
+   "both_devanagari": 0,
+   "hard": 330,
+   "exact_pair_overlap_with_train": 0,
+   "normalized_full_name_overlap_with_train": 0
+  },
+  "cleaning_cross_script_lexicon": {
+   "rows": 526,
+   "code_fence_stripped": 0,
+   "bad_json": 0,
+   "bad_fields": 26,
+   "not_devanagari": 3,
+   "latin_not_ascii": 2,
+   "transliteration_mismatch": 12,
+   "duplicate": 28,
+   "overlaps_existing_pool": 238,
+   "kept": 217,
+   "variants_dropped": 495,
+   "leaks": {
+    "test.jsonl": [],
+    "test_v2.jsonl": [],
+    "test_xscript.jsonl": []
+   },
+   "train_rows": 8100,
+   "new_rows": {
+    "INITIALS": 730,
+    "INITIAL_CONFLICT": 729,
+    "GIVEN_NAME_MISMATCH": 482,
+    "SPELLING_VARIANT": 380,
+    "HONORIFIC": 130,
+    "REORDERED": 130,
+    "SCRIPT_VARIANT": 130,
+    "MISSING_PART": 130,
+    "SURNAME_MISMATCH": 130,
+    "MIDDLE_NAME_MISMATCH": 129
+   },
+   "xscript_test_rows": 330
+  },
+  "cleaning_adaptive_data_invent_rejected_source": {
+   "rows": 157,
+   "code_fence_stripped": 27,
+   "bad_json": 0,
+   "bad_fields": 0,
+   "not_devanagari": 6,
+   "latin_not_ascii": 1,
+   "transliteration_mismatch": 12,
+   "duplicate": 4,
+   "overlaps_existing_pool": 66,
+   "kept": 68,
+   "variants_dropped": 148
+  }
+ }
+}

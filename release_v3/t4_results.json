@@ -1,0 +1,62 @@
+{
+ "fp16": {
+  "test_v1": {
+   "macro_f1": 97.8,
+   "hard_f1": 95.8,
+   "false_accept": 0.0,
+   "valid_json": 100.0,
+   "pairs_per_sec": 1.76
+  },
+  "test_v2": {
+   "macro_f1": 97.9,
+   "hard_f1": 97.2,
+   "false_accept": 1.2,
+   "valid_json": 100.0,
+   "pairs_per_sec": 3.23
+  },
+  "cross_script": {
+   "macro_f1": 94.2,
+   "hard_f1": 94.2,
+   "false_accept": 2.3,
+   "valid_json": 100.0,
+   "pairs_per_sec": 3.16
+  },
+  "bench": {
+   "p50_ms": 1806,
+   "p95_ms": 1924,
+   "pairs_per_sec_batch8": 2.48,
+   "peak_vram_gib": 9.91,
+   "gpu": "Tesla T4"
+  }
+ },
+ "nf4": {
+  "test_v1": {
+   "macro_f1": 93.6,
+   "hard_f1": 87.7,
+   "false_accept": 0.0,
+   "valid_json": 100.0,
+   "pairs_per_sec": 1.52
+  },
+  "test_v2": {
+   "macro_f1": 94.0,
+   "hard_f1": 88.6,
+   "false_accept": 1.7,
+   "valid_json": 100.0,
+   "pairs_per_sec": 2.54
+  },
+  "cross_script": {
+   "macro_f1": 89.5,
+   "hard_f1": 89.5,
+   "false_accept": 1.8,
+   "valid_json": 100.0,
+   "pairs_per_sec": 2.5
+  },
+  "bench": {
+   "p50_ms": 2479,
+   "p95_ms": 2666,
+   "pairs_per_sec_batch8": 1.81,
+   "peak_vram_gib": 4.57,
+   "gpu": "Tesla T4"
+  }
+ }
+}

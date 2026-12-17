@@ -74,6 +74,21 @@ We also ran Adaption's Adaptive Data **Invent** with the same request (400 rows 
 
 The lexicon's "variants" field was dropped for every row, because it sometimes named a different person (for example Deepa → Deepika). The surviving names were split 60/40 between training and the cross-script test slice.
 
+## Measured audit
+
+Computed by `analysis_v3.py` (also included). Names are normalised for case, dots and spacing before the overlap check.
+
+| Split | Rows | SAME / NEEDS_PROOF / DIFFERENT | Cross-script pairs | Pairs also in train | Full names also in train |
+|---|---|---|---|---|---|
+| train_v3 | 8,100 | 3045 / 2353 / 2702 | 2676 | n/a | n/a |
+| test_v1 | 440 | 200 / 120 / 120 | 88 | 0 | 0 |
+| test_v2 | 440 | 200 / 120 / 120 | 89 | 0 | 0 |
+| cross-script | 330 | 111 / 111 / 108 | 330 | 0 | 0 |
+
+Each test set is balanced across its reasons (about 40 rows per reason in test_v1 and test_v2, and 36 or 37 in cross-script). `showcase_12.jsonl` holds the 12 pairs shown in the model card with recorded outputs, and `analysis.json` lists every remaining v3 error.
+
+Links: [model](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b) · [Kaggle dataset](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs) · [executed T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) · [GitHub](https://github.com/AryanMashalkar/kyc-name-match-judge)
+
 ## Limitations
 
 - The data is synthetic. Real documents add OCR noise, scripts other than Devanagari, South Indian initial-first naming and spellings outside these lists.
