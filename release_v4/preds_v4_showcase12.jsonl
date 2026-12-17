@@ -1,0 +1,12 @@
+{"id": "xs-0002", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}
+{"id": "xs-0005", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "xs-0000", "output": "{\"decision\": \"SAME\", \"reason\": \"HONORIFIC\"}\n"}
+{"id": "xs-0026", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"INITIAL_CONFLICT\"}\n"}
+{"id": "test2-0027", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"INITIALS\"}\n"}
+{"id": "test2-0032", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"INITIAL_CONFLICT\"}\n"}
+{"id": "test-0107", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"GIVEN_NAME_MISMATCH\"}\n"}
+{"id": "test2-0124", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "test2-0090", "output": "{\"decision\": \"SAME\", \"reason\": \"REORDERED\"}\n"}
+{"id": "test-0328", "output": "{\"decision\": \"DIFFERENT\", \"reason\": \"MIDDLE_NAME_MISMATCH\"}\n"}
+{"id": "test2-0084", "output": "{\"decision\": \"NEEDS_PROOF\", \"reason\": \"SURNAME_MISMATCH\"}\n"}
+{"id": "xs-0006", "output": "{\"decision\": \"SAME\", \"reason\": \"SCRIPT_VARIANT\"}\n"}

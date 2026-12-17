@@ -31,6 +31,25 @@ Valid JSON is 100% for every row. Peak GPU memory is 9.91 GiB in fp16 and **4.57
 Leakage: normalized full-name overlap of train_v4 with every test set is 0, 0, 0, 0.
 
 
+## Side by side: the same 12 hard pairs, v3 vs v4
+
+These are the 12 pairs from the v3 showcase, rerun with v4 (`release_v4/preds_v4_showcase12.jsonl`; the v4 column was run on CPU in bf16). v4 gets 10 of 12 right, the same count as v3, but with different misses. It **fixes the Shah / Sharma surname false accept** that v3 got wrong (Tushar Baburao Shah vs Tushar Baburao Sharma, now NEEDS_PROOF). Its new miss is the safe kind: it sends a genuine spelling variant (Sumit Kumar Tewari / Tiwari) to review instead of accepting it. The cross-script lookalike Varun / तरुण is still a false accept, so both versions miss it.
+
+| Name A | Name B | Truth | Fuzzy | Base 4B | v3 | **Tuned v4** |
+|---|---|---|---|---|---|---|
+| बसवराज साराभाई | Basavaraj Sarabhai | SAME / SCRIPT_VARIANT | ❌ DIFFERENT | ✅ SAME | ✅ SAME | ✅ SAME / SCRIPT_VARIANT |
+| सविता व्यास | Savita Sarabhai | NEEDS_PROOF / SURNAME_MISMATCH | ❌ DIFFERENT | ❌ DIFFERENT | ✅ NEEDS_PROOF | ✅ NEEDS_PROOF / SURNAME_MISMATCH |
+| श्री. बोमन व्यास | Boman Vyas | SAME / HONORIFIC | ❌ DIFFERENT | ✅ SAME | ✅ SAME | ✅ SAME / HONORIFIC |
+| मंजुनाथ रतन सैनी | T Ratan Saini | DIFFERENT / INITIAL_CONFLICT | ✅ DIFFERENT | ❌ NEEDS_PROOF | ✅ DIFFERENT | ✅ DIFFERENT / INITIAL_CONFLICT |
+| Amit Lal Joshi | amit l. joshi | NEEDS_PROOF / INITIALS | ❌ SAME | ❌ SAME | ✅ NEEDS_PROOF | ✅ NEEDS_PROOF / INITIALS |
+| Lakshmi G. Sharma | Lakshmi Baburao Sharma | DIFFERENT / INITIAL_CONFLICT | ❌ NEEDS_PROOF | ❌ NEEDS_PROOF | ✅ DIFFERENT | ✅ DIFFERENT / INITIAL_CONFLICT |
+| Seema Lal Reddy | REEMA LAL REDDY | DIFFERENT / GIVEN_NAME_MISMATCH | ❌ SAME | ❌ SAME | ✅ DIFFERENT | ✅ DIFFERENT / GIVEN_NAME_MISMATCH |
+| Sumit Kumar Tewari | Sumit Kumar Tiwari | SAME / SPELLING_VARIANT | ✅ SAME | ❌ DIFFERENT | ✅ SAME | ❌ NEEDS_PROOF / SURNAME_MISMATCH |
+| तिवारी संगीता कुमार | Sangeeta Kumar Tiwari | SAME / REORDERED | ❌ DIFFERENT | ❌ DIFFERENT | ✅ SAME | ✅ SAME / REORDERED |
+| Amit Kumar Kamble | Amit Baburao Kamble | DIFFERENT / MIDDLE_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME | ✅ DIFFERENT | ✅ DIFFERENT / MIDDLE_NAME_MISMATCH |
+| Tushar Baburao Shah | Tushar Baburao Sharma | NEEDS_PROOF / SURNAME_MISMATCH | ❌ SAME | ❌ DIFFERENT | ❌ SAME | ✅ NEEDS_PROOF / SURNAME_MISMATCH |
+| VARUN KRISHAN SOLANKI | तरुण कृष्ण सोलंकी | DIFFERENT / GIVEN_NAME_MISMATCH | ✅ DIFFERENT | ❌ SAME | ❌ SAME | ❌ SAME / SCRIPT_VARIANT |
+
 ## Adaption Visualize on the v4 data
 
 Visualize works on a 5,000-row sample of the 10,886-row `train_v4`, so its counts are smaller than the full-file audit.
@@ -115,7 +134,7 @@ Throughput at batch size 8 on the T4: 2.48 pairs/s in fp16 and 1.81 pairs/s in 4
 > assert sum(n.endswith("lora_A.default") for n, _ in model.named_modules()) == 128, "adapter not applied"
 > ```
 
-## Side by side: 12 hard KYC pairs (10 wins, 2 honest failures)
+## Side by side (v3): 12 hard KYC pairs (10 wins, 2 honest failures)
 
 Every cell is a recorded output from our evaluation runs. `showcase_v3.py` picks the rows, and the [notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4) regenerates the v3 column live. The last two rows are real v3 failures, kept in on purpose.
 
