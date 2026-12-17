@@ -5,7 +5,7 @@ license: apache-2.0
 language: [en, hi, mr]
 pipeline_tag: text-generation
 tags: [lora, peft, kyc, name-matching, india, devanagari, transliteration, adaption, autoscientist]
-datasets: [HF_USER/indian-kyc-name-pairs]
+datasets: [AryanM121/indian-kyc-name-pairs]
 ---
 
 # KYC name-mismatch judge v3 (Qwen3.5-4B LoRA)
@@ -154,7 +154,7 @@ import torch
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 from peft import PeftModel
 
-BASE, ADAPTER = "Qwen/Qwen3.5-4B", "HF_USER/kyc-name-match-judge-qwen3.5-4b"
+BASE, ADAPTER = "Qwen/Qwen3.5-4B", "AryanM121/kyc-name-match-judge-qwen3.5-4b"
 tok = AutoTokenizer.from_pretrained(BASE)
 base = AutoModelForImageTextToText.from_pretrained(BASE, dtype=torch.bfloat16)   # not AutoModelForCausalLM
 model = PeftModel.from_pretrained(base, ADAPTER).eval()
@@ -175,7 +175,7 @@ def judge(a, b):
 print(judge("Lakshmi K Reddy", "Lakshmi Kumar Reddy"))   # {"decision": "NEEDS_PROOF", "reason": "INITIALS"}
 ```
 
-There is a live demo in the Space `HF_USER/kyc-name-match-judge`.
+There is a live demo in the Space `AryanM121/kyc-name-match-judge`.
 
 ## Credits
 

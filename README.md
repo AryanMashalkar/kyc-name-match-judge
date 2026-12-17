@@ -4,9 +4,9 @@ This is a small, self-hostable model that decides whether two Indian names, take
 
 The model is a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**, built for the Adaptive Intelligence Challenge.
 
-- Model: `HF_USER/kyc-name-match-judge-qwen3.5-4b` on Hugging Face and Kaggle
-- Dataset: `HF_USER/indian-kyc-name-pairs` on Hugging Face and Kaggle
-- Demo: Hugging Face Space `HF_USER/kyc-name-match-judge`
+- Model: [Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b) · [Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge)
+- Dataset: [Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs) · [Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs)
+- Demo: [Hugging Face Space](https://huggingface.co/spaces/AryanM121/kyc-name-match-judge)
 - Full results, training details and the data-cleaning audit are in the model card: [`release_v3/README.md`](release_v3/README.md)
 
 ## Repository

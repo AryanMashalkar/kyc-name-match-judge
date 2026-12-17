@@ -10,7 +10,7 @@ size_categories: [1K<n<10K]
 
 Pairs of Indian person names as they might appear on two KYC documents, such as a PAN card in English and an Aadhaar card in Devanagari. Each pair is labelled with a decision (SAME, NEEDS_PROOF or DIFFERENT) and a reason.
 
-This is the training and test data for [HF_USER/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/HF_USER/kyc-name-match-judge-qwen3.5-4b), a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**.
+This is the training and test data for [AryanM121/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b), a Qwen3.5-4B LoRA trained with **AutoScientist by Adaption**.
 
 ## Files
 
