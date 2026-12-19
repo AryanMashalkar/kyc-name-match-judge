@@ -12,3 +12,8 @@ tags: [kyc, name-matching, india, transliteration, synthetic]
   any v5 data existed. sha256 `b23264e3ddbde7e9d81f75113aba0f42df4fd5eb4861a9c26aec287b509423e4`.
 - Token overlap between the new training rows and all five test sets: 0 (`build_audit_v5.json`).
 - All names are synthetic; the document formats are real ones. Also included: test_v1, test_v2, cross-script and OOD India sets.
+- `test_realspell.jsonl`: 230 pairs of **real spellings** in Hindi, Tamil, Telugu, Bengali and Gujarati, from the test split of
+  [AI4Bharat Aksharantar](https://huggingface.co/datasets/ai4bharat/Aksharantar) (source AK-NEI, manually transliterated Indian
+  named entities, CC-BY 4.0). SAME = a native-script name and its human romanization; DIFFERENT = a native-script name and the
+  romanization of a different real name one letter away. Built by `make_test_realspell.py` after v5 was trained; v5 never saw it.
+  Attribution: Madhani et al., "Aksharantar: Open Indic-language Transliteration datasets and models", AI4Bharat.

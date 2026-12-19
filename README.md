@@ -2,6 +2,8 @@
 
 Trained with **AutoScientist by Adaption**. **v5 is the current release.** On five held-out test sets it beats v4 everywhere, and it **matches or beats Qwen3.5-397B** (run on Adaption with reasoning on), while running on one GPU and answering in about 15 tokens.
 
+**v5 links:** [model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v5) · [model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v5) · [dataset (HF)](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v5) · [dataset (Kaggle)](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v5) · [GGUF](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-GGUF) · [9B v4](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-9b-v4) · [Kaggle T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v5-verify)
+
 **[Open the evidence page](https://aryanmashalkar.github.io/kyc-name-match-judge/)**: every test pair, every model's answer, filters for errors and disagreements, and 95% intervals.
 
 ![v5 benchmark: macro-F1 and false-accept rate on five test sets](assets/benchmark_v5.png)
@@ -31,9 +33,19 @@ v4 lost points on one thing: one-letter given-name lookalikes (Tejas/Tejal, Anki
 
 AutoScientist run `bb1caa44-20f0-47ea-a22f-4626de99d6af` on 15,576 rows: 3 iterations, best win rate 0.640, LoRA r64 / alpha 128 / dropout 0.05, 2 epochs, peak learning rate 2e-4 (all chosen by AutoScientist).
 
+### Real spellings, not synthetic ones (a known weakness)
+To check v5 on spellings real people use, [`make_test_realspell.py`](make_test_realspell.py) takes real names and their real romanizations from AI4Bharat Aksharantar (test split, CC licensed) in Hindi, Tamil, Telugu, Bengali and Gujarati: 230 pairs, 46 per script. SAME = a name in its script vs its real romanization; DIFFERENT = the same native name vs the romanization of a different real name one letter away (pure spelling variants such as Sekhar/Shekhar are excluded). Built after v5 was trained; token overlap with v5 training data is 0.
+
+| | Accuracy | Different names accepted | Real matches not accepted |
+|---|---|---|---|
+| Fuzzy matching | 34.8% | 0 of 80 | 150 of 150 |
+| **v5 4B** | **81.7%** | **37 of 80 (46%)** | 2 of 150 (1.3%) |
+
+v5 is reliable on real matches across scripts, but it still accepts many **cross-script names that differ only by a gender suffix or final vowel** (Kumar vs कुमारी, Maheshwar vs Maheshwari, Rana vs Rane, Alam vs Azam). For those a human must check, or use the high-security mode below, which routes every cross-script pair to review. Per-pair answers: [`release_v5/preds_v5_realspell.jsonl`](release_v5/preds_v5_realspell.jsonl).
+
 ### Model family and formats
 - **v5 4B LoRA** (release). **v4 4B LoRA** (previous release, published). **v4 9B LoRA**: run `8e858177-b563-44e9-80e1-08d13e5ac9be`, 1 iteration, win rate 0.524.
-- **GGUF for llama.cpp / Ollama:** v5 merged and exported as Q4_K_M (2.7 GB) and Q8_0 (4.5 GB). v4 Q4_K_M lost 4 to 5 F1 points on the hard sets (document formats 87.9, OOD 73.9, cross-script 96.9), so Q8_0 is the recommended file.
+- **GGUF for llama.cpp / Ollama:** v5 merged and exported as Q4_K_M (2.7 GB) and Q8_0 (4.5 GB). v4 Q4_K_M lost 4 to 5 F1 points on the hard sets (document formats 87.9, OOD 73.9, cross-script 96.9), so Q8_0 is the recommended file. v5 Q8_0 measured through llama.cpp: document formats 98.3 / 1.7 (same as fp32), OOD 87.4 / 16.0. v5 Q4_K_M was not scored.
 
 Load the LoRA with `AutoModelForImageTextToText` (AutoModelForCausalLM silently drops all 128 LoRA layers on Qwen3.5; see below).
 
@@ -349,7 +361,7 @@ Every prediction is in `preds/` for inspection.
 ## Limitations
 
 - The data is synthetic. v4 adds OCR noise, relation prefixes, South Indian initials and Tamil, Telugu, Bengali and Gujarati script, but real documents will still contain spellings and scripts (for example Gurmukhi, Odia, Malayalam, Kannada) outside our lists.
-- One-letter given-name lookalikes remain the main OOD failure (27% false-accepts on OOD India). Keep a human check on SAME for near-identical names, or use high-security mode.
+- One-letter lookalikes remain the main failure. v5 cut OOD India false-accepts from 27% (v4) to 15%, but on real cross-script spellings it still accepts 46% of names one letter apart (gender suffix or final vowel, for example Kumar vs कुमारी). Keep a human check on SAME for near-identical names, or use high-security mode.
 - The labels follow one written policy (in `make_data.py`), and an institution's own rules may draw lines differently, for example on surname changes after marriage.
 - The Devanagari forms in the cross-script lexicon were machine-generated and filtered automatically, not checked by a native speaker.
 

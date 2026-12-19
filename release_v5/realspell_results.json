@@ -1,0 +1,17 @@
+{
+ "n": 230,
+ "v5": {
+  "accuracy": 81.73913043478261,
+  "false_accepts": 37,
+  "different_pairs": 80,
+  "same_not_accepted": 2,
+  "same_pairs": 150
+ },
+ "fuzzy": {
+  "accuracy": 34.78260869565217,
+  "false_accepts": 0,
+  "different_pairs": 80,
+  "same_not_accepted": 150,
+  "same_pairs": 150
+ }
+}

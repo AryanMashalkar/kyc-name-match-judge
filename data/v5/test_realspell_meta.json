@@ -1,0 +1,17 @@
+{
+ "rows": 230,
+ "by_lang": {
+  "ben": 46,
+  "guj": 46,
+  "tam": 46,
+  "tel": 46,
+  "hin": 46
+ },
+ "by_decision": {
+  "DIFFERENT": 80,
+  "SAME": 150
+ },
+ "token_overlap_with_train_v5": 0,
+ "sha256": "a905191a6167882f5fcea3462317f4512171b7f72eb0d427d3fe92a00523ddc6",
+ "source": "ai4bharat/Aksharantar test split, source AK-NEI (CC-BY 4.0); first-name filter swami93/indian-names-1.5M"
+}
