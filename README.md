@@ -1,16 +1,44 @@
-# KYC name-mismatch judge v4 (Qwen3.5-4B LoRA)
+# KYC name-mismatch judge v5 (Qwen3.5-4B LoRA)
 
-Trained with **AutoScientist by Adaption**. **v4 is the current release.** The v3 write-up below is kept for the full history.
+Trained with **AutoScientist by Adaption**. **v5 is the current release.** On five held-out test sets it beats v4 everywhere, and it **matches or beats Qwen3.5-397B** (run on Adaption with reasoning on), while running on one GPU and answering in about 15 tokens.
 
-![Macro--F1 test_v2](https://img.shields.io/badge/Macro--F1%20test__v2-99.5%25-338ced) ![Cross--script F1](https://img.shields.io/badge/Cross--script%20F1-97.6%25-338ced) ![False accept](https://img.shields.io/badge/False%20accept%20test__v1%2Fv2-0.0%25-00a888) ![Scripts](https://img.shields.io/badge/Scripts-6-9887ef) ![4--bit](https://img.shields.io/badge/4--bit-4.57%20GiB-9887ef) ![Valid JSON](https://img.shields.io/badge/Valid%20JSON-100%25-00a888) [![HF](https://img.shields.io/badge/Hugging%20Face-v4%20model-ffcc4d)](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v4) [![Kaggle](https://img.shields.io/badge/Kaggle-v4%20model-20beff)](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v4) [![Notebook](https://img.shields.io/badge/Kaggle-v4%20T4%20notebook-20beff)](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify)
+**[Open the evidence page](https://aryanmashalkar.github.io/kyc-name-match-judge/)**: every test pair, every model's answer, filters for errors and disagreements, and 95% intervals.
 
-**v4 links:** [Model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v4) · [Dataset on Hugging Face](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4) · [Model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v4) · [Dataset on Kaggle](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v4) · [Executed v4 T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify)
+![v5 benchmark: macro-F1 and false-accept rate on five test sets](assets/benchmark_v5.png)
 
-![v4 benchmark: macro-F1 and false-accept rate](assets/benchmark_v4.png)
+## v5 results (macro-F1 / false-accept %, with 95% intervals in [`release_v5/stats_ci_v5.json`](release_v5/stats_ci_v5.json))
 
-A self-hostable LoRA judge for Indian KYC name checks. It compares two names (Latin, Devanagari, Tamil, Telugu, Bengali or Gujarati script) and answers `{"decision": SAME | NEEDS_PROOF | DIFFERENT, "reason": ...}`. It runs inside a bank's own network, in 4.6 GB of GPU memory at 4-bit, so customer names never leave the premises.
+| Test set | Fuzzy | Untrained 4B | Qwen3.5-397B, reasoning | v4 4B | **v5 4B** |
+|---|---|---|---|---|---|
+| test_v1 (440) | 54.3 / 11.2 | 75.7 / 5.8 | not run | 98.4 / 0.0 | **99.2 / 0.0** |
+| test_v2 (440, harder) | 54.2 / 13.3 | 72.7 / 7.1 | not run | 99.5 / 0.0 | **99.8 / 0.0** |
+| cross-script (330) | 16.4 / 0.0 | 43.9 / 32.4 | 96.1 / 0.5 | 97.9 / 0.9 | **98.2** / 1.4 |
+| OOD India (150) | 45.7 / 21.0 | not run | 85.9 / 14.0 | 78.6 / 27.0 | **88.7** / 15.0 |
+| **Document formats (180, frozen)** | 45.0 / 30.0 | not run | 97.8 / 2.5 | 92.2 / 11.7 | **98.3 / 1.7** |
 
-Trained with **AutoScientist by Adaption**: run `2833ceab-b9a5-4294-91e4-3fb8c5486052`, 3 iterations, best win rate 0.656 (v3: 0.627), LoRA r32 / alpha 64 / dropout 0.05, 3 epochs. The training data is [`indian-kyc-name-pairs-v4`](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v4): 10,886 rows. v3 stays published at [AryanM121/kyc-name-match-judge-qwen3.5-4b](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b).
+Paired tests (exact McNemar, bootstrap CI on the F1 difference):
+- **v5 vs v4:** OOD +10.1 F1 [4.6, 16.1], p = 0.004; document formats +6.1 [1.6, 10.8], p = 0.013; the other three sets are a tie at the top.
+- **v5 vs Qwen3.5-397B:** cross-script +2.1 [0.0, 4.1], p = 0.002; OOD +2.8 [-3.5, 8.9], p = 0.41; document formats +0.5 [-1.2, 2.4], p = 1.0. In short: a tie on the two hardest sets, better on cross-script.
+- **v5 vs untrained 4B / fuzzy:** p < 1e-20 on every set where both ran.
+
+How these were measured: v4 and v5 on CPU (fp32) from saved per-pair answers in [`release_v5/`](release_v5) and [`release_v4/`](release_v4). The 397B ([`frontier_baseline.py`](frontier_baseline.py)) used the same policy and few-shot prompt as the untrained-4B baseline, with its default reasoning: median 1,634 tokens per pair on document formats and 2,322 on OOD. Pairs that used up a 4,000-token cap without answering were asked again with 16,000; any still without an answer count as wrong (about 7% of cross-script). The 397B was not run on test_v1/test_v2 because the hosted model returns about 5 answers a minute.
+
+### The frozen document-format test
+[`make_test_docformat.py`](make_test_docformat.py) builds 180 pairs written the way Indian KYC documents print names: PAN in capitals, passport `SURNAME, GIVEN`, the Aadhaar regional-script line, bank forms with titles and initials, married-name changes, middle-name and initial conflicts, and one-letter lookalikes. It was **built and hashed before any v5 training data existed** (sha256 `b23264e3…`, [`data/v5/test_docformat_meta.json`](data/v5/test_docformat_meta.json)). Names are synthetic and never appear in any training data; the formats are real.
+
+### What v5 changed
+v4 lost points on one thing: one-letter given-name lookalikes (Tejas/Tejal, Ankit/Ankita) accepted as spelling variants, especially behind titles, relation tags, OCR noise or another script. It got 7 of 20 such pairs on the document-format test. [`make_data_v5.py`](make_data_v5.py) adds 4,690 rows: 2,158 lookalikes under that noise, 2,036 SAME rows with the same noise (so the model learns that noise is not the signal), and 496 noisy surname lookalikes. Token overlap with all five test sets: 0 ([`data/v5/build_audit_v5.json`](data/v5/build_audit_v5.json)). v5 gets 18 of 20 on those lookalike pairs (the 397B also gets 18).
+
+AutoScientist run `bb1caa44-20f0-47ea-a22f-4626de99d6af` on 15,576 rows: 3 iterations, best win rate 0.640, LoRA r64 / alpha 128 / dropout 0.05, 2 epochs, peak learning rate 2e-4 (all chosen by AutoScientist).
+
+### Model family and formats
+- **v5 4B LoRA** (release). **v4 4B LoRA** (previous release, published). **v4 9B LoRA**: run `8e858177-b563-44e9-80e1-08d13e5ac9be`, 1 iteration, win rate 0.524.
+- **GGUF for llama.cpp / Ollama:** v5 merged and exported as Q4_K_M (2.7 GB) and Q8_0 (4.5 GB). v4 Q4_K_M lost 4 to 5 F1 points on the hard sets (document formats 87.9, OOD 73.9, cross-script 96.9), so Q8_0 is the recommended file.
+
+Load the LoRA with `AutoModelForImageTextToText` (AutoModelForCausalLM silently drops all 128 LoRA layers on Qwen3.5; see below).
+
+<details>
+<summary><b>v4 release (previous version): results, the Visualize loop, high-security mode</b></summary>
 
 ## Results (macro-F1 / false-accept %, Kaggle T4, every number from one executed notebook)
 
@@ -79,6 +107,8 @@ Strict mode cuts OOD false-accepts from 27% to 10%. The cost is that about 1 in 
 
 
 ---
+
+</details>
 
 <details>
 <summary><b>v3 release (previous version): full write-up, click to expand</b></summary>

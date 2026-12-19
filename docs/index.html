@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KYC Name-Match Judge: evidence</title>
+<style>
+:root{--bg:#fbfbfa;--card:#fff;--ink:#1d1d1f;--ink2:#5b5b60;--line:#e4e4e7;--ok:#1f7a4d;--okbg:#e6f4ec;--warn:#8a5a00;--warnbg:#fbf0d9;--bad:#a8323a;--badbg:#fbe8e9;--acc:#2f5bd3}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--card:#1b1b1e;--ink:#ececf0;--ink2:#a1a1aa;--line:#2c2c31;--ok:#6fd3a0;--okbg:#173327;--warn:#f0c46a;--warnbg:#3a2e12;--bad:#ff8f96;--badbg:#3d1c1f;--acc:#8fb0ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}h2{font-size:19px;margin:40px 0 12px}
+.lede{color:var(--ink2);max-width:760px;margin:0 0 20px}
+.links a{color:var(--acc);margin-right:16px;text-decoration:none}.links a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 0;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2);font-weight:600}
+tr:last-child td{border-bottom:0}.ci{color:var(--ink2);font-size:12px}.best{font-weight:700}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.SAME{background:var(--okbg);color:var(--ok)}.NEEDS_PROOF{background:var(--warnbg);color:var(--warn)}.DIFFERENT{background:var(--badbg);color:var(--bad)}.INVALID{background:var(--line);color:var(--ink2)}
+.x{color:var(--bad);font-weight:700}.v{color:var(--ok)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+select,input{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.names td:nth-child(1),.names td:nth-child(2){white-space:normal;min-width:160px}
+.note{color:var(--ink2);font-size:13px;margin-top:8px}
+</style>
+</head>
+<body><main>
+<h1>KYC Name-Mismatch Judge</h1>
+<p class="lede">A Qwen3.5-4B LoRA (v5), trained with Adaption AutoScientist, that decides whether two Indian KYC names are the same person (SAME), need a document (NEEDS_PROOF) or are different people (DIFFERENT). Every number below is computed from per-pair predictions, and every pair is listed below so you can check any answer yourself.</p>
+<p class="links"><a href="https://github.com/AryanMashalkar/kyc-name-match-judge">GitHub</a><a href="https://huggingface.co/AryanM121">Hugging Face</a><a href="https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify">Kaggle T4 notebook</a></p>
+<h2>Results: macro-F1 with 95% bootstrap interval, false-accept rate</h2>
+<div class="card"><table id="summary"></table></div>
+<p class="note">False accept = a pair that is NOT the same person but was answered SAME (the costly KYC error). Intervals: 1,000 bootstrap resamples for F1, Wilson for false accepts. Blank = not run on that set. Our models were scored on CPU from saved per-pair answers; the Kaggle T4 run in fp16 can differ by a few tenths. The 397B ran on Adaption with its default reasoning (median about 1,600 to 2,300 thinking tokens per pair; up to 16,000 allowed); a pair with no final answer counts as wrong. The document-format test was frozen (sha256 recorded) before any v5 training data was built.</p>
+<h2>Every pair</h2>
+<div class="controls">
+<select id="set"></select>
+<select id="filter"><option value="all">All pairs</option><option value="wrong">Our model wrong</option><option value="fa">Our model false-accepts</option><option value="disagree">Our model and 397B disagree</option><option value="fixed">v4 wrong, v5 right</option></select>
+<input id="q" placeholder="Search a name" size="22">
+</div>
+<div class="card"><table id="pairs" class="names"></table></div>
+<p class="note" id="count"></p>
+</main>
+<script>
+const $=s=>document.querySelector(s);let D;
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;init()});
+function main(){return D.summary.v5?'v5':'v4'}
+function init(){
+ const sets=Object.keys(D.sets),mods=Object.keys(D.models).filter(m=>D.summary[m]);
+ let h='<tr><th>Model</th>'+sets.map(s=>`<th>${D.sets[s].label}</th>`).join('')+'</tr>';
+ const best={};sets.forEach(s=>{best[s]=Math.max(...mods.map(m=>D.summary[m][s]?.f1??-1))});
+ for(const m of mods){h+=`<tr><td>${D.models[m]}</td>`+sets.map(s=>{const x=D.summary[m][s];if(!x)return'<td></td>';
+  return `<td><span class="${x.f1===best[s]?'best':''}">${x.f1.toFixed(1)}</span> <span class="ci">[${x.f1_ci[0]}–${x.f1_ci[1]}]</span><br><span class="ci">FA ${x.fa.toFixed(1)}%</span></td>`}).join('')+'</tr>'}
+ $('#summary').innerHTML=h;
+ $('#set').innerHTML=sets.map(s=>`<option value="${s}">${D.sets[s].label} (${D.sets[s].rows.length})</option>`).join('');
+ ['#set','#filter','#q'].forEach(id=>$(id).addEventListener('input',render));$('#set').value=sets[sets.length-1];render()}
+const chip=v=>`<span class="chip ${v}">${v==='NEEDS_PROOF'?'NEEDS PROOF':v}</span>`;
+function render(){
+ const s=D.sets[$('#set').value],f=$('#filter').value,q=$('#q').value.toLowerCase(),M=main();
+ const cols=Object.keys(D.models).filter(m=>s.rows[0]&&s.rows[0][m]!==undefined);
+ let rows=s.rows.filter(r=>{if(q&&!(r.a+' '+r.b).toLowerCase().includes(q))return false;
+  if(f==='wrong')return r[M]!==r.gold; if(f==='fa')return r[M]==='SAME'&&r.gold!=='SAME';
+  if(f==='disagree')return r.q397!==undefined&&r[M]!==r.q397; if(f==='fixed')return r.v4!==r.gold&&r.v5===r.gold; return true});
+ let h='<tr><th>Name A</th><th>Name B</th><th>Correct</th><th>Type</th>'+cols.map(m=>`<th>${D.models[m]}</th>`).join('')+'</tr>';
+ for(const r of rows.slice(0,600))h+=`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${chip(r.gold)} <span class="ci">${r.why}</span></td><td class="ci">${r.tag}</td>`+
+  cols.map(m=>`<td>${chip(r[m])} ${r[m]===r.gold?'<span class="v" aria-label="right">✓</span>':'<span class="x" aria-label="wrong">✗</span>'}</td>`).join('')+'</tr>';
+ $('#pairs').innerHTML=h;$('#count').textContent=`${rows.length} pairs shown`+(rows.length>600?' (first 600)':'')}
+function esc(t){return t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+</script>
+</body></html>

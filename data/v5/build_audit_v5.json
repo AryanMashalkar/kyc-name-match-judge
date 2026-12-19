@@ -1,0 +1,59 @@
+{
+ "train_rows": 15576,
+ "new_rows": 4690,
+ "new_by_decision": {
+  "DIFFERENT": 2158,
+  "SAME": 2036,
+  "NEEDS_PROOF": 496
+ },
+ "new_by_reason": {
+  "GIVEN_NAME_MISMATCH": 2158,
+  "SPELLING_VARIANT": 1453,
+  "SCRIPT_VARIANT": 319,
+  "HONORIFIC": 264,
+  "SURNAME_MISMATCH": 496
+ },
+ "lookalike_pairs": [
+  "Ramesh/Rajesh",
+  "Rajesh/Rakesh",
+  "Hitesh/Ritesh",
+  "Mitesh/Nitesh",
+  "Paresh/Naresh",
+  "Manish/Manisha",
+  "Sonal/Sonali",
+  "Rupal/Rupali",
+  "Akhil/Akhila",
+  "Rahul/Rahil",
+  "Sahil/Sahir",
+  "Aman/Amar",
+  "Rajat/Rajan",
+  "Sachin/Sachit",
+  "Meena/Teena",
+  "Leela/Neela",
+  "Rohini/Mohini",
+  "Rekha/Lekha",
+  "Jaya/Maya",
+  "Kamal/Kamala",
+  "Vimal/Vimala",
+  "Nirmal/Nirmala",
+  "Shyam/Shyama",
+  "Vinit/Vinita",
+  "Ashwin/Ashwini",
+  "Harish/Girish",
+  "Kishore/Kishori",
+  "Anup/Anupa",
+  "Dev/Devi",
+  "Mayur/Mayuri",
+  "Hemal/Hemali",
+  "Jatin/Nitin",
+  "Nilesh/Mitesh"
+ ],
+ "leaks_new_rows_vs_tests": {
+  "test_v1": 0,
+  "test_v2": 0,
+  "cross_script": 0,
+  "ood_india": 0,
+  "docformat": 0
+ },
+ "docformat_sha256": "b23264e3ddbde7e9d81f75113aba0f42df4fd5eb4861a9c26aec287b509423e4"
+}

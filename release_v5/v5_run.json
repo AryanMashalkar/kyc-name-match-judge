@@ -1,0 +1,12 @@
+{
+ "run_id": "bb1caa44-20f0-47ea-a22f-4626de99d6af",
+ "dataset_id": "ba7a3883-9b39-408d-9088-efb4ede0f1a0",
+ "model": "Qwen/Qwen3.5-4B",
+ "max_iterations": 3,
+ "launched_utc": "2026-12-19T04:13:38Z",
+ "status_at_launch": "running",
+ "estimated_credits": "None",
+ "best_win_rate": 0.6397,
+ "iterations_completed": 3.0,
+ "status": "succeeded"
+}

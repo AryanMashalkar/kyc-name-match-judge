@@ -1,0 +1,29 @@
+{
+ "rows": 180,
+ "by_decision": {
+  "DIFFERENT": 60,
+  "NEEDS_PROOF": 60,
+  "SAME": 60
+ },
+ "by_bucket": {
+  "middle_conflict": 20,
+  "surname_lookalike": 15,
+  "bank_title": 12,
+  "aadhaar_regional_line": 12,
+  "married_name": 15,
+  "bank_initial": 15,
+  "initial_conflict": 20,
+  "given_lookalike": 20,
+  "pan_vs_aadhaar": 12,
+  "missing_middle": 15,
+  "spelling_variant": 12,
+  "passport_order": 12
+ },
+ "token_overlap_with_all_train_and_tests": 2,
+ "sha256": "b23264e3ddbde7e9d81f75113aba0f42df4fd5eb4861a9c26aec287b509423e4",
+ "note": "Frozen before v5 data was built. Only two tokens appear in earlier data: Jayanti and Lalita, each one side of a new given-name lookalike pair. No pair appears in earlier data.",
+ "shared_tokens": [
+  "jayanti",
+  "lalita"
+ ]
+}
