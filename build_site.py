@@ -6,8 +6,10 @@ from stats_ci import wilson, boot
 R = pathlib.Path(__file__).parent; OUT = R / "site"; OUT.mkdir(exist_ok=True)
 SETS = {"test_v1": ("Test v1", D / "test.jsonl"), "test_v2": ("Test v2 (harder)", D / "test_v2.jsonl"),
         "cross_script": ("Cross-script", D / "v3/test_xscript.jsonl"), "ood_india": ("OOD India", D / "v4/test_ood_india.jsonl"),
-        "docformat": ("Document formats (frozen)", D / "v5/test_docformat.jsonl")}
+        "docformat": ("Document formats (frozen)", D / "v5/test_docformat.jsonl"),
+        "realspell": ("Aksharantar-230 (diagnostic)", D / "v5/test_realspell.jsonl"), "akblind": ("Aksharantar-blind-200 (frozen)", D / "v6/test_akblind.jsonl")}
 MODELS = {  # key: (label, {set: file})
+ "v6": ("v6 4B LoRA (Q8_0)", {s: f"release_v6/preds_v6_{s}.jsonl" for s in SETS}),
  "v5": ("v5 4B LoRA", {s: f"release_v5/preds_v5_{s}.jsonl" for s in SETS}),
  "v4": ("v4 4B LoRA", {"test_v1": "release_v4/preds_v4_t1.jsonl", "test_v2": "release_v4/preds_v4_t2.jsonl",
         "cross_script": "release_v4/preds_v4_xs_cpu.jsonl", "ood_india": "release_v4/preds_v4_ood.jsonl", "docformat": "release_v5/preds_v4_docformat_cpu.jsonl"}),

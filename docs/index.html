@@ -28,15 +28,15 @@ select,input{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid va
 </head>
 <body><main>
 <h1>KYC Name-Mismatch Judge</h1>
-<p class="lede">A Qwen3.5-4B LoRA (v5), trained with Adaption AutoScientist, that decides whether two Indian KYC names are the same person (SAME), need a document (NEEDS_PROOF) or are different people (DIFFERENT). Every number below is computed from per-pair predictions, and every pair is listed below so you can check any answer yourself.</p>
-<p class="links"><a href="https://github.com/AryanMashalkar/kyc-name-match-judge">GitHub</a><a href="https://huggingface.co/AryanM121">Hugging Face</a><a href="https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify">Kaggle T4 notebook</a></p>
+<p class="lede">A Qwen3.5-4B LoRA (v6), trained with Adaption AutoScientist, that decides whether two Indian KYC names are the same person (SAME), need a document (NEEDS_PROOF) or are different people (DIFFERENT). Every number below is computed from per-pair predictions, and every pair is listed below so you can check any answer yourself.</p>
+<p class="links"><a href="https://github.com/AryanMashalkar/kyc-name-match-judge">GitHub</a><a href="https://huggingface.co/AryanM121">Hugging Face</a><a href="https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v6-verify">Kaggle T4 notebook</a></p>
 <h2>Results: macro-F1 with 95% bootstrap interval, false-accept rate</h2>
 <div class="card"><table id="summary"></table></div>
 <p class="note">False accept = a pair that is NOT the same person but was answered SAME (the costly KYC error). Intervals: 1,000 bootstrap resamples for F1, Wilson for false accepts. Blank = not run on that set. Our models were scored on CPU from saved per-pair answers; the Kaggle T4 run in fp16 can differ by a few tenths. The 397B ran on Adaption with its default reasoning (median about 1,600 to 2,300 thinking tokens per pair; up to 16,000 allowed); a pair with no final answer counts as wrong. The document-format test was frozen (sha256 recorded) before any v5 training data was built.</p>
 <h2>Every pair</h2>
 <div class="controls">
 <select id="set"></select>
-<select id="filter"><option value="all">All pairs</option><option value="wrong">Our model wrong</option><option value="fa">Our model false-accepts</option><option value="disagree">Our model and 397B disagree</option><option value="fixed">v4 wrong, v5 right</option></select>
+<select id="filter"><option value="all">All pairs</option><option value="wrong">Our model wrong</option><option value="fa">Our model false-accepts</option><option value="disagree">Our model and 397B disagree</option><option value="fixed">v5 wrong, v6 right</option></select>
 <input id="q" placeholder="Search a name" size="22">
 </div>
 <div class="card"><table id="pairs" class="names"></table></div>
@@ -45,7 +45,7 @@ select,input{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid va
 <script>
 const $=s=>document.querySelector(s);let D;
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;init()});
-function main(){return D.summary.v5?'v5':'v4'}
+function main(){return D.summary.v6?'v6':D.summary.v5?'v5':'v4'}
 function init(){
  const sets=Object.keys(D.sets),mods=Object.keys(D.models).filter(m=>D.summary[m]);
  let h='<tr><th>Model</th>'+sets.map(s=>`<th>${D.sets[s].label}</th>`).join('')+'</tr>';
@@ -61,7 +61,7 @@ function render(){
  const cols=Object.keys(D.models).filter(m=>s.rows[0]&&s.rows[0][m]!==undefined);
  let rows=s.rows.filter(r=>{if(q&&!(r.a+' '+r.b).toLowerCase().includes(q))return false;
   if(f==='wrong')return r[M]!==r.gold; if(f==='fa')return r[M]==='SAME'&&r.gold!=='SAME';
-  if(f==='disagree')return r.q397!==undefined&&r[M]!==r.q397; if(f==='fixed')return r.v4!==r.gold&&r.v5===r.gold; return true});
+  if(f==='disagree')return r.q397!==undefined&&r[M]!==r.q397; if(f==='fixed')return r.v5!==r.gold&&r.v6===r.gold; return true});
  let h='<tr><th>Name A</th><th>Name B</th><th>Correct</th><th>Type</th>'+cols.map(m=>`<th>${D.models[m]}</th>`).join('')+'</tr>';
  for(const r of rows.slice(0,600))h+=`<tr><td>${esc(r.a)}</td><td>${esc(r.b)}</td><td>${chip(r.gold)} <span class="ci">${r.why}</span></td><td class="ci">${r.tag}</td>`+
   cols.map(m=>`<td>${chip(r[m])} ${r[m]===r.gold?'<span class="v" aria-label="right">✓</span>':'<span class="x" aria-label="wrong">✗</span>'}</td>`).join('')+'</tr>';
