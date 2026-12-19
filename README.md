@@ -453,7 +453,7 @@ Every prediction is in `preds/` for inspection.
 
 Load the base model with **`AutoModelForImageTextToText`**. Qwen3.5-4B's checkpoint is `Qwen3_5ForConditionalGeneration`, and the adapter's weights sit under `model.language_model.*`. If you load with `AutoModelForCausalLM`, PEFT only warns about "missing adapter keys" and runs the untrained base model. We checked this: all 128 LoRA layers are dropped.
 
-Verified on 17 Dec 2026 by running this exact code on CPU against the published v4 adapter (128 LoRA layers attached); the comments are its real outputs.
+The comments are real v6 outputs, checked on 19 Dec 2026 with the same prompt on the merged v6 GGUF Q8_0 (llama.cpp, greedy, thinking off); the 128-layer check is the one the v6 T4 notebook passes, and v6 fp16 on the T4 matched Q8_0 on every test set.
 
 ```python
 import torch
