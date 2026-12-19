@@ -1,0 +1,30 @@
+{
+ "disagree": 6,
+ "n": 180,
+ "forward": {
+  "n": 180,
+  "accuracy": 98.3,
+  "macro_f1": 98.3,
+  "false_accept_rate": 1.7,
+  "reason_accuracy": 98.3,
+  "valid_json": 100.0
+ },
+ "sym_guard": {
+  "n": 180,
+  "accuracy": 96.7,
+  "macro_f1": 96.7,
+  "false_accept_rate": 0.0,
+  "reason_accuracy": 98.3,
+  "valid_json": 100.0
+ },
+ "reflexive_same": 59,
+ "reflexive_bad": [
+  [
+   "குமாரி",
+   [
+    "NEEDS_PROOF",
+    "MISSING_PART"
+   ]
+  ]
+ ]
+}

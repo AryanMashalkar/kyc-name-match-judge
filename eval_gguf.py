@@ -4,7 +4,9 @@ import json, sys, urllib.request, concurrent.futures as cf, pathlib
 from evaluate import load, D, parse, metrics
 R = pathlib.Path(__file__).parent
 SETS = {"test_v1": D / "test.jsonl", "test_v2": D / "test_v2.jsonl", "cross_script": D / "v3/test_xscript.jsonl",
-        "ood_india": D / "v4/test_ood_india.jsonl", "docformat": D / "v5/test_docformat.jsonl"}
+        "ood_india": D / "v4/test_ood_india.jsonl", "docformat": D / "v5/test_docformat.jsonl",
+        "realspell": D / "v5/test_realspell.jsonl", "akblind": D / "v6/test_akblind.jsonl",
+        "sym_reversed": D / "v6/test_sym_reversed.jsonl", "reflexive": D / "v6/test_reflexive.jsonl"}
 URL = "http://localhost:8088/v1/chat/completions"
 def ask(r):
     req = {"messages": [{"role": "user", "content": r["prompt"]}], "temperature": 0, "max_tokens": 64,

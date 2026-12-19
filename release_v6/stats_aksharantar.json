@@ -1,0 +1,284 @@
+{
+ "akblind200": {
+  "summary": [
+   {
+    "model": "v6",
+    "n": 200,
+    "macro_f1": 62.7,
+    "f1_ci": [
+     60.3,
+     64.7
+    ],
+    "accuracy": 94.0,
+    "acc_ci": [
+     89.8,
+     96.5
+    ],
+    "false_accept": 5.0,
+    "fa_k": 5,
+    "fa_n": 100,
+    "fa_ci": [
+     2.2,
+     11.2
+    ]
+   },
+   {
+    "model": "v5",
+    "n": 200,
+    "macro_f1": 50.3,
+    "f1_ci": [
+     46.2,
+     54.2
+    ],
+    "accuracy": 76.0,
+    "acc_ci": [
+     69.6,
+     81.4
+    ],
+    "false_accept": 42.0,
+    "fa_k": 42,
+    "fa_n": 100,
+    "fa_ci": [
+     32.8,
+     51.8
+    ]
+   },
+   {
+    "model": "397B",
+    "n": 200,
+    "macro_f1": 49.1,
+    "f1_ci": [
+     44.9,
+     53.0
+    ],
+    "accuracy": 73.5,
+    "acc_ci": [
+     67.0,
+     79.1
+    ],
+    "false_accept": 40.0,
+    "fa_k": 40,
+    "fa_n": 100,
+    "fa_ci": [
+     30.9,
+     49.8
+    ]
+   },
+   {
+    "model": "v6+guard",
+    "n": 200,
+    "macro_f1": 62.4,
+    "f1_ci": [
+     60.2,
+     64.5
+    ],
+    "accuracy": 92.5,
+    "acc_ci": [
+     88.0,
+     95.4
+    ],
+    "false_accept": 3.0,
+    "fa_k": 3,
+    "fa_n": 100,
+    "fa_ci": [
+     1.0,
+     8.5
+    ]
+   },
+   {
+    "model": "v5+guard",
+    "n": 200,
+    "macro_f1": 53.0,
+    "f1_ci": [
+     49.2,
+     56.4
+    ],
+    "accuracy": 74.5,
+    "acc_ci": [
+     68.0,
+     80.0
+    ],
+    "false_accept": 17.0,
+    "fa_k": 17,
+    "fa_n": 100,
+    "fa_ci": [
+     10.9,
+     25.5
+    ]
+   },
+   {
+    "model": "397B+guard",
+    "n": 200,
+    "macro_f1": 52.6,
+    "f1_ci": [
+     49.0,
+     55.9
+    ],
+    "accuracy": 72.0,
+    "acc_ci": [
+     65.4,
+     77.8
+    ],
+    "false_accept": 10.0,
+    "fa_k": 10,
+    "fa_n": 100,
+    "fa_ci": [
+     5.5,
+     17.4
+    ]
+   },
+   {
+    "model": "fuzzy",
+    "n": 200,
+    "macro_f1": 22.2,
+    "f1_ci": [
+     20.0,
+     24.1
+    ],
+    "accuracy": 50.0,
+    "acc_ci": [
+     43.1,
+     56.9
+    ],
+    "false_accept": 0.0,
+    "fa_k": 0,
+    "fa_n": 100,
+    "fa_ci": [
+     0.0,
+     3.7
+    ]
+   }
+  ],
+  "compare": [
+   {
+    "a": "v6",
+    "b": "v5",
+    "f1_diff": 12.4,
+    "f1_diff_ci": [
+     8.5,
+     16.6
+    ],
+    "a_right_b_wrong": 41,
+    "b_right_a_wrong": 5,
+    "mcnemar_p": 4.41e-08
+   },
+   {
+    "a": "v6",
+    "b": "397B",
+    "f1_diff": 13.6,
+    "f1_diff_ci": [
+     9.4,
+     18.0
+    ],
+    "a_right_b_wrong": 48,
+    "b_right_a_wrong": 7,
+    "mcnemar_p": 1.31e-08
+   },
+   {
+    "a": "v5",
+    "b": "397B",
+    "f1_diff": 1.2,
+    "f1_diff_ci": [
+     -3.1,
+     5.6
+    ],
+    "a_right_b_wrong": 19,
+    "b_right_a_wrong": 14,
+    "mcnemar_p": 0.487
+   },
+   {
+    "a": "v5+guard",
+    "b": "v5",
+    "f1_diff": 2.7,
+    "f1_diff_ci": [
+     1.4,
+     4.0
+    ],
+    "a_right_b_wrong": 0,
+    "b_right_a_wrong": 3,
+    "mcnemar_p": 0.25
+   }
+  ]
+ },
+ "realspell230": {
+  "summary": [
+   {
+    "model": "v5",
+    "n": 230,
+    "macro_f1": 51.3,
+    "f1_ci": [
+     47.1,
+     55.4
+    ],
+    "accuracy": 81.7,
+    "acc_ci": [
+     76.2,
+     86.2
+    ],
+    "false_accept": 46.2,
+    "fa_k": 37,
+    "fa_n": 80,
+    "fa_ci": [
+     35.7,
+     57.1
+    ]
+   },
+   {
+    "model": "v5+guard",
+    "n": 230,
+    "macro_f1": 53.1,
+    "f1_ci": [
+     49.1,
+     56.7
+    ],
+    "accuracy": 81.3,
+    "acc_ci": [
+     75.8,
+     85.8
+    ],
+    "false_accept": 21.2,
+    "fa_k": 17,
+    "fa_n": 80,
+    "fa_ci": [
+     13.7,
+     31.4
+    ]
+   },
+   {
+    "model": "fuzzy",
+    "n": 230,
+    "macro_f1": 17.2,
+    "f1_ci": [
+     14.9,
+     19.3
+    ],
+    "accuracy": 34.8,
+    "acc_ci": [
+     28.9,
+     41.1
+    ],
+    "false_accept": 0.0,
+    "fa_k": 0,
+    "fa_n": 80,
+    "fa_ci": [
+     0.0,
+     4.6
+    ]
+   }
+  ],
+  "compare": [
+   {
+    "a": "v5+guard",
+    "b": "v5",
+    "f1_diff": 1.8,
+    "f1_diff_ci": [
+     1.0,
+     2.6
+    ],
+    "a_right_b_wrong": 0,
+    "b_right_a_wrong": 1,
+    "mcnemar_p": 1.0
+   }
+  ]
+ }
+}

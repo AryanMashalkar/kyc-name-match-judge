@@ -1,12 +1,78 @@
-# KYC name-mismatch judge v5 (Qwen3.5-4B LoRA)
+# KYC name-mismatch judge v6 (Qwen3.5-4B LoRA)
 
-Trained with **AutoScientist by Adaption**. **v5 is the current release.** On five held-out test sets it beats v4 everywhere, and it **matches or beats Qwen3.5-397B** (run on Adaption with reasoning on), while running on one GPU and answering in about 15 tokens.
+Trained with **AutoScientist by Adaption**. **v6 is the current release.** It fixes v5's main weakness, cross-script names one letter apart (Kumar vs कुमारी, Rana vs Rane): on a frozen blind test of 200 real Aksharantar names it accepts 5 of 100 different names, where v5 accepted 42 and Qwen3.5-397B with reasoning accepted 40. It runs on one GPU, or on a CPU as GGUF, and answers in about 19 tokens.
+
+**v6 links:** [model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v6) · [model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v6) · [dataset (HF)](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v6) · [dataset (Kaggle)](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v6) · [GGUF Q8_0](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v6-GGUF) · [Kaggle T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v6-verify)
 
 **v5 links:** [model on Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v5) · [model on Kaggle](https://www.kaggle.com/models/aryanmashalkar/kyc-name-match-judge-v5) · [dataset (HF)](https://huggingface.co/datasets/AryanM121/indian-kyc-name-pairs-v5) · [dataset (Kaggle)](https://www.kaggle.com/datasets/aryanmashalkar/indian-kyc-name-pairs-v5) · [GGUF](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-GGUF) · [9B v4](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-9b-v4) · [Kaggle T4 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v5-verify)
 
 **[Open the evidence page](https://aryanmashalkar.github.io/kyc-name-match-judge/)**: every test pair, every model's answer, filters for errors and disagreements, and 95% intervals.
 
-![v5 benchmark: macro-F1 and false-accept rate on five test sets](assets/benchmark_v5.png)
+![v6 benchmark: false accepts on the four hardest sets](assets/benchmark_v6.png)
+
+## v6 results (macro-F1 / false-accept %, intervals in [`release_v6/stats_v6.json`](release_v6/stats_v6.json))
+
+| Test set | Fuzzy | Qwen3.5-397B, reasoning | v5 4B | **v6 4B** |
+|---|---|---|---|---|
+| test_v1 (440) | 54.3 / 11.2 | not run | 99.2 / 0.0 | **100.0 / 0.0** |
+| test_v2 (440) | 54.2 / 13.3 | not run | 99.8 / 0.0 | **99.1 / 0.0** |
+| cross-script (330) | 16.4 / 0.0 | 96.1 / 0.5 | 98.2 / 1.4 | **98.8 / 0.0** |
+| OOD India (150), diagnostic | 45.7 / 21.0 | 85.9 / 14.0 | 88.7 / 15.0 | **94.1 / 3.0** |
+| **Document formats (180), frozen blind** | 45.0 / 30.0 | 97.8 / 2.5 | 98.3 / 1.7 | **100.0 / 0.0** |
+
+| Aksharantar set (accuracy / different names accepted) | Fuzzy | Qwen3.5-397B | v5 4B | **v6 4B** |
+|---|---|---|---|---|
+| Aksharantar-230, diagnostic | 34.8% / 0 of 80 | not run | 81.7% / 37 of 80 | **95.7% / 8 of 80** |
+| **Aksharantar-blind-200, frozen blind** | 50.0% / 0 of 100 | 73.5% / 40 of 100 | 76.0% / 42 of 100 | **94.0% / 5 of 100** |
+
+Paired tests (exact McNemar, bootstrap CI on the F1 difference):
+- test_v1 (440): v6 vs v5 +0.8 F1 [0.0, 1.9], p = 0.25
+- test_v2 (440): v6 vs v5 -0.7 F1 [-1.5, 0.0], p = 0.25
+- cross-script (330): v6 vs v5 +0.6 F1 [-1.0, 2.5], p = 0.727
+- cross-script (330): v6 vs 397B +2.7 F1 [0.8, 4.8], p = 0.000311
+- OOD India (150), diagnostic: v6 vs v5 +5.4 F1 [-0.1, 10.8], p = 0.0963
+- OOD India (150), diagnostic: v6 vs 397B +8.2 F1 [1.6, 14.4], p = 0.0146
+- Document formats (180), frozen blind: v6 vs v5 +1.7 F1 [0.0, 4.0], p = 0.25
+- Document formats (180), frozen blind: v6 vs 397B +2.2 F1 [0.5, 5.0], p = 0.125
+- Aksharantar-230, diagnostic: v6 vs v5 +12.1 F1 [8.4, 16.1], p = 4.66e-10
+- Aksharantar-blind-200, frozen blind: v6 vs v5 +12.4 F1 [8.5, 16.6], p = 4.41e-08
+- Aksharantar-blind-200, frozen blind: v6 vs 397B +13.6 F1 [9.4, 18.0], p = 1.31e-08
+
+v6 was scored as the merged GGUF Q8_0 through llama.cpp (greedy, thinking off); v5 on CPU in fp32. Q8_0 matched fp32 exactly on the document-format test for v5. Both blind tests were built and hashed before the model they test existed: document formats before v5 data, Aksharantar-blind-200 before v6 data. OOD India and Aksharantar-230 were used to find weaknesses between versions, so they are diagnostic sets, not blind ones.
+
+### Cost and deployment
+
+| | Qwen3.5-397B (hosted, reasoning) | v6 4B fp16 | v6 GGUF Q8_0 |
+|---|---|---|---|
+| Aksharantar-blind-200 accuracy | 73.5% | see T4 notebook | 94.0% |
+| Median output tokens per pair | 2,148 | about 19 | about 19 |
+| Pairs with no answer | 99 of 860 (4 sets, after a 16k-token retry: 13 on blind-200) | 0 | 0 |
+| Memory | multi-GPU server | about 10 GB VRAM (T4) | 4.5 GB file, runs on CPU |
+| Customer names leave the bank | yes (API call) | no | no |
+
+Optional guards in `strict_mode.py`, measured on v5: the cross-script guard (`xscript_guard`) cut Aksharantar false accepts from 46.2% to 21.2% (230) and 42.0% to 17.0% (blind-200). Symmetry (v6, Q8_0): swapping Name A and Name B changed 2 of 180 document-format answers (v5: 6); v6 already has 0 false accepts there, so the symmetry guard (disagree -> NEEDS_PROOF) only costs F1 (100.0 -> 98.9). judge(A, A) returns SAME for 60 of 60 names in 6 scripts.
+
+v6 is 0.7 F1 below v5 on test_v2 (99.1 vs 99.8, both as Q8_0, p = 0.25): it rejected 4 Latin spelling variants (Prakash/Prakas, Sourabh/Sourav), all safe-side, 0 false accepts. That missed our own gate (within 0.5 F1 on every set) by 0.2; we shipped v6 because it cuts blind false accepts from 42% to 5%.
+
+### Run it with Ollama (GGUF Q8_0)
+```
+FROM ./kyc-name-match-judge-v6-Q8_0.gguf
+PARAMETER temperature 0
+PARAMETER num_predict 64
+```
+`ollama create kyc-judge -f Modelfile`, then call `/api/chat` with `"think": false` and the policy prompt from the dataset's `prompt` field. Verified with Ollama on the v5 Q8_0 file (same architecture; 6 of 6 sample pairs right). The file is on [Hugging Face](https://huggingface.co/AryanM121/kyc-name-match-judge-qwen3.5-4b-v6-GGUF).
+
+### What v6 changed
+v5 accepted many cross-script names one letter apart. v6 adds 3,423 cross-script minimal pairs from the AI4Bharat Aksharantar train split:
+gender suffixes (Kumar/Kumari), final vowels (Rana/Rane), single consonants (Alam/Azam), plus SAME script and spelling variants so the
+model learns where the boundary is. AutoScientist run `f8868b6a-738b-4901-a5ba-5679773191ed`: 3 iterations, best win rate 0.6243,
+LoRA r64 / alpha 128, 3 epochs, lr 2e-4. The blind test it is judged on was frozen first ([`make_test_akblind.py`](make_test_akblind.py), sha256 `e90c1ce3…`).
+
+### Credits for v6 data
+AI4Bharat **Aksharantar** (CC-BY 4.0) supplied the real native-script names and romanizations for the v6 training pairs (train split) and both Aksharantar tests (valid and test splits). swami93/indian-names-1.5M (MIT) supplied the first-name list.
+
+<details>
+<summary><b>v5 release (previous version): results, frozen document-format test, real-spelling check</b></summary>
 
 ## v5 results (macro-F1 / false-accept %, with 95% intervals in [`release_v5/stats_ci_v5.json`](release_v5/stats_ci_v5.json))
 
@@ -48,6 +114,9 @@ v5 is reliable on real matches across scripts, but it still accepts many **cross
 - **GGUF for llama.cpp / Ollama:** v5 merged and exported as Q4_K_M (2.7 GB) and Q8_0 (4.5 GB). v4 Q4_K_M lost 4 to 5 F1 points on the hard sets (document formats 87.9, OOD 73.9, cross-script 96.9), so Q8_0 is the recommended file. v5 Q8_0 measured through llama.cpp: document formats 98.3 / 1.7 (same as fp32), OOD 87.4 / 16.0. v5 Q4_K_M was not scored.
 
 Load the LoRA with `AutoModelForImageTextToText` (AutoModelForCausalLM silently drops all 128 LoRA layers on Qwen3.5; see below).
+
+
+</details>
 
 <details>
 <summary><b>v4 release (previous version): results, the Visualize loop, high-security mode</b></summary>
@@ -361,7 +430,8 @@ Every prediction is in `preds/` for inspection.
 ## Limitations
 
 - The data is synthetic. v4 adds OCR noise, relation prefixes, South Indian initials and Tamil, Telugu, Bengali and Gujarati script, but real documents will still contain spellings and scripts (for example Gurmukhi, Odia, Malayalam, Kannada) outside our lists.
-- One-letter lookalikes remain the main failure. v5 cut OOD India false-accepts from 27% (v4) to 15%, but on real cross-script spellings it still accepts 46% of names one letter apart (gender suffix or final vowel, for example Kumar vs कुमारी). Keep a human check on SAME for near-identical names, or use high-security mode.
+- One-letter lookalikes were the main failure through v5. v6 cuts blind cross-script false accepts from 42% to 5% (Aksharantar-blind-200), but 5 of 100 different names still pass; keep a human check on SAME for near-identical names, or turn on the guards in `strict_mode.py`.
+- v6 rejects some Latin spelling variants v5 accepted (Prakash/Prakas, Sourabh/Sourav): test_v2 99.1 vs 99.8.
 - The labels follow one written policy (in `make_data.py`), and an institution's own rules may draw lines differently, for example on surname changes after marriage.
 - The Devanagari forms in the cross-script lexicon were machine-generated and filtered automatically, not checked by a native speaker.
 

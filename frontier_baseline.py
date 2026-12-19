@@ -7,7 +7,8 @@ R = pathlib.Path(__file__).parent; MODEL = "qwen3.5-397b"
 FAST = "--fast" in sys.argv  # reasoning off
 ARGS = [a for a in sys.argv[1:] if a != "--fast"]
 SETS = {"test_v1": D / "test.jsonl", "test_v2": D / "test_v2.jsonl", "cross_script": D / "v3/test_xscript.jsonl",
-        "ood_india": D / "v4/test_ood_india.jsonl", "docformat": D / "v5/test_docformat.jsonl"}
+        "ood_india": D / "v4/test_ood_india.jsonl", "docformat": D / "v5/test_docformat.jsonl",
+        "realspell": D / "v5/test_realspell.jsonl", "akblind": D / "v6/test_akblind.jsonl"}
 seen = {}
 for r in load(D / "train.jsonl"): seen.setdefault(r["reason"], r)
 shots = []

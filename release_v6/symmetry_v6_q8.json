@@ -1,0 +1,22 @@
+{
+ "disagree": 2,
+ "n": 180,
+ "forward": {
+  "n": 180,
+  "accuracy": 100.0,
+  "macro_f1": 100.0,
+  "false_accept_rate": 0.0,
+  "reason_accuracy": 99.4,
+  "valid_json": 100.0
+ },
+ "sym_guard": {
+  "n": 180,
+  "accuracy": 98.9,
+  "macro_f1": 98.9,
+  "false_accept_rate": 0.0,
+  "reason_accuracy": 99.4,
+  "valid_json": 100.0
+ },
+ "reflexive_same": 60,
+ "reflexive_bad": []
+}
