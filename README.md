@@ -40,17 +40,27 @@ Paired tests (exact McNemar, bootstrap CI on the F1 difference):
 
 v6 was scored as the merged GGUF Q8_0 through llama.cpp (greedy, thinking off); v5 on CPU in fp32. Q8_0 matched fp32 exactly on the document-format test for v5. Both blind tests were built and hashed before the model they test existed: document formats before v5 data, Aksharantar-blind-200 before v6 data. OOD India and Aksharantar-230 were used to find weaknesses between versions, so they are diagnostic sets, not blind ones.
 
+### Kaggle T4 check (one executed notebook: [kyc-name-match-judge-v6-verify](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v6-verify))
+
+| Model | test_v1 | test_v2 | cross-script | OOD | docformat | Aksharantar-230 (acc / FA) | Blind-200 (acc / FA) | VRAM |
+|---|---|---|---|---|---|---|---|---|
+| **v6 4B fp16** | 100.0/0.0 | 99.1/0.0 | 98.8/0.0 | 94.1/3.0 | 100.0/0.0 | 95.7% / 8 of 80 | 94.0% / 5 of 100 | 10.1 GB |
+| v6 4B NF4 | 99.7/0.0 | 98.7/0.0 | 97.9/0.5 | 95.4/4.0 | 99.4/0.0 | 96.5% / 4 of 80 | 93.0% / 5 of 100 | 4.7 GB |
+| v5 4B fp16 | 99.2/0.0 | 99.8/0.0 | 98.2/1.4 | 88.7/15.0 | 98.3/1.7 | 82.6% / 36 of 80 | 76.5% / 41 of 100 | 10.1 GB |
+
+v6 fp16 on the T4 matches the GGUF Q8_0 scores above on every set. Per-pair answers: `release_v6/t4_preds_*.jsonl`.
+
 ### Cost and deployment
 
 | | Qwen3.5-397B (hosted, reasoning) | v6 4B fp16 | v6 GGUF Q8_0 |
 |---|---|---|---|
-| Aksharantar-blind-200 accuracy | 73.5% | see T4 notebook | 94.0% |
+| Aksharantar-blind-200 accuracy | 73.5% | 94.0% (T4) | 94.0% |
 | Median output tokens per pair | 2,148 | about 19 | about 19 |
 | Pairs with no answer | 99 of 860 (4 sets, after a 16k-token retry: 13 on blind-200) | 0 | 0 |
 | Memory | multi-GPU server | about 10 GB VRAM (T4) | 4.5 GB file, runs on CPU |
 | Customer names leave the bank | yes (API call) | no | no |
 
-Optional guards in `strict_mode.py`, measured on v5: the cross-script guard (`xscript_guard`) cut Aksharantar false accepts from 46.2% to 21.2% (230) and 42.0% to 17.0% (blind-200). Symmetry (v6, Q8_0): swapping Name A and Name B changed 2 of 180 document-format answers (v5: 6); v6 already has 0 false accepts there, so the symmetry guard (disagree -> NEEDS_PROOF) only costs F1 (100.0 -> 98.9). judge(A, A) returns SAME for 60 of 60 names in 6 scripts.
+Optional guards in `strict_mode.py`, measured on v5: the cross-script guard (`xscript_guard`) cut Aksharantar false accepts from 46.2% to 21.2% (230) and 42.0% to 17.0% (blind-200); on v6 it cuts them from 10.0% to 3.8% (230) and from 5 to 3 of 100 (blind-200). Symmetry (v6, Q8_0): swapping Name A and Name B changed 2 of 180 document-format answers (v5: 6); v6 already has 0 false accepts there, so the symmetry guard (disagree -> NEEDS_PROOF) only costs F1 (100.0 -> 98.9). judge(A, A) returns SAME for 60 of 60 names in 6 scripts.
 
 v6 is 0.7 F1 below v5 on test_v2 (99.1 vs 99.8, both as Q8_0, p = 0.25): it rejected 4 Latin spelling variants (Prakash/Prakas, Sourabh/Sourav), all safe-side, 0 false accepts. That missed our own gate (within 0.5 F1 on every set) by 0.2; we shipped v6 because it cuts blind false accepts from 42% to 5%.
 
@@ -379,6 +389,8 @@ AutoScientist chose the hyperparameters. The win rate is AutoScientist's own com
 
 ## Data cleaning audit
 
+**v6 data:** `train_v6` has 18,999 rows (v5 + 3,423 Aksharantar train-split minimal pairs); normalized token overlap with all 7 test sets is 0 ([`data/v6/build_audit_v6.json`](data/v6/build_audit_v6.json)).
+
 **v4 data:** `train_v4` has 10,886 rows (SAME 4,086 / NEEDS_PROOF 3,501 / DIFFERENT 3,299; 3,983 cross-script pairs in 6 scripts). Normalized full-name overlap with test_v1, test_v2, cross-script and OOD India is 0 / 0 / 0 / 0 (`data/v4/build_audit.json`). Every Tamil, Telugu, Bengali and Gujarati name is converted deterministically from Devanagari and checked against its Unicode block. The v3 audit below still applies to the 8,100 rows v4 inherits.
 
 Measured leakage and balance (from `analysis_v3.py`; names normalised for case, dots and spacing):
@@ -414,6 +426,8 @@ Labels are never taken from a generator. Each pair is built to match a label cho
 
 ## Errors that remain
 
+**v6:** 0 errors on test_v1 and document formats; 4 on test_v2 (Latin spelling variants rejected, 0 false accepts); 5 false accepts of 100 on Aksharantar-blind-200 and 8 of 80 on Aksharantar-230 (per-pair answers in [`release_v6/`](release_v6)).
+
 **v4:** 6 errors on test_v1 and 2 on test_v2 (CPU run, `release_v4/preds_v4_t1.jsonl`, `preds_v4_t2.jsonl`), and **none of them is a false accept**. Most are the middle-initial boundary ("Fatima L Shah" vs "Fatima Lal Shah" called INITIAL_CONFLICT instead of INITIALS). The other 2 are safe misses: Tewari/Tiwari is sent to review instead of accepted. On OOD India, v4 makes 30 errors in 150. 27 of them are false accepts, mostly one-letter given-name lookalikes (Tejas/Tejal, Pranav/Pranay) and OCR-noised versions of them. All are listed in `release_v4/ood_v4.json`, and the optional high-security mode above targets them.
 
 **v3 (previous version):** across the three test sets (1,210 pairs) v3 makes 33 decision errors:
@@ -429,7 +443,7 @@ Every prediction is in `preds/` for inspection.
 
 ## Limitations
 
-- The data is synthetic. v4 adds OCR noise, relation prefixes, South Indian initials and Tamil, Telugu, Bengali and Gujarati script, but real documents will still contain spellings and scripts (for example Gurmukhi, Odia, Malayalam, Kannada) outside our lists.
+- Most training names are synthetic. v6 adds real native-script names and romanizations from AI4Bharat Aksharantar (Hindi, Tamil, Telugu, Bengali, Gujarati), and both Aksharantar tests use real names, but other scripts (Gurmukhi, Odia, Malayalam, Kannada) are untested and real documents will contain spellings outside our data.
 - One-letter lookalikes were the main failure through v5. v6 cuts blind cross-script false accepts from 42% to 5% (Aksharantar-blind-200), but 5 of 100 different names still pass; keep a human check on SAME for near-identical names, or turn on the guards in `strict_mode.py`.
 - v6 rejects some Latin spelling variants v5 accepted (Prakash/Prakas, Sourabh/Sourav): test_v2 99.1 vs 99.8.
 - The labels follow one written policy (in `make_data.py`), and an institution's own rules may draw lines differently, for example on surname changes after marriage.
@@ -446,11 +460,13 @@ import torch
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 from peft import PeftModel
 
-BASE, ADAPTER = "Qwen/Qwen3.5-4B", "AryanM121/kyc-name-match-judge-qwen3.5-4b-v4"
+BASE, ADAPTER = "Qwen/Qwen3.5-4B", "AryanM121/kyc-name-match-judge-qwen3.5-4b-v6"
 tok = AutoTokenizer.from_pretrained(BASE)
 base = AutoModelForImageTextToText.from_pretrained(BASE, dtype=torch.bfloat16)   # not AutoModelForCausalLM
 model = PeftModel.from_pretrained(base, ADAPTER).eval()
-assert any(p.abs().sum() > 0 for n, p in model.named_parameters() if "lora_B" in n), "adapter not applied"
+n = sum(1 for k, _ in model.named_modules() if k.endswith("lora_A.default"))
+active = sum(1 for k, p in model.named_parameters() if "lora_B" in k and p.abs().sum() > 0)
+assert n == active == 128, f"adapter not applied: {n} attached, {active} active"   # same check as the v6 T4 notebook
 
 POLICY = """You verify names for Indian KYC. Compare the two names and reply with JSON only: {"decision": D, "reason": R}.
 SAME: EXACT (identical ignoring case/punctuation), HONORIFIC (only a title differs), REORDERED (same parts, new order), SPELLING_VARIANT (accepted alternate spelling), SCRIPT_VARIANT (same name in another script).
@@ -468,9 +484,10 @@ print(judge("Laxmi Tewari", "Lakshmi Tiwari"))      # {"decision": "SAME", "reas
 print(judge("Seema Lal Reddy", "REEMA LAL REDDY"))  # {"decision": "DIFFERENT", "reason": "GIVEN_NAME_MISMATCH"}
 print(judge("Tushar Shah", "Tushar Sharma"))         # {"decision": "NEEDS_PROOF", "reason": "SURNAME_MISMATCH"}
 print(judge("Lakshmi Tiwari", "லக்ஷ்மீ திவாரீ"))   # {"decision": "SAME", "reason": "SCRIPT_VARIANT"}
+print(judge("Kumar", "कुमारी"))                     # {"decision": "DIFFERENT", "reason": "GIVEN_NAME_MISMATCH"}  (v6 fix)
 ```
 
-To check the scores yourself, open the [v4 Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v4-verify) (or the [v3 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4)) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).
+The example answers above were checked with the v6 Q8_0 GGUF. To check the scores yourself, open the [v6 Kaggle notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v6-verify) (or the [v3 notebook](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-verify-scores-on-t4)) and click Run All on a free T4. To try it locally, run `space/app.py` from the [GitHub repo](https://github.com/AryanMashalkar/kyc-name-match-judge).
 
 ## Repository
 

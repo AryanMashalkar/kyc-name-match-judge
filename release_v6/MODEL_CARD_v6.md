@@ -47,11 +47,21 @@ Paired tests (exact McNemar, bootstrap CI on the F1 difference):
 
 v6 was scored as the merged GGUF Q8_0 through llama.cpp (greedy, thinking off); v5 on CPU in fp32. Q8_0 matched fp32 exactly on the document-format test for v5. Both blind tests were built and hashed before the model they test existed: document formats before v5 data, Aksharantar-blind-200 before v6 data. OOD India and Aksharantar-230 were used to find weaknesses between versions, so they are diagnostic sets, not blind ones.
 
+## Kaggle T4 check (one executed notebook: [kyc-name-match-judge-v6-verify](https://www.kaggle.com/code/aryanmashalkar/kyc-name-match-judge-v6-verify))
+
+| Model | test_v1 | test_v2 | cross-script | OOD | docformat | Aksharantar-230 (acc / FA) | Blind-200 (acc / FA) | VRAM |
+|---|---|---|---|---|---|---|---|---|
+| **v6 4B fp16** | 100.0/0.0 | 99.1/0.0 | 98.8/0.0 | 94.1/3.0 | 100.0/0.0 | 95.7% / 8 of 80 | 94.0% / 5 of 100 | 10.1 GB |
+| v6 4B NF4 | 99.7/0.0 | 98.7/0.0 | 97.9/0.5 | 95.4/4.0 | 99.4/0.0 | 96.5% / 4 of 80 | 93.0% / 5 of 100 | 4.7 GB |
+| v5 4B fp16 | 99.2/0.0 | 99.8/0.0 | 98.2/1.4 | 88.7/15.0 | 98.3/1.7 | 82.6% / 36 of 80 | 76.5% / 41 of 100 | 10.1 GB |
+
+v6 fp16 on the T4 matches the GGUF Q8_0 scores above on every set. Per-pair answers: `release_v6/t4_preds_*.jsonl`.
+
 ## Cost and deployment
 
 | | Qwen3.5-397B (hosted, reasoning) | v6 4B fp16 | v6 GGUF Q8_0 |
 |---|---|---|---|
-| Aksharantar-blind-200 accuracy | 73.5% | see T4 notebook | 94.0% |
+| Aksharantar-blind-200 accuracy | 73.5% | 94.0% (T4) | 94.0% |
 | Median output tokens per pair | 2,148 | about 19 | about 19 |
 | Pairs with no answer | 99 of 860 (4 sets, after a 16k-token retry: 13 on blind-200) | 0 | 0 |
 | Memory | multi-GPU server | about 10 GB VRAM (T4) | 4.5 GB file, runs on CPU |
